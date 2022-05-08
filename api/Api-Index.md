@@ -6,7 +6,7 @@ This index contains all types and members available to ingame scripting - with e
 
 Use these interfaces when you wish to access specific block types.
 
-[IMyAdvancedDoor](Sandbox.ModAPI.Ingame.IMyAdvancedDoor)  
+[IMyAdvancedDoor](api/Sandbox.ModAPI.Ingame.IMyAdvancedDoor)  
 [IMyAirtightHangarDoor](Sandbox.ModAPI.Ingame.IMyAirtightHangarDoor)  
 [IMyAirtightSlideDoor](Sandbox.ModAPI.Ingame.IMyAirtightSlideDoor)  
 [IMyAirVent](SpaceEngineers.Game.ModAPI.Ingame.IMyAirVent)  
