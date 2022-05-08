@@ -1,8 +1,5 @@
 ← [Index](Api-Index)
 
-# NOTE: THE API LISTING IS CURRENTLY BROKEN.
-## I am working to resolve it.
-
 ### Assemblies
 
 These are the game assemblies used by programmable block scripts.  
