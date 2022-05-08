@@ -1,7 +1,7 @@
 ← [Namespace Index](Namespace-Index)
 
 # NOTE: THE API LISTING IS CURRENTLY BROKEN.
-I am working to resolve it.
+## I am working to resolve it.
 
 
 This index contains all types and members available to ingame scripting - with exception to the .NET types, because including those would have made the listing far too big. There will be links to Microsoft's own documentation for those types where appropriate.
