@@ -1,0 +1,14 @@
+← [Index](Api-Index) ← [Namespace Index](Namespace-Index) ← [MySpaceTexts](Sandbox.Game.Localization.MySpaceTexts)
+
+### Summary
+
+```csharp
+public static MyStringId NewsControl_Help_Next
+```
+
+{CONTROL:GUI:ACCEPT} Select
+
+### Returns
+
+MyStringId <sub>prohibited</sub>
+

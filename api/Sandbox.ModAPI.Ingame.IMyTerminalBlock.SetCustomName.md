@@ -6,6 +6,8 @@
 public void SetCustomName(string text)
 ```
 
+Obsolete
+
 ### Parameters
 
 * [string](https://docs.microsoft.com/en-us/dotnet/api/System.String?view=netframework-4.6) text
@@ -14,6 +16,8 @@ public void SetCustomName(string text)
 ```csharp
 public void SetCustomName(StringBuilder text)
 ```
+
+Obsolete
 
 ### Parameters
 

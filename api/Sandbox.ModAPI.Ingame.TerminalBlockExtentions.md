@@ -31,21 +31,31 @@ Class having some sugar extensions. Written by Kalvin Osborne, AKA Night Lone.
 
 [static IMyInventory GetInventory(this IMyTerminalBlock block, int index)](Sandbox.ModAPI.Ingame.TerminalBlockExtentions.GetInventory)
 
-> _**Obsolete:** Use the GetInventoryBase method._
+> _**Obsolete:** Use the GetInventoryBase method._  
+>   
+> Obsolete
 
 [static int GetInventoryCount(this IMyTerminalBlock block)](Sandbox.ModAPI.Ingame.TerminalBlockExtentions.GetInventoryCount)
 
-> _**Obsolete:** Use the InventoryCount property._
+> _**Obsolete:** Use the InventoryCount property._  
+>   
+> Obsolete
 
 [static bool GetUseConveyorSystem(this IMyTerminalBlock block)](Sandbox.ModAPI.Ingame.TerminalBlockExtentions.GetUseConveyorSystem)
 
-> _**Obsolete:** Use the blocks themselves, this method is no longer reliable_
+> _**Obsolete:** Use the blocks themselves, this method is no longer reliable_  
+>   
+> Obsolete
 
 [static bool HasInventory(this IMyTerminalBlock block)](Sandbox.ModAPI.Ingame.TerminalBlockExtentions.HasInventory)
 
-> _**Obsolete:** Use the HasInventory property._
+> _**Obsolete:** Use the HasInventory property._  
+>   
+> Obsolete
 
 [static void SetUseConveyorSystem(this IMyTerminalBlock block, bool use)](Sandbox.ModAPI.Ingame.TerminalBlockExtentions.SetUseConveyorSystem)
 
-> _**Obsolete:** Use the blocks themselves, this method is no longer reliable_
+> _**Obsolete:** Use the blocks themselves, this method is no longer reliable_  
+>   
+> Obsolete
 

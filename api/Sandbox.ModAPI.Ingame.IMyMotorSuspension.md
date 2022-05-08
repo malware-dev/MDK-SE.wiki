@@ -85,7 +85,7 @@ Describes wheel suspension (PB scripting interface)
 
 [bool Propulsion { get; set; }](Sandbox.ModAPI.Ingame.IMyMotorSuspension.Propulsion)
 
-> Gets or sets whether suspension can propulse
+> Gets or sets whether suspension has enabled propulsion
 
 [float PropulsionOverride { get; set; }](Sandbox.ModAPI.Ingame.IMyMotorSuspension.PropulsionOverride)
 
@@ -355,25 +355,27 @@ Describes wheel suspension (PB scripting interface)
 
 [float Damping { get; }](Sandbox.ModAPI.Ingame.IMyMotorSuspension.Damping)
 
-> _**Obsolete**_
+> _**Obsolete**_  
+>   
+> Obsolete
 
 [float SteerReturnSpeed { get; }](Sandbox.ModAPI.Ingame.IMyMotorSuspension.SteerReturnSpeed)
 
 > _**Obsolete**_  
 >   
-> Speed at which wheel returns from steering.
+> Obsolete
 
 [float SteerSpeed { get; }](Sandbox.ModAPI.Ingame.IMyMotorSuspension.SteerSpeed)
 
 > _**Obsolete**_  
 >   
-> Speed at which wheel steers.
+> Obsolete
 
 [float SuspensionTravel { get; }](Sandbox.ModAPI.Ingame.IMyMotorSuspension.SuspensionTravel)
 
 > _**Obsolete**_  
 >   
-> Suspension travel, value from 0 to 1.
+> Obsolete
 
 [bool IsLocked { get; }](Sandbox.ModAPI.Ingame.IMyMechanicalConnectionBlock.IsLocked)
 
@@ -509,17 +511,23 @@ Describes wheel suspension (PB scripting interface)
 
 > _**Obsolete:** Use the setter of Enabled_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyFunctionalBlock](Sandbox.ModAPI.Ingame.IMyFunctionalBlock)_
 
 [void SetCustomName(string text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 
 [void SetCustomName(StringBuilder text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
+>   
+> Obsolete  
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 

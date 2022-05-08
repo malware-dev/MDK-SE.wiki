@@ -6,7 +6,7 @@
 public float SuspensionTravel { get; }
 ```
 
-Suspension travel, value from 0 to 1.
+Obsolete
 
 ### Returns
 

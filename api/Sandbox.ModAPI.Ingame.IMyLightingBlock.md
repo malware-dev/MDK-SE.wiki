@@ -275,11 +275,15 @@ Describes lighting block (PB scripting interface)
 
 [float BlinkLenght { get; }](Sandbox.ModAPI.Ingame.IMyLightingBlock.BlinkLenght)
 
-> _**Obsolete:** Use BlinkLength instead._
+> _**Obsolete:** Use BlinkLength instead._  
+>   
+> Obsolete
 
 [float ReflectorRadius { get; }](Sandbox.ModAPI.Ingame.IMyLightingBlock.ReflectorRadius)
 
-> _**Obsolete:** Use Radius_
+> _**Obsolete:** Use Radius_  
+>   
+> Obsolete
 
 #### Methods
 
@@ -379,17 +383,23 @@ Describes lighting block (PB scripting interface)
 
 > _**Obsolete:** Use the setter of Enabled_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyFunctionalBlock](Sandbox.ModAPI.Ingame.IMyFunctionalBlock)_
 
 [void SetCustomName(string text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 
 [void SetCustomName(StringBuilder text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
+>   
+> Obsolete  
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 

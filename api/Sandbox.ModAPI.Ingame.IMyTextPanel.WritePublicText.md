@@ -6,9 +6,13 @@
 public bool WritePublicText(string value, bool append = default)
 ```
 
+Obsolete
+
 ### Returns
 
 [bool](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean?view=netframework-4.6)
+
+
 
 ### Parameters
 
@@ -20,9 +24,13 @@ public bool WritePublicText(string value, bool append = default)
 public bool WritePublicText(StringBuilder value, bool append = default)
 ```
 
+Obsolete
+
 ### Returns
 
 [bool](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean?view=netframework-4.6)
+
+
 
 ### Parameters
 

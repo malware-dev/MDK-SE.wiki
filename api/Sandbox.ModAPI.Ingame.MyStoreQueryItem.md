@@ -6,6 +6,8 @@
 public struct MyStoreQueryItem
 ```
 
+Describes store query item
+
 **Namespace:** [Sandbox.ModAPI.Ingame](Sandbox.ModAPI.Ingame)  
 **Assembly:** Sandbox.Common.dll
 

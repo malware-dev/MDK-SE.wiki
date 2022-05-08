@@ -362,11 +362,15 @@ public interface IMyButtonPanel: IMyTerminalBlock, IMyCubeBlock, IMyEntity
 
 > _**Obsolete:** Use the setter of Customname_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 
 [void SetCustomName(StringBuilder text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
+>   
+> Obsolete  
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 

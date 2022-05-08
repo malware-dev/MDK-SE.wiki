@@ -34,6 +34,7 @@ Describes cockpit block (PB scripting interface)
 * MyObjectBuilder_Cockpit/LargeBlockCouchCorner  
 * MyObjectBuilder_Cockpit/LargeBlockDesk  
 * MyObjectBuilder_Cockpit/LargeBlockDeskCorner  
+* MyObjectBuilder_Cockpit/LargeBlockDeskCornerInv  
 * MyObjectBuilder_Cockpit/LargeBlockStandingCockpit  
 * MyObjectBuilder_Cockpit/LargeBlockToilet  
 * MyObjectBuilder_Cockpit/OpenCockpitLarge  
@@ -515,11 +516,15 @@ Describes cockpit block (PB scripting interface)
 
 > _**Obsolete:** Use the setter of Customname_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 
 [void SetCustomName(StringBuilder text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
+>   
+> Obsolete  
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 

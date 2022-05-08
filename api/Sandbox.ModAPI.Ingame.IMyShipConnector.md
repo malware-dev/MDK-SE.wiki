@@ -272,11 +272,15 @@ Describes connector block (PB scripting interface)
 
 [bool IsConnected { get; }](Sandbox.ModAPI.Ingame.IMyShipConnector.IsConnected)
 
-> _**Obsolete:** Use the Status property_
+> _**Obsolete:** Use the Status property_  
+>   
+> Obsolete
 
 [bool IsLocked { get; }](Sandbox.ModAPI.Ingame.IMyShipConnector.IsLocked)
 
-> _**Obsolete:** Use the Status property_
+> _**Obsolete:** Use the Status property_  
+>   
+> Obsolete
 
 #### Methods
 
@@ -388,17 +392,23 @@ Describes connector block (PB scripting interface)
 
 > _**Obsolete:** Use the setter of Enabled_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyFunctionalBlock](Sandbox.ModAPI.Ingame.IMyFunctionalBlock)_
 
 [void SetCustomName(string text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 
 [void SetCustomName(StringBuilder text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
+>   
+> Obsolete  
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 

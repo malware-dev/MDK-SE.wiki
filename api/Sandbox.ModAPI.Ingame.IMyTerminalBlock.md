@@ -373,11 +373,15 @@ Describes terminal block (PB scripting interface)
 
 [void SetCustomName(string text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
-> _**Obsolete:** Use the setter of Customname_
+> _**Obsolete:** Use the setter of Customname_  
+>   
+> Obsolete
 
 [void SetCustomName(StringBuilder text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
-> _**Obsolete:** Use the setter of Customname_
+> _**Obsolete:** Use the setter of Customname_  
+>   
+> Obsolete
 
 [MyRelationsBetweenPlayerAndBlock GetPlayerRelationToOwner()](VRage.Game.ModAPI.Ingame.IMyCubeBlock.GetPlayerRelationToOwner)
 

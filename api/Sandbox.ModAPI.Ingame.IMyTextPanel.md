@@ -569,51 +569,75 @@ Describes LCD block (mods interface)
 
 [string GetPrivateText()](Sandbox.ModAPI.Ingame.IMyTextPanel.GetPrivateText)
 
-> _**Obsolete:** LCD private text is deprecated_
+> _**Obsolete:** LCD private text is deprecated_  
+>   
+> Obsolete
 
 [string GetPrivateTitle()](Sandbox.ModAPI.Ingame.IMyTextPanel.GetPrivateTitle)
 
-> _**Obsolete:** LCD private text is deprecated_
+> _**Obsolete:** LCD private text is deprecated_  
+>   
+> Obsolete
 
 [string GetPublicText()](Sandbox.ModAPI.Ingame.IMyTextPanel.GetPublicText)
 
-> _**Obsolete:** LCD public text is deprecated_
+> _**Obsolete:** LCD public text is deprecated_  
+>   
+> Obsolete
 
 [void ReadPublicText(StringBuilder buffer, bool append = default)](Sandbox.ModAPI.Ingame.IMyTextPanel.ReadPublicText)
 
-> _**Obsolete:** LCD public text is deprecated_
+> _**Obsolete:** LCD public text is deprecated_  
+>   
+> Obsolete
 
 [void SetShowOnScreen(ShowTextOnScreenFlag set)](Sandbox.ModAPI.Ingame.IMyTextPanel.SetShowOnScreen)
 
-> _**Obsolete:** LCD public text is deprecated_
+> _**Obsolete:** LCD public text is deprecated_  
+>   
+> Obsolete
 
 [void ShowPrivateTextOnScreen()](Sandbox.ModAPI.Ingame.IMyTextPanel.ShowPrivateTextOnScreen)
 
-> _**Obsolete:** LCD private text is deprecated_
+> _**Obsolete:** LCD private text is deprecated_  
+>   
+> Obsolete
 
 [void ShowPublicTextOnScreen()](Sandbox.ModAPI.Ingame.IMyTextPanel.ShowPublicTextOnScreen)
 
-> _**Obsolete:** LCD public text is deprecated_
+> _**Obsolete:** LCD public text is deprecated_  
+>   
+> Obsolete
 
 [void ShowTextureOnScreen()](Sandbox.ModAPI.Ingame.IMyTextPanel.ShowTextureOnScreen)
 
-> _**Obsolete:** LCD public text is deprecated_
+> _**Obsolete:** LCD public text is deprecated_  
+>   
+> Obsolete
 
 [bool WritePrivateText(string value, bool append = default)](Sandbox.ModAPI.Ingame.IMyTextPanel.WritePrivateText)
 
-> _**Obsolete:** LCD private text is deprecated_
+> _**Obsolete:** LCD private text is deprecated_  
+>   
+> Obsolete
 
 [bool WritePrivateTitle(string value, bool append = default)](Sandbox.ModAPI.Ingame.IMyTextPanel.WritePrivateTitle)
 
-> _**Obsolete:** LCD private text is deprecated_
+> _**Obsolete:** LCD private text is deprecated_  
+>   
+> Obsolete
 
 [bool WritePublicText(string value, bool append = default)](Sandbox.ModAPI.Ingame.IMyTextPanel.WritePublicText)
 
-> _**Obsolete:** LCD public text is deprecated_
+> _**Obsolete:** LCD public text is deprecated_  
+>   
+> Obsolete
 
 [bool WritePublicText(StringBuilder value, bool append = default)](Sandbox.ModAPI.Ingame.IMyTextPanel.WritePublicText)
 
-> _**Obsolete:** LCD public text is deprecated_
+> _**Obsolete:** LCD public text is deprecated_  
+>   
+> Obsolete
 
 [MyRelationsBetweenPlayerAndBlock GetPlayerRelationToOwner()](VRage.Game.ModAPI.Ingame.IMyCubeBlock.GetPlayerRelationToOwner)
 
@@ -627,17 +651,23 @@ Describes LCD block (mods interface)
 
 > _**Obsolete:** Use the setter of Enabled_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyFunctionalBlock](Sandbox.ModAPI.Ingame.IMyFunctionalBlock)_
 
 [void SetCustomName(string text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 
 [void SetCustomName(StringBuilder text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
+>   
+> Obsolete  
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 

@@ -2255,6 +2255,18 @@ static MyStringId Chat_screen
 
 > Chat screen
 
+static MyStringId ChatAntiSpam_OnTimeoutNotification
+
+> You are still on spam timeout, message cannot be sent.
+
+static MyStringId ChatAntiSpam_SameMessageNotification
+
+> You tried sending the same message within a short amount of time. Message not sent.
+
+static MyStringId ChatAntiSpam_SpamMessageNotification
+
+> You have been put on timeout for spamming. Message not sent.
+
 static MyStringId ChatBot_Generic
 
 > Hello, Engineer! I am Good.bot. What can I help you with?
@@ -4839,6 +4851,10 @@ static MyStringId Description_Embrasure
 
 > The Embrasure provides cover while allowing you to keep up the pressure on your enemies.
 
+static MyStringId Description_EngineerPlushie
+
+> An advanced motivational device of pristine quality. Can not be crafted or disassembled.
+
 static MyStringId Description_ExhaustPipe
 
 > The Exhaust Pipe emits particles like smoke and fire to decorate vehicles and structures.
@@ -5981,7 +5997,7 @@ static MyStringId Description_SciFiWall
 
 static MyStringId Description_Searchlight
 
-> Searchlights are articulated Spotlights that can target nearby grids and can be used as cameras.
+> Searchlights are articulated spotlights that can target nearby grids and can be used as cameras.
 
 static MyStringId Description_SemiAutoPistol
 
@@ -6287,13 +6303,29 @@ static MyStringId DisplayName_AstronautBackpack
 
 > Backpack
 
+static MyStringId DisplayName_Block_2x1RailingLeft
+
+> Railing 2x1 Left
+
+static MyStringId DisplayName_Block_2x1RailingRight
+
+> Railing 2x1 Right
+
 static MyStringId DisplayName_Block_AdvancedRotor
 
 > Advanced Rotor
 
+static MyStringId DisplayName_Block_AdvancedRotor3x3
+
+> Advanced Rotor 3x3
+
 static MyStringId DisplayName_Block_AdvancedRotorPart
 
 > Advanced Rotor Part
+
+static MyStringId DisplayName_Block_AdvancedRotorPart3x3
+
+> Advanced Rotor Part 3x3
 
 static MyStringId DisplayName_Block_AirtightHangarDoor
 
@@ -6615,6 +6647,10 @@ static MyStringId DisplayName_Block_BridgeWindow1x1Face
 
 > Bridge Window Face
 
+static MyStringId DisplayName_Block_BridgeWindow1x1FaceInverted
+
+> Bridge Window Face Inv.
+
 static MyStringId DisplayName_Block_BridgeWindow1x1Slope
 
 > Bridge Window Slope
@@ -6683,6 +6719,10 @@ static MyStringId DisplayName_Block_Conveyor
 
 > Conveyor Junction
 
+static MyStringId DisplayName_Block_ConveyorConverter
+
+> Conveyor Converter
+
 static MyStringId DisplayName_Block_ConveyorFrame
 
 > Conveyor Frame
@@ -6715,6 +6755,10 @@ static MyStringId DisplayName_Block_ConveyorPipeSeamless
 
 > Conveyor Pipe
 
+static MyStringId DisplayName_Block_ConveyorPipeT
+
+> Conveyor Pipe T Junction
+
 static MyStringId DisplayName_Block_ConveyorSmall
 
 > Small Conveyor
@@ -6739,6 +6783,30 @@ static MyStringId DisplayName_Block_ConveyorTubeCurvedSmall
 
 > Small Curved Conveyor Tube
 
+static MyStringId DisplayName_Block_ConveyorTubeDuct
+
+> Reinforced Conveyor Tube
+
+static MyStringId DisplayName_Block_ConveyorTubeDuctCurved
+
+> Reinforced Curved Conveyor Tube
+
+static MyStringId DisplayName_Block_ConveyorTubeDuctSmall
+
+> Small Reinforced Conveyor Tube
+
+static MyStringId DisplayName_Block_ConveyorTubeDuctSmallCurved
+
+> Small Reinforced Curved Conveyor Tube
+
+static MyStringId DisplayName_Block_ConveyorTubeDuctSmallT
+
+> Small Reinforced Conveyor Tube T Junction
+
+static MyStringId DisplayName_Block_ConveyorTubeDuctT
+
+> Reinforced Conveyor Tube T Junction
+
 static MyStringId DisplayName_Block_ConveyorTubeMedium
 
 > Medium Conveyor Tube
@@ -6746,6 +6814,14 @@ static MyStringId DisplayName_Block_ConveyorTubeMedium
 static MyStringId DisplayName_Block_ConveyorTubeSmall
 
 > Small Conveyor Tube
+
+static MyStringId DisplayName_Block_ConveyorTubeT
+
+> Conveyor Tube T Junction
+
+static MyStringId DisplayName_Block_ConveyorTubeTSmall
+
+> Small Conveyor Tube T Junction
 
 static MyStringId DisplayName_Block_CornerLCD
 
@@ -6839,9 +6915,17 @@ static MyStringId DisplayName_Block_DeskChairlessCorner
 
 > Chairless Desk Corner
 
+static MyStringId DisplayName_Block_DeskChairlessCornerInv
+
+> Chairless Desk Corner Inv.
+
 static MyStringId DisplayName_Block_DeskCorner
 
 > Desk Corner
+
+static MyStringId DisplayName_Block_DeskCornerInv
+
+> Desk Corner Inv.
 
 static MyStringId DisplayName_Block_DiagonalWindow
 
@@ -6866,6 +6950,10 @@ static MyStringId DisplayName_Block_Electronics_Assembler
 static MyStringId DisplayName_Block_Embrasure
 
 > Embrasure
+
+static MyStringId DisplayName_Block_EngineerPlushie
+
+> Engineer Plushie
 
 static MyStringId DisplayName_Block_ExhaustPipe
 
@@ -6975,6 +7063,26 @@ static MyStringId DisplayName_Block_HalfCoverWall
 
 > Half Cover Wall
 
+static MyStringId DisplayName_Block_HalfCoverWallMirror
+
+> Half Cover Wall Mirrored
+
+static MyStringId DisplayName_Block_HalfGratedCatwalk
+
+> Half Grated Catwalk
+
+static MyStringId DisplayName_Block_HalfGratedCatwalkCenterRailing
+
+> Half Grated Catwalk Center Railing
+
+static MyStringId DisplayName_Block_HalfGratedCatwalkOuterRailing
+
+> Half Grated Catwalk Railing
+
+static MyStringId DisplayName_Block_HalfGratedCatwalkRailing
+
+> Half Grated Catwalk Straight
+
 static MyStringId DisplayName_Block_HalfHeavyArmorBlock
 
 > Half Heavy Armor Block
@@ -7003,9 +7111,17 @@ static MyStringId DisplayName_Block_HalfWindowCornerInv
 
 > Half Window Corner Inv.
 
+static MyStringId DisplayName_Block_HalfWindowDiagonal
+
+> Half Window Diagonal
+
 static MyStringId DisplayName_Block_HalfWindowInv
 
 > Half Window Inv.
+
+static MyStringId DisplayName_Block_HalfWindowRound
+
+> Half Window Round
 
 static MyStringId DisplayName_Block_HeatVent
 
@@ -7115,6 +7231,10 @@ static MyStringId DisplayName_Block_HeavyArmorInvCorner2TipSmooth
 
 > Heavy Armor Inv. Corner 2x1x1 Tip Smooth
 
+static MyStringId DisplayName_Block_HeavyArmorRaisedSlopedCorner
+
+> Heavy Armor Raised Sloped Corner
+
 static MyStringId DisplayName_Block_HeavyArmorSlope
 
 > Heavy Armor Slope
@@ -7155,6 +7275,42 @@ static MyStringId DisplayName_Block_HeavyArmorSlopedCornerTip
 
 > Sloped Corner Heavy Armor Tip
 
+static MyStringId DisplayName_Block_HeavyArmorSlopeTransition
+
+> Heavy Armor Slope Transition
+
+static MyStringId DisplayName_Block_HeavyArmorSlopeTransitionBase
+
+> Heavy Armor Slope Transition Base
+
+static MyStringId DisplayName_Block_HeavyArmorSlopeTransitionBaseMirrored
+
+> Heavy Armor Slope Transition Base Mirrored
+
+static MyStringId DisplayName_Block_HeavyArmorSlopeTransitionMirrored
+
+> Heavy Armor Slope Transition Mirrored
+
+static MyStringId DisplayName_Block_HeavyArmorSlopeTransitionTip
+
+> Heavy Armor Slope Transition Tip
+
+static MyStringId DisplayName_Block_HeavyArmorSlopeTransitionTipMirrored
+
+> Heavy Armor Slope Transition Tip Mirrored
+
+static MyStringId DisplayName_Block_HeavyArmorSquareSlopedCornerBase
+
+> Heavy Armor Square Sloped Corner Base
+
+static MyStringId DisplayName_Block_HeavyArmorSquareSlopedCornerTip
+
+> Heavy Armor Square Sloped Corner Tip
+
+static MyStringId DisplayName_Block_HeavyArmorSquareSlopedCornerTipInv
+
+> Heavy Armor Square Sloped Corner Tip Inv.
+
 static MyStringId DisplayName_Block_HeavyCalibreGun
 
 > Artillery
@@ -7178,6 +7334,10 @@ static MyStringId DisplayName_Block_HeavyRoundedArmorCorner
 static MyStringId DisplayName_Block_HeavyRoundedArmorSlope
 
 > Rounded Heavy Armor Slope
+
+static MyStringId DisplayName_Block_HeavytArmorSquareSlopedCornerTip
+
+> Heavy Armor Square Sloped Corner Tip Inv.
 
 static MyStringId DisplayName_Block_Hydrogen_Engine
 
@@ -7238,6 +7398,10 @@ static MyStringId DisplayName_Block_LabEquipment
 static MyStringId DisplayName_Block_Ladder
 
 > Ladder
+
+static MyStringId DisplayName_Block_LadderShaft
+
+> Ladder Shaft
 
 static MyStringId DisplayName_Block_LandingGear
 
@@ -7419,6 +7583,10 @@ static MyStringId DisplayName_Block_LightArmorInvCorner3Smooth
 
 > Light Armor Inv. Corner 3x1x1 Smooth
 
+static MyStringId DisplayName_Block_LightArmorRaisedSlopedCorner
+
+> Light Armor Raised Sloped Corner
+
 static MyStringId DisplayName_Block_LightArmorSlope
 
 > Light Armor Slope
@@ -7466,6 +7634,42 @@ static MyStringId DisplayName_Block_LightArmorSlopedCornerBase
 static MyStringId DisplayName_Block_LightArmorSlopedCornerTip
 
 > Sloped Corner Light Armor Tip
+
+static MyStringId DisplayName_Block_LightArmorSlopeTransition
+
+> Light Armor Slope Transition
+
+static MyStringId DisplayName_Block_LightArmorSlopeTransitionBase
+
+> Light Armor Slope Transition Base
+
+static MyStringId DisplayName_Block_LightArmorSlopeTransitionBaseMirrored
+
+> Light Armor Slope Transition Base Mirrored
+
+static MyStringId DisplayName_Block_LightArmorSlopeTransitionMirrored
+
+> Light Armor Slope Transition Mirrored
+
+static MyStringId DisplayName_Block_LightArmorSlopeTransitionTip
+
+> Light Armor Slope Transition Tip
+
+static MyStringId DisplayName_Block_LightArmorSlopeTransitionTipMirrored
+
+> Light Armor Slope Transition Tip Mirrored
+
+static MyStringId DisplayName_Block_LightArmorSquareSlopedCornerBase
+
+> Light Armor Square Sloped Corner Base
+
+static MyStringId DisplayName_Block_LightArmorSquareSlopedCornerTip
+
+> Light Armor Square Sloped Corner Tip
+
+static MyStringId DisplayName_Block_LightArmorSquareSlopedCornerTipInv
+
+> Light Armor Square Sloped Corner Tip Inv.
 
 static MyStringId DisplayName_Block_LightPanel
 
@@ -7559,6 +7763,10 @@ static MyStringId DisplayName_Block_NeonTubesBendUp
 
 > Neon Tubes Up
 
+static MyStringId DisplayName_Block_NeonTubesCircle
+
+> Neon Tubes Circle
+
 static MyStringId DisplayName_Block_NeonTubesCorner
 
 > Neon Tubes Corner
@@ -7582,6 +7790,10 @@ static MyStringId DisplayName_Block_NeonTubesStraightEnd1
 static MyStringId DisplayName_Block_NeonTubesStraightEnd2
 
 > Neon Tubes End 2
+
+static MyStringId DisplayName_Block_NeonTubesT
+
+> Neon Tubes T Shape
 
 static MyStringId DisplayName_Block_NeonTubesU
 
@@ -7762,6 +7974,10 @@ static MyStringId DisplayName_Block_Projector
 static MyStringId DisplayName_Block_Railgun
 
 > Railgun
+
+static MyStringId DisplayName_Block_RailingCenter
+
+> Railing Center
 
 static MyStringId DisplayName_Block_RailingCorner
 
@@ -8355,6 +8571,38 @@ static MyStringId DisplayName_Block_Window3x3FlatInv
 
 > Window 3x3 Flat Inv.
 
+static MyStringId DisplayName_Block_WindowRound
+
+> Round Window
+
+static MyStringId DisplayName_Block_WindowRoundCorner
+
+> Round Window Corner
+
+static MyStringId DisplayName_Block_WindowRoundCornerInv
+
+> Round Window Corner Inv.
+
+static MyStringId DisplayName_Block_WindowRoundFace
+
+> Round Window Face
+
+static MyStringId DisplayName_Block_WindowRoundFaceInv
+
+> Round Window Face Inv.
+
+static MyStringId DisplayName_Block_WindowRoundInv
+
+> Round Window Inv.
+
+static MyStringId DisplayName_Block_WindowRoundInwardsCorner
+
+> Round Window Inwards Corner
+
+static MyStringId DisplayName_Block_WindowRoundInwardsCornerInv
+
+> Round Window Inwards Corner Inv.
+
 static MyStringId DisplayName_Block_WindowWall
 
 > Window Wall
@@ -8478,6 +8726,10 @@ static MyStringId DisplayName_BlockGroup_MiscGroup
 static MyStringId DisplayName_BlockGroup_NeonTubes
 
 > Neon Tubes
+
+static MyStringId DisplayName_BlockGroup_RoundWindows
+
+> Round Windows
 
 static MyStringId DisplayName_BlockGroup_SeatsGroup
 
@@ -9302,6 +9554,10 @@ static MyStringId DisplayName_Item_ThrustComponents
 static MyStringId DisplayName_Item_UltimateAutomaticRifleGun_Mag_30rd
 
 > MR-30E Magazine
+
+static MyStringId DisplayName_Item_Uncraftable
+
+> Non-craftable
 
 static MyStringId DisplayName_Item_UraniumIngot
 
@@ -14847,9 +15103,17 @@ static MyStringId RadialMenuGroupTitle_Decoration4
 
 > Decoration #4
 
+static MyStringId RadialMenuGroupTitle_Decoration5
+
+> Decoration #5
+
 static MyStringId RadialMenuGroupTitle_GasLogistics
 
 > Gas & Logistics
+
+static MyStringId RadialMenuGroupTitle_Hitech
+
+> Hi-tech
 
 static MyStringId RadialMenuGroupTitle_LastUsed
 
@@ -14927,9 +15191,9 @@ static MyStringId RadialMenuGroupTitle_WheelsWeapons
 
 > Wheels & Weapons
 
-static MyStringId RadialMenuGroupTitle_WindowsAndHitech
+static MyStringId RadialMenuGroupTitle_Windows
 
-> Windows & Hi-tech
+> Windows
 
 static MyStringId RadialMenuSectionTitle_Modded
 
@@ -15591,6 +15855,14 @@ static MyStringId ScreenDebugAdminMenu_AdminTools
 
 > Admin Tools
 
+static MyStringId ScreenDebugAdminMenu_BanPlayer
+
+> Ban player
+
+static MyStringId ScreenDebugAdminMenu_BanPlayerTooltip
+
+> Ban player. Player no longer may join server
+
 static MyStringId ScreenDebugAdminMenu_CameraSmoothness
 
 > Camera Smoothness
@@ -15599,13 +15871,33 @@ static MyStringId ScreenDebugAdminMenu_Caption
 
 > Space Master
 
+static MyStringId ScreenDebugAdminMenu_CheaterRowTooltip
+
+> Reason: {0} Happened at: {1}
+
+static MyStringId ScreenDebugAdminMenu_Cheaters
+
+> Cheaters
+
 static MyStringId ScreenDebugAdminMenu_Cleanup
 
 > Trash Removal
 
+static MyStringId ScreenDebugAdminMenu_Clear
+
+> Clear selected
+
+static MyStringId ScreenDebugAdminMenu_ClearAll
+
+> Clear all
+
 static MyStringId ScreenDebugAdminMenu_Controlled
 
 > Controlled
+
+static MyStringId ScreenDebugAdminMenu_Date
+
+> Date
 
 static MyStringId ScreenDebugAdminMenu_Depower
 
@@ -15666,6 +15958,14 @@ static MyStringId ScreenDebugAdminMenu_KeepOriginalOwnershipOnPaste
 static MyStringId ScreenDebugAdminMenu_KeepOriginalOwnershipOnPasteTip
 
 > When grid is pasted keep original ownership and authorship.
+
+static MyStringId ScreenDebugAdminMenu_KickPlayer
+
+> Kick player
+
+static MyStringId ScreenDebugAdminMenu_KickPlayerTooltip
+
+> Kicks player. Player may return in some time.
 
 static MyStringId ScreenDebugAdminMenu_Match
 
@@ -15771,9 +16071,17 @@ static MyStringId ScreenDebugAdminMenu_Pcu
 
 > Ignore PCU limits
 
+static MyStringId ScreenDebugAdminMenu_Player
+
+> Player
+
 static MyStringId ScreenDebugAdminMenu_Powered
 
 > Powered
+
+static MyStringId ScreenDebugAdminMenu_Refresh
+
+> Refresh
 
 static MyStringId ScreenDebugAdminMenu_RemoveCharacterNotification
 
@@ -16062,6 +16370,14 @@ static MyStringId ScreenDebugAdminMenu_TeleportHereToolTip
 static MyStringId ScreenDebugAdminMenu_TimeOfDay
 
 > Time of day offset:
+
+static MyStringId ScreenDebugAdminMenu_UnbanPlayer
+
+> Unban player
+
+static MyStringId ScreenDebugAdminMenu_UnbanPlayerTooltip
+
+> Unban player. Player no longer may join server
 
 static MyStringId ScreenDebugAdminMenu_Untargetable
 
@@ -16690,6 +17006,10 @@ static MyStringId ScreenTerminalProduction_RequiredAndAvailable
 static MyStringId ScreenTerminalProduction_StoredMaterials
 
 > Stored materials:
+
+static MyStringId ScreenVictory_Draw
+
+> Draw
 
 static MyStringId ScreenVictory_Title
 
@@ -20050,6 +20370,10 @@ static MyStringId TradeScreenPopupAlreadyTrading
 static MyStringId TradeScreenPopupCancel
 
 > Player canceled the trade.
+
+static MyStringId TradeScreenPopupCancelMissingItems
+
+> Player is missing items for trade. Trade canceled.
 
 static MyStringId TradeScreenPopupDead
 

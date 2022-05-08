@@ -6,6 +6,8 @@
 public void WriteValue(IMyCubeBlock block, StringBuilder appendTo)
 ```
 
+Writes value for the action
+
 ### Parameters
 
 * [IMyCubeBlock](VRage.Game.ModAPI.Ingame.IMyCubeBlock) block

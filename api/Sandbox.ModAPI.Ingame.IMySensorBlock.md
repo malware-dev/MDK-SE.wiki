@@ -85,7 +85,7 @@ Describes sensor block (PB scripting interface)
 
 [MyDetectedEntityInfo LastDetectedEntity { get; }](Sandbox.ModAPI.Ingame.IMySensorBlock.LastDetectedEntity)
 
-> 
+> Gets the last detected entity
 
 [float LeftExtend { get; set; }](Sandbox.ModAPI.Ingame.IMySensorBlock.LeftExtend)
 
@@ -333,7 +333,7 @@ Describes sensor block (PB scripting interface)
 
 [void DetectedEntities(List&lt;MyDetectedEntityInfo&gt; entities)](Sandbox.ModAPI.Ingame.IMySensorBlock.DetectedEntities)
 
-> 
+> Gets the list of detected entities
 
 [void GetActions(List&lt;ITerminalAction&gt; resultList, Func&lt;ITerminalAction, bool&gt; collect = null)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.GetActions)
 
@@ -431,17 +431,23 @@ Describes sensor block (PB scripting interface)
 
 > _**Obsolete:** Use the setter of Enabled_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyFunctionalBlock](Sandbox.ModAPI.Ingame.IMyFunctionalBlock)_
 
 [void SetCustomName(string text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 
 [void SetCustomName(StringBuilder text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
+>   
+> Obsolete  
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 

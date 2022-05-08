@@ -291,15 +291,21 @@ Describes battery block (PB scripting interface)
 
 [bool OnlyDischarge { get; set; }](Sandbox.ModAPI.Ingame.IMyBatteryBlock.OnlyDischarge)
 
-> _**Obsolete:** Use ChargeMode instead_
+> _**Obsolete:** Use ChargeMode instead_  
+>   
+> Obsolete
 
 [bool OnlyRecharge { get; set; }](Sandbox.ModAPI.Ingame.IMyBatteryBlock.OnlyRecharge)
 
-> _**Obsolete:** Use ChargeMode instead_
+> _**Obsolete:** Use ChargeMode instead_  
+>   
+> Obsolete
 
 [bool SemiautoEnabled { get; set; }](Sandbox.ModAPI.Ingame.IMyBatteryBlock.SemiautoEnabled)
 
-> _**Obsolete:** Semi-auto is no longer a valid mode, if you want to check for Auto instead, use ChargeMode_
+> _**Obsolete:** Semi-auto is no longer a valid mode, if you want to check for Auto instead, use ChargeMode_  
+>   
+> Obsolete
 
 #### Methods
 
@@ -399,17 +405,23 @@ Describes battery block (PB scripting interface)
 
 > _**Obsolete:** Use the setter of Enabled_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyFunctionalBlock](Sandbox.ModAPI.Ingame.IMyFunctionalBlock)_
 
 [void SetCustomName(string text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 
 [void SetCustomName(StringBuilder text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
+>   
+> Obsolete  
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 

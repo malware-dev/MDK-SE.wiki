@@ -6,6 +6,8 @@
 public void Apply(IMyCubeBlock block)
 ```
 
+Applies action on the block
+
 ### Parameters
 
 * [IMyCubeBlock](VRage.Game.ModAPI.Ingame.IMyCubeBlock) block
@@ -14,6 +16,8 @@ public void Apply(IMyCubeBlock block)
 ```csharp
 public void Apply(IMyCubeBlock block, ListReader<TerminalActionParameter> terminalActionParameters)
 ```
+
+Applies action on the block with specific action parameters
 
 ### Parameters
 

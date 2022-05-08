@@ -6,7 +6,7 @@
 public float SteerSpeed { get; }
 ```
 
-Speed at which wheel steers.
+Obsolete
 
 ### Returns
 

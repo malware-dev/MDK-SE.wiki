@@ -23,7 +23,7 @@ UpdateType Mod
 
 UpdateType None
 
-> 
+> None
 
 UpdateType Once
 

@@ -6,6 +6,8 @@
 public enum MyJumpDriveStatus
 ```
 
+Describes jump drive status
+
 **Namespace:** [Sandbox.ModAPI.Ingame](Sandbox.ModAPI.Ingame)  
 **Assembly:** Sandbox.Common.dll
 
@@ -13,13 +15,13 @@ public enum MyJumpDriveStatus
 
 MyJumpDriveStatus Charging
 
-> 
+> Charging
 
 MyJumpDriveStatus Jumping
 
-> 
+> Jumping
 
 MyJumpDriveStatus Ready
 
-> 
+> Ready
 

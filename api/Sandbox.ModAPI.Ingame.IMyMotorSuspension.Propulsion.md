@@ -6,7 +6,7 @@
 public bool Propulsion { get; set; }
 ```
 
-Gets or sets whether suspension can propulse
+Gets or sets whether suspension has enabled propulsion
 
 ### Returns
 

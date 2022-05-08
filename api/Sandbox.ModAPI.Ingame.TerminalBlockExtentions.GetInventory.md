@@ -6,9 +6,13 @@
 public static IMyInventory GetInventory(this IMyTerminalBlock block, int index)
 ```
 
+Obsolete
+
 ### Returns
 
 [IMyInventory](VRage.Game.ModAPI.Ingame.IMyInventory)
+
+
 
 ### Parameters
 

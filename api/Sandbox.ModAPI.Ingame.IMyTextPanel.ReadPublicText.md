@@ -6,6 +6,8 @@
 public void ReadPublicText(StringBuilder buffer, bool append = default)
 ```
 
+Obsolete
+
 ### Parameters
 
 * [StringBuilder](https://docs.microsoft.com/en-us/dotnet/api/System.Text.StringBuilder?view=netframework-4.6) buffer

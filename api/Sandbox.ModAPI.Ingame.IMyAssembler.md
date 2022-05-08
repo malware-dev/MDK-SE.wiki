@@ -301,7 +301,9 @@ Describes assembler block (PB scripting interface)
 
 [bool DisassembleEnabled { get; }](Sandbox.ModAPI.Ingame.IMyAssembler.DisassembleEnabled)
 
-> _**Obsolete:** Use the Mode property_
+> _**Obsolete:** Use the Mode property_  
+>   
+> Gets whether this assembler has disassemble mode enabled
 
 #### Methods
 
@@ -479,17 +481,23 @@ Describes assembler block (PB scripting interface)
 
 > _**Obsolete:** Use the setter of Enabled_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyFunctionalBlock](Sandbox.ModAPI.Ingame.IMyFunctionalBlock)_
 
 [void SetCustomName(string text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 
 [void SetCustomName(StringBuilder text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
+>   
+> Obsolete  
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 

@@ -1,0 +1,14 @@
+← [Index](Api-Index) ← [Namespace Index](Namespace-Index) ← [MySpaceTexts](Sandbox.Game.Localization.MySpaceTexts)
+
+### Summary
+
+```csharp
+public static MyStringId DisplayName_Block_Suspension1x1
+```
+
+Wheel Suspension 1x1 Right
+
+### Returns
+
+MyStringId <sub>prohibited</sub>
+

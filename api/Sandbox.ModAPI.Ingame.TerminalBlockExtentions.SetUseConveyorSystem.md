@@ -6,6 +6,8 @@
 public static void SetUseConveyorSystem(this IMyTerminalBlock block, bool use)
 ```
 
+Obsolete
+
 ### Parameters
 
 * [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock) block

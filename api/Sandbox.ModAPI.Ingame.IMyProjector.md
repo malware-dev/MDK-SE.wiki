@@ -295,27 +295,39 @@ Describes projector block (PB scripting interface)
 
 [int ProjectionOffsetX { get; }](Sandbox.ModAPI.Ingame.IMyProjector.ProjectionOffsetX)
 
-> _**Obsolete:** Use ProjectionOffset vector instead._
+> _**Obsolete:** Use ProjectionOffset vector instead._  
+>   
+> Obsolete
 
 [int ProjectionOffsetY { get; }](Sandbox.ModAPI.Ingame.IMyProjector.ProjectionOffsetY)
 
-> _**Obsolete:** Use ProjectionOffset vector instead._
+> _**Obsolete:** Use ProjectionOffset vector instead._  
+>   
+> Obsolete
 
 [int ProjectionOffsetZ { get; }](Sandbox.ModAPI.Ingame.IMyProjector.ProjectionOffsetZ)
 
-> _**Obsolete:** Use ProjectionOffset vector instead._
+> _**Obsolete:** Use ProjectionOffset vector instead._  
+>   
+> Obsolete
 
 [int ProjectionRotX { get; }](Sandbox.ModAPI.Ingame.IMyProjector.ProjectionRotX)
 
-> _**Obsolete:** Use ProjectionRotation vector instead._
+> _**Obsolete:** Use ProjectionRotation vector instead._  
+>   
+> Obsolete
 
 [int ProjectionRotY { get; }](Sandbox.ModAPI.Ingame.IMyProjector.ProjectionRotY)
 
-> _**Obsolete:** Use ProjectionRotation vector instead._
+> _**Obsolete:** Use ProjectionRotation vector instead._  
+>   
+> Obsolete
 
 [int ProjectionRotZ { get; }](Sandbox.ModAPI.Ingame.IMyProjector.ProjectionRotZ)
 
-> _**Obsolete:** Use ProjectionRotation vector instead._
+> _**Obsolete:** Use ProjectionRotation vector instead._  
+>   
+> Obsolete
 
 #### Methods
 
@@ -425,17 +437,23 @@ Describes projector block (PB scripting interface)
 
 > _**Obsolete:** Use the setter of Enabled_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyFunctionalBlock](Sandbox.ModAPI.Ingame.IMyFunctionalBlock)_
 
 [void SetCustomName(string text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 
 [void SetCustomName(StringBuilder text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
+>   
+> Obsolete  
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 

@@ -6,6 +6,8 @@
 public void SetShowOnScreen(ShowTextOnScreenFlag set)
 ```
 
+Obsolete
+
 ### Parameters
 
 * [ShowTextOnScreenFlag](VRage.Game.GUI.TextPanel.ShowTextOnScreenFlag) set

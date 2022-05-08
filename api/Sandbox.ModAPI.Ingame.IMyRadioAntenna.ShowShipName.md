@@ -6,7 +6,7 @@
 public bool ShowShipName { get; set; }
 ```
 
-Gets or sets show shipname on hud
+Gets or sets show ship name on hud
 
 ### Returns
 

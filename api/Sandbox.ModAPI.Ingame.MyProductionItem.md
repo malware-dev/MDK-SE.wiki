@@ -6,6 +6,8 @@
 public struct MyProductionItem
 ```
 
+Implements production block item
+
 **Namespace:** [Sandbox.ModAPI.Ingame](Sandbox.ModAPI.Ingame)  
 **Assembly:** Sandbox.Common.dll
 
@@ -13,15 +15,15 @@ public struct MyProductionItem
 
 [MyFixedPoint Amount](Sandbox.ModAPI.Ingame.MyProductionItem.Amount)
 
-> 
+> Gets or sets the amount
 
 [MyDefinitionId BlueprintId](Sandbox.ModAPI.Ingame.MyProductionItem.BlueprintId)
 
-> 
+> Gets or sets the blueprint id
 
 [uint ItemId](Sandbox.ModAPI.Ingame.MyProductionItem.ItemId)
 
-> 
+> Gets or sets the item id
 
 #### Constructors
 

@@ -6,6 +6,8 @@
 public struct TerminalActionParameter
 ```
 
+Implements terminal action parameter
+
 **Namespace:** [Sandbox.ModAPI.Ingame](Sandbox.ModAPI.Ingame)  
 **Assembly:** Sandbox.Common.dll
 
@@ -17,17 +19,17 @@ public struct TerminalActionParameter
 
 [TypeCode TypeCode](Sandbox.ModAPI.Ingame.TerminalActionParameter.TypeCode)
 
-> 
+> Gets the type code
 
 [object Value](Sandbox.ModAPI.Ingame.TerminalActionParameter.Value)
 
-> 
+> Gets the value
 
 #### Properties
 
 [bool IsEmpty { get; }](Sandbox.ModAPI.Ingame.TerminalActionParameter.IsEmpty)
 
-> 
+> Gets whether this action is empty
 
 #### Methods
 
@@ -41,5 +43,5 @@ public struct TerminalActionParameter
 
 [MyObjectBuilder_ToolbarItemActionParameter GetObjectBuilder()](Sandbox.ModAPI.Ingame.TerminalActionParameter.GetObjectBuilder)
 
-> 
+> Gets object builder for the action
 

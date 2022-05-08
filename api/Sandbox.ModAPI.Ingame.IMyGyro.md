@@ -25,7 +25,7 @@ Describes gyroscope block (PB scripting interface)
 
 [bool GyroOverride { get; set; }](Sandbox.ModAPI.Ingame.IMyGyro.GyroOverride)
 
-> 
+> Gets or set whether this gyro has enabled override
 
 [float GyroPower { get; set; }](Sandbox.ModAPI.Ingame.IMyGyro.GyroPower)
 
@@ -33,15 +33,15 @@ Describes gyroscope block (PB scripting interface)
 
 [float Pitch { get; set; }](Sandbox.ModAPI.Ingame.IMyGyro.Pitch)
 
-> 
+> Gets or set the pitch angle
 
 [float Roll { get; set; }](Sandbox.ModAPI.Ingame.IMyGyro.Roll)
 
-> 
+> Gets or set the roll angle
 
 [float Yaw { get; set; }](Sandbox.ModAPI.Ingame.IMyGyro.Yaw)
 
-> 
+> Gets or sets the yaw angle
 
 [SerializableDefinitionId BlockDefinition { get; }](VRage.Game.ModAPI.Ingame.IMyCubeBlock.BlockDefinition)
 
@@ -363,17 +363,23 @@ Describes gyroscope block (PB scripting interface)
 
 > _**Obsolete:** Use the setter of Enabled_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyFunctionalBlock](Sandbox.ModAPI.Ingame.IMyFunctionalBlock)_
 
 [void SetCustomName(string text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
 >   
+> Obsolete  
+>   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 
 [void SetCustomName(StringBuilder text)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SetCustomName)
 
 > _**Obsolete:** Use the setter of Customname_  
+>   
+> Obsolete  
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 

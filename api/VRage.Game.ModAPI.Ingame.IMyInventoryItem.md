@@ -6,6 +6,8 @@
 public interface IMyInventoryItem
 ```
 
+Describes item stack in inventory (program block interface)
+
 **Namespace:** [VRage.Game.ModAPI.Ingame](VRage.Game.ModAPI.Ingame)  
 **Assembly:** VRage.Game.dll
 

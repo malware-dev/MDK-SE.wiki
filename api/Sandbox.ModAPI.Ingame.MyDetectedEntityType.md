@@ -6,6 +6,8 @@
 public enum MyDetectedEntityType
 ```
 
+Describes detected entity type
+
 **Namespace:** [Sandbox.ModAPI.Ingame](Sandbox.ModAPI.Ingame)  
 **Assembly:** Sandbox.Common.dll
 
@@ -13,45 +15,45 @@ public enum MyDetectedEntityType
 
 MyDetectedEntityType Asteroid
 
-> 
+> Asteroid
 
 MyDetectedEntityType CharacterHuman
 
-> 
+> Character human
 
 MyDetectedEntityType CharacterOther
 
-> 
+> Character other
 
 MyDetectedEntityType FloatingObject
 
-> 
+> Floating object
 
 MyDetectedEntityType LargeGrid
 
-> 
+> Large grid
 
 MyDetectedEntityType Meteor
 
-> 
+> Meteor
 
 MyDetectedEntityType Missile
 
-> 
+> Missile
 
 MyDetectedEntityType None
 
-> 
+> None
 
 MyDetectedEntityType Planet
 
-> 
+> Planet
 
 MyDetectedEntityType SmallGrid
 
-> 
+> Small grid
 
 MyDetectedEntityType Unknown
 
-> 
+> Unknown
 

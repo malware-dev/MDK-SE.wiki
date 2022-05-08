@@ -6,9 +6,13 @@
 public bool WritePrivateTitle(string value, bool append = default)
 ```
 
+Obsolete
+
 ### Returns
 
 [bool](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean?view=netframework-4.6)
+
+
 
 ### Parameters
 

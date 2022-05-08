@@ -6,6 +6,8 @@
 public enum FlightMode
 ```
 
+Describes flight mode
+
 **Namespace:** [Sandbox.ModAPI.Ingame](Sandbox.ModAPI.Ingame)  
 **Assembly:** Sandbox.Common.dll
 
@@ -13,13 +15,13 @@ public enum FlightMode
 
 FlightMode Circle
 
-> 
+> Circle
 
 FlightMode OneWay
 
-> 
+> One Way
 
 FlightMode Patrol
 
-> 
+> Patrol
 

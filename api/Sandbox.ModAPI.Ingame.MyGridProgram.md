@@ -38,7 +38,7 @@ public void Main()
 
 [IMyIntergridCommunicationSystem IGC { get; }](Sandbox.ModAPI.Ingame.MyGridProgram.IGC)
 
-> 
+> Gets IGC instance
 
 [IMyProgrammableBlock Me { get; protected set; }](Sandbox.ModAPI.Ingame.MyGridProgram.Me)
 

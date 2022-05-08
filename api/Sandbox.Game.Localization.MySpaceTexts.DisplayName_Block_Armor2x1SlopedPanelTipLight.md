@@ -1,0 +1,14 @@
+← [Index](Api-Index) ← [Namespace Index](Namespace-Index) ← [MySpaceTexts](Sandbox.Game.Localization.MySpaceTexts)
+
+### Summary
+
+```csharp
+public static MyStringId DisplayName_Block_Armor2x1SlopedPanelTipLight
+```
+
+Light Armor Panel 2x1 Slope Tip
+
+### Returns
+
+MyStringId <sub>prohibited</sub>
+
