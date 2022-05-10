@@ -56,7 +56,7 @@ Thus:
 A Space Engineers world matrix maps a vector from a entity's **body space** to **world space**.
 (Blocks and CubeGrids have world matrices as well as most other objects in the game!)
 
-![](https://i.imgur.com/i3G79KY.png)
+![](https://imgur.com/kRzqhBi.png)
 
 The first 3 rows of the World Matrix specify the **orientation** of the body's **direction vectors** in **world space**. The 4th row specifies the location of the **body frame** within the **world frame**.
 (The 0's and the 1 in the last column are simply placeholders since Vrage's matrices are 4x4)
