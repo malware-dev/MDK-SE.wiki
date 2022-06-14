@@ -2,9 +2,9 @@ If you need a block's orientation for whatever reason, an easy way to tell is by
 
 ![Rotation hints cube image](https://i.imgur.com/vRbN55c.png)
 
-If you don't see it, cycle HUD and/or re-enable it from Game -> Options.
+If you don't see it: cycle HUD until block descriptions show up, and if still not there then re-enable it from Options -> Game -> Show Rotation Hints.
 
-The cube has Red/Green/Blue sides, those point towards Right/Up/Back (the +X/Y/Z directions), and that's pretty much it!
+The cube has **Red/Green/Blue** sides, those point towards **Right/Up/Back** (the +X/Y/Z directions), and that's pretty much it!
 
 In the case of the piston above, it extends towards Up/Y.
 
