@@ -1,6 +1,6 @@
 If you need a block's orientation for whatever reason, an easy way to tell is by looking at its rotation hints cube while holding the block, see it top-right in this screenshot:
 
-![Rotation hints cube image](images\wiki-rotation-hints-cube.jpg)
+![Rotation hints cube image](https://i.imgur.com/vRbN55c.png)
 
 If you don't see it, cycle HUD and/or re-enable it from Game -> Options.
 
