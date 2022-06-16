@@ -34,6 +34,7 @@
   * [Handling Configuration and Storage](Handling-configuration-and-storage)
   * [The EntityId](The-Entity-Id)
   * [Debugging Your Scripts](Debugging-Your-Scripts)
+      * [Visual debug with a mod](Visual-debug-with-a-mod)
       * [Debugging with dnSpy](Advanced-debugging-with-dnSpy)
       * [dnSpy tips and tricks](Advanced-dnSpy-tips-and-tricks)
       * [Profiling the Game](Advanced-Profiling-The-Game)
