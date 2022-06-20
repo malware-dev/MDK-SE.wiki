@@ -24,9 +24,9 @@ Local variables are optimized out so in order to see their values when execution
 
 ![dnSpy locals window - variables can't be evaluated](images/wiki-dnspy-nolocals.jpg)
 
-**Note:** Simply attaching dnSpy to the game will cause any future in-game compilations to be built unoptimized for the duration of the game session. (mods recompile on world load, PBs can be recompiled in terminal), that means you don't need to launch the game through dnSpy to debug PB/mod code effectively.
+Simply attaching dnSpy to the game will cause any future in-game compilations to be built unoptimized for the duration of the game session, that means you don't need to launch the game from dnSpy to debug PB/mod code effectively. (mods recompile on world load, PBs can be recompiled in terminal)
 
-But for game's code you need to start the game with dnSpy in order to load its libraries as unoptimized, see below on how to properly do that.
+For game's local variables to have readable values you need to start the game with dnSpy in order to load its libraries as unoptimized, see below on how to properly do that.
 
 **Note:** Starting the game with dnSpy will run noticeably slower.
 
