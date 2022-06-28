@@ -24,6 +24,8 @@ The basic steps for attaching dnSpy to the game and to monitor for an exception.
 
 2. dnSpy: `Debug -> Attach to process (Ctrl+Alt+P)` and double click SpaceEngineers.exe from that list.
 
+   If you cannot see SE there and you have the NET framework dnSpy and ran the 64bit exe, then it might require running dnSpy as admin.
+
 3. dnSpy: `Debug -> Windows -> Exception settings (Ctrl+Alt+E)` and pick what exceptions you want to catch.
 
    For example: search `null` and check `NullReferenceException`, the most common exception.
