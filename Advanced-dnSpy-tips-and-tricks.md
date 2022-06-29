@@ -12,9 +12,10 @@ When dnSpy is attached and the game goes over your breakpoints it will pause the
 
 Mods and PB scripts are compiled in memory and can be found in Debug -> Windows -> Modules (Ctrl+Alt+U, requires dnSpy to be attached) at the end, PB scripts have `<EntityId>-<CustomName>.dll` name format.
 
-When you recompile a PB or reload a world the scripts are compiled into *new modules*, that means you need to open the new one.
-
-Or you can avoid that module fiddling and just throw exceptions inside a try-catch in your own code to act like a breakpoint (relevant: [Catching errors (exceptions)](Advanced-debugging-with-dnSpy#catching-errors-exceptions)).
+**Note:** When you recompile a PB or reload a world the scripts are compiled into *new modules*, that means you need to open the new one and add/move your breakpoints there.  
+Or you can avoid that assembly/module fiddling and just throw exceptions inside a try-catch in your own code to act like a breakpoint:  
+`try { throw new InvalidOperationException("break my point") } catch(Exception) {}`  
+(relevant: [Catching errors (exceptions)](Advanced-debugging-with-dnSpy#catching-errors-exceptions)).
 
 
 
