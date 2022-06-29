@@ -14,8 +14,8 @@ Mods and PB scripts are compiled in memory and can be found in Debug -> Windows 
 
 **Note:** When you recompile a PB or reload a world the scripts are compiled into *new modules*, that means you need to open the new one and add/move your breakpoints there.  
 Or you can avoid that assembly/module fiddling and just throw exceptions inside a try-catch in your own code to act like a breakpoint:  
-`try { throw new InvalidOperationException("break my point") } catch(Exception) {}`  
-(relevant: [Catching errors (exceptions)](Advanced-debugging-with-dnSpy#catching-errors-exceptions)).
+`try { throw new InvalidOperationException("break my point") } catch(Exception) {}` (relevant: [Catching errors (exceptions)](Advanced-debugging-with-dnSpy#catching-errors-exceptions)).  
+**Warning:** This is NOT normal code but merely a trick for debugging, you should not be ignoring real exceptions with an empty catch block like above.
 
 
 
