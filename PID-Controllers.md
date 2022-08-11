@@ -121,126 +121,125 @@ Due to the tendency for high error integrals to cause oscillations, the latter 3
 
 /// <summary>
 /// Discrete time PID controller class.
-/// (Whiplash141 - 11/22/2018)
+/// Last edited: 2022/08/11 - Whiplash141
 /// </summary>
 public class PID
 {
-	readonly double _kP = 0;
-	readonly double _kI = 0;
-	readonly double _kD = 0;
-	
-	double _timeStep = 0;
-	double _inverseTimeStep = 0;
-	double _errorSum = 0;
-	double _lastError = 0;
-	bool _firstRun = true;
-	
-	public double Value { get; private set; }
+    public double Kp { get; set; } = 0;
+    public double Ki { get; set; } = 0;
+    public double Kd { get; set; } = 0;
+    public double Value { get; private set; }
 
-	public PID(double kP, double kI, double kD, double timeStep)
-	{
-		_kP = kP;
-		_kI = kI;
-		_kD = kD;
-		_timeStep = timeStep;
-		_inverseTimeStep = 1 / _timeStep;
-	}
+    double _timeStep = 0;
+    double _inverseTimeStep = 0;
+    double _errorSum = 0;
+    double _lastError = 0;
+    bool _firstRun = true;
 
-	protected virtual double GetIntegral(double currentError, double errorSum, double timeStep)
-	{
-		return errorSum + currentError * timeStep;
-	}
+    public PID(double kp, double ki, double kd, double timeStep)
+    {
+        Kp = kp;
+        Ki = ki;
+        Kd = kd;
+        _timeStep = timeStep;
+        _inverseTimeStep = 1 / _timeStep;
+    }
 
-	public double Control(double error)
-	{
-		//Compute derivative term
-		var errorDerivative = (error - _lastError) * _inverseTimeStep;
+    protected virtual double GetIntegral(double currentError, double errorSum, double timeStep)
+    {
+        return errorSum + currentError * timeStep;
+    }
 
-		if (_firstRun)
-		{
-			errorDerivative = 0;
-			_firstRun = false;
-		}
+    public double Control(double error)
+    {
+        //Compute derivative term
+        double errorDerivative = (error - _lastError) * _inverseTimeStep;
 
-		//Get error sum
-		_errorSum = GetIntegral(error, _errorSum, _timeStep);
+        if (_firstRun)
+        {
+            errorDerivative = 0;
+            _firstRun = false;
+        }
 
-		//Store this error as last error
-		_lastError = error;
+        //Get error sum
+        _errorSum = GetIntegral(error, _errorSum, _timeStep);
 
-		//Construct output
-		this.Value = _kP * error + _kI * _errorSum + _kD * errorDerivative;
-		return this.Value;
-	}
+        //Store this error as last error
+        _lastError = error;
 
-	public double Control(double error, double timeStep)
-	{
-		if (timeStep != _timeStep)
-		{
-			_timeStep = timeStep;
-			_inverseTimeStep = 1 / _timeStep;
-		}
-		return Control(error);
-	}
+        //Construct output
+        Value = Kp * error + Ki * _errorSum + Kd * errorDerivative;
+        return Value;
+    }
 
-	public void Reset()
-	{
-		_errorSum = 0;
-		_lastError = 0;
-		_firstRun = true;
-	}
+    public double Control(double error, double timeStep)
+    {
+        if (timeStep != _timeStep)
+        {
+            _timeStep = timeStep;
+            _inverseTimeStep = 1 / _timeStep;
+        }
+        return Control(error);
+    }
+
+    public void Reset()
+    {
+        _errorSum = 0;
+        _lastError = 0;
+        _firstRun = true;
+    }
 }
 
 public class DecayingIntegralPID : PID
 {
-	readonly double _decayRatio;
+    readonly double _decayRatio;
 
-	public DecayingIntegralPID(double kP, double kI, double kD, double timeStep, double decayRatio) : base(kP, kI, kD, timeStep)
-	{
-		_decayRatio = decayRatio;
-	}
+    public DecayingIntegralPID(double kp, double ki, double kd, double timeStep, double decayRatio) : base(kp, ki, kd, timeStep)
+    {
+        _decayRatio = decayRatio;
+    }
 
-	protected override double GetIntegral(double currentError, double errorSum, double timeStep)
-	{
-		return errorSum = errorSum * (1.0 - _decayRatio) + currentError * timeStep;
-	}
+    protected override double GetIntegral(double currentError, double errorSum, double timeStep)
+    {
+        return errorSum * (1.0 - _decayRatio) + currentError * timeStep;
+    }
 }
 
 public class ClampedIntegralPID : PID
 {
-	readonly double _upperBound;
-	readonly double _lowerBound;
+    readonly double _upperBound;
+    readonly double _lowerBound;
 
-	public ClampedIntegralPID(double kP, double kI, double kD, double timeStep, double lowerBound, double upperBound) : base (kP, kI, kD, timeStep)
-	{
-		_upperBound = upperBound;
-		_lowerBound = lowerBound;
-	}
+    public ClampedIntegralPID(double kp, double ki, double kd, double timeStep, double lowerBound, double upperBound) : base(kp, ki, kd, timeStep)
+    {
+        _upperBound = upperBound;
+        _lowerBound = lowerBound;
+    }
 
-	protected override double GetIntegral(double currentError, double errorSum, double timeStep)
-	{
-		errorSum = errorSum + currentError * timeStep;
-		return Math.Min(_upperBound, Math.Max(errorSum, _lowerBound));
-	}
+    protected override double GetIntegral(double currentError, double errorSum, double timeStep)
+    {
+        errorSum = errorSum + currentError * timeStep;
+        return Math.Min(_upperBound, Math.Max(errorSum, _lowerBound));
+    }
 }
 
 public class BufferedIntegralPID : PID
 {
-	readonly Queue<double> _integralBuffer = new Queue<double>();
-	readonly int _bufferSize = 0;
+    readonly Queue<double> _integralBuffer = new Queue<double>();
+    readonly int _bufferSize = 0;
 
-	public BufferedIntegralPID(double kP, double kI, double kD, double timeStep, int bufferSize) : base(kP, kI, kD, timeStep)
-	{
-		_bufferSize = bufferSize;
-	}
+    public BufferedIntegralPID(double kp, double ki, double kd, double timeStep, int bufferSize) : base(kp, ki, kd, timeStep)
+    {
+        _bufferSize = bufferSize;
+    }
 
-	protected override double GetIntegral(double currentError, double errorSum, double timeStep)
-	{
-		if (_integralBuffer.Count == _bufferSize)
-			_integralBuffer.Dequeue();
-		_integralBuffer.Enqueue(currentError * timeStep);
-		return _integralBuffer.Sum();
-	}
+    protected override double GetIntegral(double currentError, double errorSum, double timeStep)
+    {
+        if (_integralBuffer.Count == _bufferSize)
+            _integralBuffer.Dequeue();
+        _integralBuffer.Enqueue(currentError * timeStep);
+        return _integralBuffer.Sum();
+    }
 }
 
 #endregion
@@ -316,23 +315,22 @@ void Main(string arg, UpdateType updateSource)
 
 public class PID
 {
-    readonly double _kP = 0;
-    readonly double _kI = 0;
-    readonly double _kD = 0;
-    
+    public double Kp { get; set; } = 0;
+    public double Ki { get; set; } = 0;
+    public double Kd { get; set; } = 0;
+    public double Value { get; private set; }
+
     double _timeStep = 0;
     double _inverseTimeStep = 0;
     double _errorSum = 0;
     double _lastError = 0;
     bool _firstRun = true;
-    
-    public double Value { get; private set; }
 
-    public PID(double kP, double kI, double kD, double timeStep)
+    public PID(double kp, double ki, double kd, double timeStep)
     {
-        _kP = kP;
-        _kI = kI;
-        _kD = kD;
+        Kp = kp;
+        Ki = ki;
+        Kd = kd;
         _timeStep = timeStep;
         _inverseTimeStep = 1 / _timeStep;
     }
@@ -345,7 +343,7 @@ public class PID
     public double Control(double error)
     {
         //Compute derivative term
-        var errorDerivative = (error - _lastError) * _inverseTimeStep;
+        double errorDerivative = (error - _lastError) * _inverseTimeStep;
 
         if (_firstRun)
         {
@@ -360,8 +358,8 @@ public class PID
         _lastError = error;
 
         //Construct output
-        this.Value = _kP * error + _kI * _errorSum + _kD * errorDerivative;
-        return this.Value;
+        Value = Kp * error + Ki * _errorSum + Kd * errorDerivative;
+        return Value;
     }
 
     public double Control(double error, double timeStep)
