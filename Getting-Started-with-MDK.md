@@ -11,7 +11,7 @@ Note: Visual Studio 2017 is no longer supported.  Visual Studio 2019 is required
 Download the extension from here:
 https://github.com/malware-dev/MDK-SE/releases
 
-In most circumstances you will be interested in downloading the file named **MDK.vsix**. This is a installer package format used by Visual Studio to install extensions.
+In most circumstances you will be interested in downloading the file named **MDK.vsix**. This is a installer package format used by Visual Studio to install extensions. Double-click it to install it - _after_ installing Visual Studio.
 
 You should stay away from any pre-release builds unless you know what you're doing, or if you are kind enough to want to help me test. Just be aware that pre-release builds are bound to be particularly buggy, and might even break script projects, so you certainly shouldn't use them for your more complicated scripts.
 
