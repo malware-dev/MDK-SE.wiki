@@ -4,7 +4,7 @@ First of all, obviously, you need to make sure you have installed Visual Studio 
 https://docs.microsoft.com/en-us/visualstudio/releases/2019/release-notes  
 https://www.visualstudio.com/vs/getting-started/
 
-Note: Visual Studio 2017 is no longer supported.  Visual Studio 2019 is required.
+Note: Visual Studio 2017 is no longer supported.  Visual Studio 2019 is required. 2022 is not yet supported.
 
 
 ### Step 2
