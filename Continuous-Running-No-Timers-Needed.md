@@ -8,6 +8,8 @@ A programmable block can be configured to run itself in given intervals without 
   The programmable block is automatically run every 10 ticks.
 * `UpdateFrequency.Update100`:
   The programmable block is automatically run every 100 ticks.
+* `UpdateFrequency.None`:
+  The default value. No automatic repetition, just a single run like normal.
 
 It is recommended that you set this property in the programmable block's constructor, but you are free to alter this flag whenever you need to.
 
