@@ -33,7 +33,7 @@ For game's local variables to have readable values you need to start the game wi
 
 ##### Starting the game with dnSpy:
 
-1. Download: [steam_appid.txt](binaries/steam_appid.txt) as a file
+1. Download this file: <a href="binaries/steam_appid.txt" download>steam_appid.txt</a>
 
 2. Place `steam_appid.txt` in the game's Bin64 (e.g. `<Steam>/SteamApps/common/SpaceEngineers/Bin64`)
 
