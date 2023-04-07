@@ -135,7 +135,7 @@ public void EchoToLCD(string text)
     // Append the text and a newline to the logging LCD
     // A nice little C# trick here:
     // - The ?. after _logOutput means "call only if _logOutput is not null".
-    _logOutput?.WritePublicText($"{text}\n", true);
+    _logOutput?.WriteText($"{text}\n", true);
 }
 ```
 Putting a $ in front of the string literal makes it a [string interpolation](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/interpolated-strings).
