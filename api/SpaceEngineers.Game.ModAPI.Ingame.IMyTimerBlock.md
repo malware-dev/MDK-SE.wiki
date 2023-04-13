@@ -17,6 +17,8 @@ public interface IMyTimerBlock: IMyFunctionalBlock, IMyTerminalBlock, IMyCubeBlo
 
 **Type Definitions:**  
 * MyObjectBuilder_TimerBlock/TimerBlockLarge  
+* MyObjectBuilder_TimerBlock/TimerBlockReskinLarge  
+* MyObjectBuilder_TimerBlock/TimerBlockReskinSmall  
 * MyObjectBuilder_TimerBlock/TimerBlockSmall
 
 #### Properties

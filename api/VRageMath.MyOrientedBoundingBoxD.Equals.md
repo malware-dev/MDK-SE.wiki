@@ -3,7 +3,7 @@
 ### Summary
 
 ```csharp
-public bool Equals(MyOrientedBoundingBox other)
+public bool Equals(MyOrientedBoundingBoxD other)
 ```
 
 ### Returns
@@ -12,7 +12,7 @@ public bool Equals(MyOrientedBoundingBox other)
 
 ### Parameters
 
-* [MyOrientedBoundingBox](VRageMath.MyOrientedBoundingBox) other
+* [MyOrientedBoundingBoxD](VRageMath.MyOrientedBoundingBoxD) other
 ### Summary
 
 ```csharp

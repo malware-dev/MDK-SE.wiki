@@ -2,6 +2,7 @@
 
 # Sandbox.ModAPI.Ingame
 
+**[BroadcasterShortInfo](Sandbox.ModAPI.Ingame.BroadcasterShortInfo)**  
 **[ChargeMode](Sandbox.ModAPI.Ingame.ChargeMode)**  
 **[DoorStatus](Sandbox.ModAPI.Ingame.DoorStatus)**  
 **[FlightMode](Sandbox.ModAPI.Ingame.FlightMode)**  
@@ -11,6 +12,12 @@
 **[IMyAirtightSlideDoor](Sandbox.ModAPI.Ingame.IMyAirtightSlideDoor)**  
 **[IMyAssembler](Sandbox.ModAPI.Ingame.IMyAssembler)**  
 **[IMyAttachableTopBlock](Sandbox.ModAPI.Ingame.IMyAttachableTopBlock)**  
+**[IMyAttackPatternComponent](Sandbox.ModAPI.Ingame.IMyAttackPatternComponent)**  
+**[IMyAutopilotWaypoint](Sandbox.ModAPI.Ingame.IMyAutopilotWaypoint)**  
+**[IMyBasicMissionBlock](Sandbox.ModAPI.Ingame.IMyBasicMissionBlock)**  
+**[IMyBasicMissionComponent](Sandbox.ModAPI.Ingame.IMyBasicMissionComponent)**  
+**[IMyBasicMissionFollowHome](Sandbox.ModAPI.Ingame.IMyBasicMissionFollowHome)**  
+**[IMyBasicMissionFollowPlayer](Sandbox.ModAPI.Ingame.IMyBasicMissionFollowPlayer)**  
 **[IMyBatteryBlock](Sandbox.ModAPI.Ingame.IMyBatteryBlock)**  
 **[IMyBeacon](Sandbox.ModAPI.Ingame.IMyBeacon)**  
 **[IMyBlockGroup](Sandbox.ModAPI.Ingame.IMyBlockGroup)**  
@@ -24,8 +31,12 @@
 **[IMyConveyorTube](Sandbox.ModAPI.Ingame.IMyConveyorTube)**  
 **[IMyCryoChamber](Sandbox.ModAPI.Ingame.IMyCryoChamber)**  
 **[IMyDecoy](Sandbox.ModAPI.Ingame.IMyDecoy)**  
+**[IMyDefensiveCombatBlock](Sandbox.ModAPI.Ingame.IMyDefensiveCombatBlock)**  
 **[IMyDoor](Sandbox.ModAPI.Ingame.IMyDoor)**  
+**[IMyEmotionControllerBlock](Sandbox.ModAPI.Ingame.IMyEmotionControllerBlock)**  
+**[IMyEventControllerBlock](Sandbox.ModAPI.Ingame.IMyEventControllerBlock)**  
 **[IMyExtendedPistonBase](Sandbox.ModAPI.Ingame.IMyExtendedPistonBase)**  
+**[IMyFlightMovementBlock](Sandbox.ModAPI.Ingame.IMyFlightMovementBlock)**  
 **[IMyFunctionalBlock](Sandbox.ModAPI.Ingame.IMyFunctionalBlock)**  
 **[IMyGasGenerator](Sandbox.ModAPI.Ingame.IMyGasGenerator)**  
 **[IMyGasTank](Sandbox.ModAPI.Ingame.IMyGasTank)**  
@@ -45,10 +56,16 @@
 **[IMyMotorRotor](Sandbox.ModAPI.Ingame.IMyMotorRotor)**  
 **[IMyMotorStator](Sandbox.ModAPI.Ingame.IMyMotorStator)**  
 **[IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension)**  
+**[IMyOffensiveCombatBlock](Sandbox.ModAPI.Ingame.IMyOffensiveCombatBlock)**  
+**[IMyOffensiveCombatCircleOrbit](Sandbox.ModAPI.Ingame.IMyOffensiveCombatCircleOrbit)**  
+**[IMyOffensiveCombatHitAndRun](Sandbox.ModAPI.Ingame.IMyOffensiveCombatHitAndRun)**  
+**[IMyOffensiveCombatIntercept](Sandbox.ModAPI.Ingame.IMyOffensiveCombatIntercept)**  
+**[IMyOffensiveCombatStayAtRange](Sandbox.ModAPI.Ingame.IMyOffensiveCombatStayAtRange)**  
 **[IMyOreDetector](Sandbox.ModAPI.Ingame.IMyOreDetector)**  
 **[IMyOxygenGenerator](Sandbox.ModAPI.Ingame.IMyOxygenGenerator)**  
-**[IMyOxygenTank](Sandbox.ModAPI.Ingame.IMyOxygenTank)**  
 **[IMyPassage](Sandbox.ModAPI.Ingame.IMyPassage)**  
+**[IMyPathRecorderBlock](Sandbox.ModAPI.Ingame.IMyPathRecorderBlock)**  
+**[IMyPathRecorderComponent](Sandbox.ModAPI.Ingame.IMyPathRecorderComponent)**  
 **[IMyPistonBase](Sandbox.ModAPI.Ingame.IMyPistonBase)**  
 **[IMyPistonTop](Sandbox.ModAPI.Ingame.IMyPistonTop)**  
 **[IMyPowerProducer](Sandbox.ModAPI.Ingame.IMyPowerProducer)**  
@@ -60,6 +77,8 @@
 **[IMyRefinery](Sandbox.ModAPI.Ingame.IMyRefinery)**  
 **[IMyReflectorLight](Sandbox.ModAPI.Ingame.IMyReflectorLight)**  
 **[IMyRemoteControl](Sandbox.ModAPI.Ingame.IMyRemoteControl)**  
+**[IMySearchEnemyComponent](Sandbox.ModAPI.Ingame.IMySearchEnemyComponent)**  
+**[IMySearchlight](Sandbox.ModAPI.Ingame.IMySearchlight)**  
 **[IMySensorBlock](Sandbox.ModAPI.Ingame.IMySensorBlock)**  
 **[IMyShipConnector](Sandbox.ModAPI.Ingame.IMyShipConnector)**  
 **[IMyShipController](Sandbox.ModAPI.Ingame.IMyShipController)**  
@@ -83,6 +102,7 @@
 **[IMyUserControllableGun](Sandbox.ModAPI.Ingame.IMyUserControllableGun)**  
 **[IMyWarhead](Sandbox.ModAPI.Ingame.IMyWarhead)**  
 **[IMyWheel](Sandbox.ModAPI.Ingame.IMyWheel)**  
+**[IMyWindTurbine](Sandbox.ModAPI.Ingame.IMyWindTurbine)**  
 **[MyAssemblerMode](Sandbox.ModAPI.Ingame.MyAssemblerMode)**  
 **[MyConveyorSorterMode](Sandbox.ModAPI.Ingame.MyConveyorSorterMode)**  
 **[MyDetectedEntityInfo](Sandbox.ModAPI.Ingame.MyDetectedEntityInfo)**  
@@ -103,6 +123,7 @@
 **[MyTransmitTarget](Sandbox.ModAPI.Ingame.MyTransmitTarget)**  
 **[MyWaypointInfo](Sandbox.ModAPI.Ingame.MyWaypointInfo)**  
 **[PistonStatus](Sandbox.ModAPI.Ingame.PistonStatus)**  
+**[TargetingGroupOptions](Sandbox.ModAPI.Ingame.TargetingGroupOptions)**  
 **[TerminalActionParameter](Sandbox.ModAPI.Ingame.TerminalActionParameter)**  
 **[TerminalBlockExtentions](Sandbox.ModAPI.Ingame.TerminalBlockExtentions)**  
 **[TransmissionDistance](Sandbox.ModAPI.Ingame.TransmissionDistance)**  

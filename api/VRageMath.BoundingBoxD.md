@@ -20,6 +20,10 @@ Defines an axis-aligned box-shaped 3D volume.
 
 > 
 
+[static int NUMBER_OF_CORNERS](VRageMath.BoundingBoxD.NUMBER_OF_CORNERS)
+
+> Number of corners of the BB
+
 [Vector3D Max](VRageMath.BoundingBoxD.Max)
 
 > The maximum point the BoundingBox contains.
@@ -166,13 +170,9 @@ Defines an axis-aligned box-shaped 3D volume.
 
 > 
 
-[Vector3D&#91&#93; GetCorners()](VRageMath.BoundingBoxD.GetCorners)
+[Vector3D GetCorner(int index)](VRageMath.BoundingBoxD.GetCorner)
 
-> Gets an array of points that make up the corners of the BoundingBox. ALLOCATION!
-
-[void GetCorners(Vector3D&#91&#93; corners)](VRageMath.BoundingBoxD.GetCorners)
-
-> Gets the array of points that make up the corners of the BoundingBox.
+> Gets corner of the BB by index
 
 [void GetCornersUnsafe(*Vector3D corners)](VRageMath.BoundingBoxD.GetCornersUnsafe)
 
@@ -377,4 +377,16 @@ Defines an axis-aligned box-shaped 3D volume.
 [BoundingBoxD Translate(Vector3D vctTranlsation)](VRageMath.BoundingBoxD.Translate)
 
 > Translate
+
+[Vector3D&#91&#93; GetCorners()](VRageMath.BoundingBoxD.GetCorners)
+
+> _**Obsolete:** Use GetCornersUnsafe or GetCorner._  
+>   
+> Gets an array of points that make up the corners of the BoundingBox. ALLOCATION!
+
+[void GetCorners(Vector3D&#91&#93; corners)](VRageMath.BoundingBoxD.GetCorners)
+
+> _**Obsolete:** Use GetCornersUnsafe or GetCorner._  
+>   
+> Gets the array of points that make up the corners of the BoundingBox.
 

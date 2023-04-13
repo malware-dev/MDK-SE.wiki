@@ -25,3 +25,11 @@ FlightMode Patrol
 
 > Patrol
 
+FlightMode Track
+
+> Track
+
+FlightMode WorkArea
+
+> Track
+

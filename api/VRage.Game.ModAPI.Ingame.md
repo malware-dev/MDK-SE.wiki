@@ -2,6 +2,8 @@
 
 # VRage.Game.ModAPI.Ingame
 
+**[FleeTrigger](VRage.Game.ModAPI.Ingame.FleeTrigger)**  
+**[GuidanceType](VRage.Game.ModAPI.Ingame.GuidanceType)**  
 **[IMyCubeBlock](VRage.Game.ModAPI.Ingame.IMyCubeBlock)**  
 **[IMyCubeGrid](VRage.Game.ModAPI.Ingame.IMyCubeGrid)**  
 **[IMyEntity](VRage.Game.ModAPI.Ingame.IMyEntity)**  
@@ -9,10 +11,12 @@
 **[IMyInventoryItem](VRage.Game.ModAPI.Ingame.IMyInventoryItem)**  
 **[IMyInventoryOwner](VRage.Game.ModAPI.Ingame.IMyInventoryOwner)**  
 **[IMySlimBlock](VRage.Game.ModAPI.Ingame.IMySlimBlock)**  
+**[MyGridTargetingRelationFiltering](VRage.Game.ModAPI.Ingame.MyGridTargetingRelationFiltering)**  
 **[MyInventoryItem](VRage.Game.ModAPI.Ingame.MyInventoryItem)**  
 **[MyInventoryItemExtension](VRage.Game.ModAPI.Ingame.MyInventoryItemExtension)**  
 **[MyItemInfo](VRage.Game.ModAPI.Ingame.MyItemInfo)**  
 **[MyItemType](VRage.Game.ModAPI.Ingame.MyItemType)**  
 **[MyPhysicalInventoryItemExtensions_ModAPI](VRage.Game.ModAPI.Ingame.MyPhysicalInventoryItemExtensions_ModAPI)**  
-**[MyStoreItemDataSimple](VRage.Game.ModAPI.Ingame.MyStoreItemDataSimple)**
+**[MyStoreItemDataSimple](VRage.Game.ModAPI.Ingame.MyStoreItemDataSimple)**  
+**[OffensiveCombatTargetPriority](VRage.Game.ModAPI.Ingame.OffensiveCombatTargetPriority)**
 

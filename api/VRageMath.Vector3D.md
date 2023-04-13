@@ -162,6 +162,10 @@ Defines a vector with three components. Vector3 with double floating point preci
 
 > Adds two vectors.
 
+[static double Angle(Vector3D a, Vector3D b)](VRageMath.Vector3D.Angle)
+
+> Gets angle between 2 vectors in radians
+
 [static bool ArePerpendicular(ref Vector3D a, ref Vector3D b)](VRageMath.Vector3D.ArePerpendicular)
 
 > 
@@ -198,7 +202,7 @@ Defines a vector with three components. Vector3 with double floating point preci
 
 > Restricts a value to be within a specified range.
 
-[static Vector3D ClampToSphere(Vector3D vector, double radius)](VRageMath.Vector3D.ClampToSphere)
+[static Vector3D ClampToSphere(Vector3D vector, double radius, bool force = default)](VRageMath.Vector3D.ClampToSphere)
 
 > 
 
@@ -474,6 +478,10 @@ Defines a vector with three components. Vector3 with double floating point preci
 
 > Transforms a Vector3 by a specified Quaternion rotation.
 
+[static Vector3D Transform(Vector3D value, QuaternionD rotation)](VRageMath.Vector3D.Transform)
+
+> Transforms a Vector3 by a specified Quaternion rotation.
+
 [static void Transform(ref Vector3D value, ref Quaternion rotation, out Vector3D result)](VRageMath.Vector3D.Transform)
 
 > Transforms a Vector3 by a specified Quaternion rotation.
@@ -530,6 +538,10 @@ Defines a vector with three components. Vector3 with double floating point preci
 
 > 
 
+[static Vector3D TransformNormal(Vector3D normal, MatrixD matrix)](VRageMath.Vector3D.TransformNormal)
+
+> Transforms a 3D vector normal by a matrix.
+
 [static void TransformNormal(ref Vector3D normal, ref MatrixD matrix, out Vector3D result)](VRageMath.Vector3D.TransformNormal)
 
 > Transforms a vector normal by a matrix.
@@ -571,10 +583,6 @@ Defines a vector with three components. Vector3 with double floating point preci
 > Transforms a 3D vector normal by a matrix.
 
 [static Vector3D TransformNormal(Vector3 normal, MatrixD matrix)](VRageMath.Vector3D.TransformNormal)
-
-> Transforms a 3D vector normal by a matrix.
-
-[static Vector3D TransformNormal(Vector3D normal, MatrixD matrix)](VRageMath.Vector3D.TransformNormal)
 
 > Transforms a 3D vector normal by a matrix.
 
@@ -677,6 +685,14 @@ Defines a vector with three components. Vector3 with double floating point preci
 [double Normalize()](VRageMath.Vector3D.Normalize)
 
 > Turns the current vector into a unit vector. The result is a vector one unit in length pointing in the same direction as the original vector.
+
+[Vector3D Normalized()](VRageMath.Vector3D.Normalized)
+
+> Creates a unit vector from the specified vector. The result is a vector one unit in length pointing in the same direction as the original vector.
+
+[Vector3D Rotate(Vector3D axis, double rotationInRadians)](VRageMath.Vector3D.Rotate)
+
+> 
 
 [void SetDim(int i, double value)](VRageMath.Vector3D.SetDim)
 

@@ -3,14 +3,14 @@
 #### MyOrientedBoundingBoxD Struct
 
 ```csharp
-public struct MyOrientedBoundingBoxD: IEquatable<MyOrientedBoundingBox>
+public struct MyOrientedBoundingBoxD: IEquatable<MyOrientedBoundingBoxD>
 ```
 
 **Namespace:** [VRageMath](VRageMath)  
 **Assembly:** VRage.Math.dll
 
 **Implements:**  
-* [IEquatable&lt;MyOrientedBoundingBox&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.IEquatable-1?view=netframework-4.6)
+* [IEquatable&lt;MyOrientedBoundingBoxD&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.IEquatable-1?view=netframework-4.6)
 
 #### Fields
 
@@ -166,7 +166,7 @@ public struct MyOrientedBoundingBoxD: IEquatable<MyOrientedBoundingBox>
 
 > 
 
-[bool Equals(MyOrientedBoundingBox other)](VRageMath.MyOrientedBoundingBoxD.Equals)
+[bool Equals(MyOrientedBoundingBoxD other)](VRageMath.MyOrientedBoundingBoxD.Equals)
 
 > 
 
@@ -177,6 +177,10 @@ public struct MyOrientedBoundingBoxD: IEquatable<MyOrientedBoundingBox>
 [BoundingBoxD GetAABB()](VRageMath.MyOrientedBoundingBoxD.GetAABB)
 
 > 
+
+[Vector3D GetCorner(int index)](VRageMath.MyOrientedBoundingBoxD.GetCorner)
+
+> Gets corner of the BB by index
 
 [void GetCorners(Vector3D&#91&#93; corners, int startIndex)](VRageMath.MyOrientedBoundingBoxD.GetCorners)
 

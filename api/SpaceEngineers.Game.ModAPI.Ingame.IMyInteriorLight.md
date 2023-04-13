@@ -17,11 +17,14 @@ public interface IMyInteriorLight: IMyLightingBlock, IMyFunctionalBlock, IMyTerm
 * [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)
 
 **Type Definitions:**  
+* MyObjectBuilder_InteriorLight/AirDuctLight  
+* MyObjectBuilder_InteriorLight/LargeBlockInsetLight  
 * MyObjectBuilder_InteriorLight/LargeBlockLight_1corner  
 * MyObjectBuilder_InteriorLight/LargeBlockLight_2corner  
 * MyObjectBuilder_InteriorLight/LargeLightPanel  
 * MyObjectBuilder_InteriorLight/OffsetLight  
 * MyObjectBuilder_InteriorLight/PassageSciFiLight  
+* MyObjectBuilder_InteriorLight/SmallBlockInsetLight  
 * MyObjectBuilder_InteriorLight/SmallBlockLight_1corner  
 * MyObjectBuilder_InteriorLight/SmallBlockLight_2corner  
 * MyObjectBuilder_InteriorLight/SmallBlockSmallLight  

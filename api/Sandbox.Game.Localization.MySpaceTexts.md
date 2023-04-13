@@ -11,6 +11,10 @@ public abstract sealed class MySpaceTexts
 
 #### Fields
 
+static MyStringId ActiveContractsScreen_Help_Abandon
+
+> {CONTROL:GUI:BUTTON_A} Abandon
+
 static MyStringId ActiveContractsScreen_Help_Refresh
 
 > {CONTROL:GUI:BUTTON_Y} Refresh
@@ -50,6 +54,18 @@ static MyStringId Afterburner
 static MyStringId AGravity
 
 > A-Gravity
+
+static MyStringId AI_NoMovementBlock
+
+> [Color=#FFFF0000]ERROR: Grid has no active Move type block! Please add and/or enable a Move type block.[/Color]
+
+static MyStringId AiBlock_StatusMessage_BlockDisabled
+
+> Status: Block disabled
+
+static MyStringId AIBlocks_HudMessage_Error
+
+> ERROR
 
 static MyStringId AlienFogHeavy
 
@@ -123,6 +139,10 @@ static MyStringId AreaInteration_Label
 
 > Enable Area interaction
 
+static MyStringId Assembler_ItemsInQueue
+
+> Items in queue: {0}/{1}
+
 static MyStringId Assembler_SlaveMode
 
 > Cooperative Mode
@@ -163,6 +183,14 @@ static MyStringId AttachToSelectedEntity
 
 > Attach to selected entity
 
+static MyStringId AttackMode_EnemiesAndNeutrals
+
+> Enemies And Neutrals
+
+static MyStringId AttackMode_EnemiesOnly
+
+> Enemies Only
+
 static MyStringId AudioOptions_Help_Screen
 
 > {CONTROL:GUI:BUTTON_X} OK {CONTROL:GUI:CANCEL} Back
@@ -170,6 +198,14 @@ static MyStringId AudioOptions_Help_Screen
 static MyStringId AUTO
 
 > AUTO
+
+static MyStringId Autopilot_Collision_Avoidance_Error
+
+> [Color=#FFFF0000]ERROR: Destination cannot be reached. Collision avoidance prevents this grid from moving inside the bounding box of a static grid. Move this grid and/or the destination outside any static grid’s bounding box or disable collision avoidance.[/Color]
+
+static MyStringId Autopilot_MovingToGPS
+
+> Status: Moving to GPS {0}.
 
 static MyStringId BannerControl_Help_Next
 
@@ -182,6 +218,78 @@ static MyStringId BannerControl_Help_Open
 static MyStringId BannerControl_Help_Previous
 
 > {CONTROL:GUI:ACCEPT} Select
+
+static MyStringId BasicMission_Autopilot
+
+> Autopilot
+
+static MyStringId BasicMission_FollowHome
+
+> Follow Home
+
+static MyStringId BasicMission_FollowPlayer
+
+> Follow Player
+
+static MyStringId BasicMissionAutopilot_Add_Tooltip
+
+> Add selected GPS location as new waypoint.
+
+static MyStringId BasicMissionAutopilot_Copy_Tooltip
+
+> Copy the listed waypoints to the clipboard.
+
+static MyStringId BasicMissionAutopilot_DeleteWaypoint_Tooltip
+
+> Delete selected waypoint.
+
+static MyStringId BasicMissionAutopilot_Down_Tooltip
+
+> Move selected waypoint down.
+
+static MyStringId BasicMissionAutopilot_GPS
+
+> GPS
+
+static MyStringId BasicMissionAutopilot_GpsListbox_Tooltip
+
+> List of available GPS coordinates.
+
+static MyStringId BasicMissionAutopilot_Mode
+
+> Mode
+
+static MyStringId BasicMissionAutopilot_Paste_Tooltip
+
+> Paste waypoints from the clipboard to the waypoint list.
+
+static MyStringId BasicMissionAutopilot_SetupAction_Tooltip
+
+> Add actions to be triggered at the selected waypoint.
+
+static MyStringId BasicMissionAutopilot_Up_Tooltip
+
+> Move selected waypoint up.
+
+static MyStringId BasicMissionAutopilot_Waypoints
+
+> Waypoints
+
+static MyStringId BasicMissionAutopilot_Waypoints_Tooltip
+
+> List of waypoints for autopilot to move to.
+
+static MyStringId BasicMissionBlock_SavedGps
+
+> (Saved)
+
+static MyStringId BasicMissionBlock_SelectMission
+
+> Select Objective
+
+static MyStringId BasicMissionBlock_SelectMission_Tooltip
+
+> Follow Home - Allows you to select a home beacon or GPS that the grid should follow. Can be set up to wander while it is within range. Follow Player - The grid will follow the player who presses the “Follow Me” button. Autopilot - Allows the grid to move to GPS locations and patrol/circle between several locations. Patrol and Circle requires 2 GPS locations!
 
 static MyStringId BatteryBlock
 
@@ -399,6 +507,10 @@ static MyStringId BlockActionTitle_LargeTurretCopyTarget
 
 > Copy target
 
+static MyStringId BlockActionTitle_LargeTurretFocusLockedTarget
+
+> Focus Locked Target
+
 static MyStringId BlockActionTitle_LargeTurretUnlockTarget
 
 > Forget target
@@ -487,6 +599,10 @@ static MyStringId BlockActionTooltip_LargeTurretCopyTarget
 
 > Make turret lock to your target.
 
+static MyStringId BlockActionTooltip_LargeTurretFocusLockedTarget
+
+> Prioritize locked target while target lock is maintained
+
 static MyStringId BlockActionTooltip_LargeTurretUnlockTarget
 
 > This immediately forgets the current target
@@ -497,7 +613,7 @@ static MyStringId BlockActionTooltip_SelectedJumpTarget
 
 static MyStringId BlockActionTooltip_WaypointReset
 
-> Resets current waypoint to first position
+> Sets the first waypoint to be the current target waypoint.
 
 static MyStringId BlockComboBoxValue_TextPanelAccessOnlyOwner
 
@@ -1059,6 +1175,10 @@ static MyStringId BlockPropertyText_TargetOptions_Target
 
 > Target
 
+static MyStringId BlockPropertyTitle_ActivateBehavior
+
+> Subsystem to destroy
+
 static MyStringId BlockPropertyTitle_AddTool
 
 > Add tool or weapon
@@ -1070,6 +1190,10 @@ static MyStringId BlockPropertyTitle_AddWeapon
 static MyStringId BlockPropertyTitle_Alignment
 
 > Alignment:
+
+static MyStringId BlockPropertyTitle_AlignToGravity
+
+> Align to P-Gravity
 
 static MyStringId BlockPropertyTitle_AngleDeviation
 
@@ -1090,6 +1214,14 @@ static MyStringId BlockPropertyTitle_AssignRotorAzimuth
 static MyStringId BlockPropertyTitle_AssignRotorElevation
 
 > Assign elevation rotor
+
+static MyStringId BlockPropertyTitle_AttackMode
+
+> Attack
+
+static MyStringId BlockPropertyTitle_AttackPattern
+
+> Attack Pattern
 
 static MyStringId BlockPropertyTitle_Auto
 
@@ -1349,7 +1481,7 @@ static MyStringId BlockPropertyTitle_LargeTurretTargetMeteors
 
 static MyStringId BlockPropertyTitle_LargeTurretTargetMissiles
 
-> Target missiles
+> Target rockets
 
 static MyStringId BlockPropertyTitle_LargeTurretTargetMoving
 
@@ -1462,6 +1594,10 @@ static MyStringId BlockPropertyTitle_MaxImpulseAxis
 static MyStringId BlockPropertyTitle_MaxImpulseNonAxis
 
 > Max Impulse NonAxis
+
+static MyStringId BlockPropertyTitle_MinHeightAboveTerrain
+
+> Min. altitude
 
 static MyStringId BlockPropertyTitle_MinimalDistance
 
@@ -1771,6 +1907,14 @@ static MyStringId BlockPropertyTitle_SensorToolbarOpen
 
 > Setup actions
 
+static MyStringId BlockPropertyTitle_SetAttackModeFormat
+
+> Set Attack Mode: {0}
+
+static MyStringId BlockPropertyTitle_SetTargetPriorityFormat
+
+> Set Target Priority: {0}
+
 static MyStringId BlockPropertyTitle_ShareTensor
 
 > Share inertia tensor
@@ -1819,6 +1963,14 @@ static MyStringId BlockPropertyTitle_Stockpile
 
 > Stockpile
 
+static MyStringId BlockPropertyTitle_SubsystemToDestroy
+
+> Subsystem to destroy
+
+static MyStringId BlockPropertyTitle_SunTracking
+
+> Always aim at sun
+
 static MyStringId BlockPropertyTitle_Suspension_AirShock
 
 > AirShock
@@ -1830,6 +1982,10 @@ static MyStringId BlockPropertyTitle_Suspension_Brake
 static MyStringId BlockPropertyTitle_Suspension_EnableParking
 
 > Allow Parking Brake
+
+static MyStringId BlockPropertyTitle_TargetPriority
+
+> Target Priority
 
 static MyStringId BlockPropertyTitle_TextPanelAccessType
 
@@ -1903,9 +2059,17 @@ static MyStringId BlockPropertyTitle_WeldSpeed
 
 > Safety lock speed
 
+static MyStringId BlockPropertyTooltip_AlignToGravity
+
+> If checked, the grid will at all times attempt to keep itself aligned to P-Gravity.
+
 static MyStringId BlockPropertyTooltip_CockpitOnLockedToolbarOpen
 
 > Triggers when this grid has been target locked by any other
+
+static MyStringId BlockPropertyTooltip_CollisionAvoidance
+
+> Enabling this will make the grid avoid voxels and other grids.
 
 static MyStringId BlockPropertyTooltip_LargeTurretFireAtLockedTarget
 
@@ -1923,6 +2087,78 @@ static MyStringId BlockPropertyTooltip_MaxImpulseNonAxis
 
 > Maximum force the piston is allowed to apply to blocking obstacle along it's lateral axis High values may result in unexpected behaviour.
 
+static MyStringId BlockPropertyTooltip_MinHeightAboveTerrain
+
+> Set the minimum altitude the grid should keep when in P-Gravity.
+
+static MyStringId BlockPropertyTooltip_PathRecorder_AddWaypoint
+
+> Manually add a waypoint at the current position.
+
+static MyStringId BlockPropertyTooltip_PathRecorder_Beacons
+
+> When a reference is selected, the waypoints are in local space coordinates relative to the reference. If none is selected, the waypoints are relative to the world space coordinates.
+
+static MyStringId BlockPropertyTooltip_PathRecorder_ClearWaypoints
+
+> Deselect all waypoints.
+
+static MyStringId BlockPropertyTooltip_PathRecorder_DeleteAllWaypoints
+
+> Delete all waypoints.
+
+static MyStringId BlockPropertyTooltip_PathRecorder_DeleteSelectedWaypoints
+
+> Delete selected waypoints.
+
+static MyStringId BlockPropertyTooltip_PathRecorder_DeselectBeacons
+
+> Deselect reference beacon.
+
+static MyStringId BlockPropertyTooltip_PathRecorder_Play
+
+> Start/stop playing the recorded path.
+
+static MyStringId BlockPropertyTooltip_PathRecorder_RecordPath
+
+> Start recording a new path. Recording adds to the end of any existing record. A path cannot be recorded while the Autopilot is enabled.
+
+static MyStringId BlockPropertyTooltip_PathRecorder_RecordsDistance
+
+> A waypoint is added when the distance to the last waypoint is greater than this value, and the time since the previous waypoint exceeds the Waypoint Addition Interval value.
+
+static MyStringId BlockPropertyTooltip_PathRecorder_RecordsSteps
+
+> A waypoint is added when the time since the last waypoint is greater than this value, and the distance to the previous waypoint exceeds the Minimal Distance value.
+
+static MyStringId BlockPropertyTooltip_PathRecorder_Repeat
+
+> Repeat the path.
+
+static MyStringId BlockPropertyTooltip_PathRecorder_ReversePath
+
+> Reverse order of all waypoints.
+
+static MyStringId BlockPropertyTooltip_PathRecorder_SetupActionForSelectedWaypoint
+
+> Setup action for selected waypoint.
+
+static MyStringId BlockPropertyTooltip_PathRecorder_ShowPath
+
+> Displays the recorded path on the HUD. To see this, ensure you have “Show on HUD” enabled on this block, as well as “Show AI Functions” in the Info screen, and have an Antenna connection to this grid.
+
+static MyStringId BlockPropertyTooltip_PathRecorder_ShowPoints
+
+> Displays the selected point(s) on the HUD. To see this, ensure you have “Show on HUD” enabled on this block, as well as “Show AI Functions” in the Info screen, and have an Antenna connection to this grid.
+
+static MyStringId BlockPropertyTooltip_PresisionMode
+
+> Precision Mode ensures the grid will reach the exact waypoint location. Additionally, it forces the grid to fully rotate towards the next waypoint before it can accelerate. NOTE: This greatly slows down the autopilot’s movement and is only recommended to be used in cases where precise movement is required (e.g., a docking sequence).
+
+static MyStringId BlockPropertyTooltip_RemoteBlockSpeedLimit
+
+> The maximum speed the grid is allowed to move.
+
 static MyStringId BlockPropertyTooltip_SafetyDetach
 
 > Safety detach
@@ -1930,6 +2166,10 @@ static MyStringId BlockPropertyTooltip_SafetyDetach
 static MyStringId BlockPropertyTooltip_ShareTensor
 
 > Equalizes virtual masses of connected grids to achieve more stable behaviour
+
+static MyStringId BlockPropertyTooltip_SunTracking
+
+> Makes the turret attempt to aim at the sun position and disables other AI features. Useful for solar collectors.
 
 static MyStringId BlockPropertyValue_Locked
 
@@ -2514,6 +2754,42 @@ static MyStringId Cobalt
 static MyStringId ColorTool_Help_Screen
 
 > {CONTROL:GUI:BUTTON_Y} Defaults {CONTROL:GUI:CANCEL} Back
+
+static MyStringId CombatBlock_OffensivePatternsTooltip
+
+> Determines how the grid will attack the enemy. Circle/Orbit - The grid will try to circle or orbit the enemy at a customizable distance. Stay at Range - The grid will try to keep the enemy between a customizable min/max distance. Hit and Run - The grid will continuously make an attack run on the target, and break off to retreat when it gets close. Intercept - The grid will attempt to intercept the enemy and ram it.
+
+static MyStringId CombatBlock_StatusMessage_AiOff
+
+> Status: Behavior disabled
+
+static MyStringId CombatBlock_StatusMessage_BlockOff
+
+> Status: Block disabled
+
+static MyStringId CombatBlock_StatusMessage_Searching
+
+> Status: Searching for enemies... {0}
+
+static MyStringId CombatBlock_StatusMessage_TargetLocking
+
+> Status: Target locking {0}. {1} remaining.
+
+static MyStringId CombatBlock_Tooltip_Circle
+
+> The grid will try to circle or orbit the enemy at a customizable distance
+
+static MyStringId CombatBlock_Tooltip_HitRun
+
+> The grid will continuously make an attack run on the target, and break off to retreat when it gets close.
+
+static MyStringId CombatBlock_Tooltip_Intercept
+
+> The grid will attempt to intercept the enemy and ram it.
+
+static MyStringId CombatBlock_Tooltip_StayAtRange
+
+> The grid will try to keep the enemy between a customizable min/max distance.
 
 static MyStringId Connector_AutoUnlockWarning
 
@@ -4283,6 +4559,130 @@ static MyStringId Default_Astronaut_Female
 
 > Female Astronaut
 
+static MyStringId DefensiveBlock_SetupActions
+
+> Setup actions
+
+static MyStringId DefensiveBlock_SetupActions_Tooltip
+
+> The first slot triggers when fleeing, the second slot triggers when it stops fleeing.
+
+static MyStringId DefensiveCombatBlock_CharacterLocked
+
+> Status: Defending against {0}
+
+static MyStringId DefensiveCombatBlock_DefendAgainst
+
+> Defend Against
+
+static MyStringId DefensiveCombatBlock_DefendAgainst_Tooltip
+
+> Which other grids may be a threat?
+
+static MyStringId DefensiveCombatBlock_FleeTo
+
+> Flee to
+
+static MyStringId DefensiveCombatBlock_FleeTo_Tooltip
+
+> If this grid flees, it will flee towards the selected waypoint.
+
+static MyStringId DefensiveCombatBlock_FleeTrigger
+
+> Flee trigger
+
+static MyStringId DefensiveCombatBlock_FleeTrigger_Always
+
+> Always
+
+static MyStringId DefensiveCombatBlock_FleeTrigger_FleeTo
+
+> Flee to
+
+static MyStringId DefensiveCombatBlock_FleeTrigger_Never
+
+> Never
+
+static MyStringId DefensiveCombatBlock_FleeTrigger_Tooltip
+
+> When to flee? Never - This grid never flees. Always - This grid flees when it detects another grid within 2500m and the "defend against" and "With Subsystem" conditions are met. When being Target Locked - When another grid that meets the "Defend against" and "With Subsystem" conditions locks this grid. When taking damage - When taking damage from any source while a grid that meets the "Defend against" and "With Subsystem" is within 2500m.
+
+static MyStringId DefensiveCombatBlock_FleeTrigger_WhenTakingDamage
+
+> When taking damage
+
+static MyStringId DefensiveCombatBlock_FleeTrigger_WhenTargetLocked
+
+> When target locked
+
+static MyStringId DefensiveCombatBlock_HitAndRun_CustomWaypoint
+
+> Custom Waypoint
+
+static MyStringId DefensiveCombatBlock_LockTarget
+
+> Lock Target
+
+static MyStringId DefensiveCombatBlock_LockTarget_Tooltip
+
+> Target lock grids that meet the above conditions
+
+static MyStringId DefensiveCombatBlock_NoFleeTo
+
+> [Color=#FFFF0000]ERROR: No "Flee to" waypoint selected! Please select a waypoint[/Color]
+
+static MyStringId DefensiveCombatBlock_SavedGps
+
+> (Saved)
+
+static MyStringId DefensiveCombatBlock_StatusMessage_Fleeing
+
+> Status: Fleeing from {0}
+
+static MyStringId DefensiveCombatBlock_SubsystemsToDestroy
+
+> Subsystems to destroy
+
+static MyStringId DefensiveCombatBlock_TargetLock
+
+> Target lock
+
+static MyStringId DefensiveCombatBlock_TargetLock_Enemies
+
+> Enemies
+
+static MyStringId DefensiveCombatBlock_TargetLock_EnemiesAndNeutrals
+
+> Enemies and neutrals
+
+static MyStringId DefensiveCombatBlock_TargetLock_Nobody
+
+> Nobody
+
+static MyStringId DefensiveCombatBlock_ThreateningSubsystem
+
+> Threatening Subsystem
+
+static MyStringId DefensiveCombatBlock_ThreateningSubsystemTooltip
+
+> This block will only consider grids with the selected subsystem(s) to be a threat
+
+static MyStringId DefensiveCombatBlock_WaypointSize
+
+> Flee waypoint size
+
+static MyStringId DefensiveCombatBlock_WaypointSize_Tooltip
+
+> The distance to the selected waypoint the grid should be to consider it to have been reached.
+
+static MyStringId DefensiveCombatBlock_WithSubsystem
+
+> With Subsystem
+
+static MyStringId DefensiveCombatBlock_WithSubsystem_Tooltip
+
+> Will "Defend against" grids with this subsystem.
+
 static MyStringId DefinitionError_BlockWithComputerNotTerminalBlock
 
 > Definition for {0} contains computer, but the block's TypeId is not a terminal block. This means that the block can be owned, but the ownership cannot be changed via terminal. Hint: Try setting the TypeId to any block that is in the terminal - the simplest case being just TerminalBlock
@@ -4435,6 +4835,14 @@ static MyStringId Depower
 
 > Depower
 
+static MyStringId Description_AccesPanel
+
+> Access Panels allow access for emergency or maintenance and make flat surfaces look more detailed.
+
+static MyStringId Description_AccessPanel
+
+> Access Panels decorative blocks that hide the internal electrical systems of structures and ships.
+
 static MyStringId Description_AdvancedHandHeldLauncher
 
 > Building on the reliable design of the RO-1 the PRO-1 provides a number of battlefield improvements, including a precision scope.
@@ -4446,6 +4854,10 @@ static MyStringId Description_AdvancedRotor
 static MyStringId Description_AdvancedRotorPart
 
 > The top part of an advanced rotor can be reattached to the rotor by accessing rotor settings.
+
+static MyStringId Description_AirDucts
+
+> Willis Ducts can be used to crawl through and enter restricted spaces.
 
 static MyStringId Description_AirVent
 
@@ -4494,6 +4906,10 @@ static MyStringId Description_BarredWindow
 static MyStringId Description_BasicHandHeldLauncher
 
 > Shoulder fired rocket ordinance. Launches a rocket propelled anti-vehicle projectile.
+
+static MyStringId Description_BasicMissionBlock
+
+> Type: Task This can be used for basic, customizable AI tasks. It can follow a player, follow and wander around a home position, or perform autopilot functions.
 
 static MyStringId Description_Bathroom
 
@@ -4755,6 +5171,10 @@ static MyStringId Description_Decoy
 
 > Decoys attract fire from enemy turrets and protect your property from lightning strikes.
 
+static MyStringId Description_DefensiveCombatBlock
+
+> Type: Combat This can detect and target lock enemy grids up to 2500m. Additionally, it can be set up to flee to a predetermined location when it has detected an enemy. When enemies are detected, this block takes priority over any active Task type blocks.
+
 static MyStringId Description_Desk
 
 > A desk for decorating interiors. Can be used as a seat.
@@ -4774,6 +5194,10 @@ static MyStringId Description_DeskCorner
 static MyStringId Description_DiagonalWindow
 
 > Diagonal window shutters can be used as stairs.
+
+static MyStringId Description_DLC_Automatons
+
+> Automatons
 
 static MyStringId Description_DLC_DecorativeBlocks
 
@@ -4851,9 +5275,17 @@ static MyStringId Description_Embrasure
 
 > The Embrasure provides cover while allowing you to keep up the pressure on your enemies.
 
+static MyStringId Description_EmotionController
+
+> The Emotion Controller displays emoticons and can copy those to other assigned LCD panels and screens.
+
 static MyStringId Description_EngineerPlushie
 
 > An advanced motivational device of pristine quality. Can not be crafted or disassembled.
+
+static MyStringId Description_EventController
+
+> Event Controllers trigger actions based on grid or block conditions.
 
 static MyStringId Description_ExhaustPipe
 
@@ -5033,7 +5465,7 @@ static MyStringId Description_FAQ_CopyPaste
 
 static MyStringId Description_FAQ_Damage
 
-> Damage can be inflicted by using weapons like missile launchers or gatling turrets or hand held rifles. Grids can also be damaged by impacts with other grids or voxels.
+> Damage can be inflicted by using weapons like rocket launchers or gatling turrets or hand held rifles. Grids can also be damaged by impacts with other grids or voxels.
 
 static MyStringId Description_FAQ_Decoratives
 
@@ -5583,6 +6015,10 @@ static MyStringId Description_FireCover
 
 > Fire Covers provide cover in interiors or can be used to prevent players from walking off ledges.
 
+static MyStringId Description_FlightMovementBlock
+
+> Type: Move This controls the movement of an AI grid, using available thrusters and gyros. Used in conjunction with other AI type blocks, it will attempt to move the grid to waypoints provided by other AI blocks. An active Move type block is required to make an AI grid move.
+
 static MyStringId Description_FlightSeat
 
 > Flight seats are used to control a large ship and access all of its functions.
@@ -5697,7 +6133,7 @@ static MyStringId Description_InteriorPillar
 
 static MyStringId Description_InteriorTurret
 
-> Autonomous anti-personnel turret. Must be manually loaded with MR-50A magazines. Maximum range: 600 m
+> Autonomous anti-personnel turret. Must be manually loaded with MR-50A Rifle Magazines. Maximum range: 800 m
 
 static MyStringId Description_InteriorWall
 
@@ -5741,7 +6177,7 @@ static MyStringId Description_LargeCargoContainer
 
 static MyStringId Description_LargeRocketLauncher
 
-> A bigger version of the rocket launcher, capable of using the conveyor system to automatically reload. Uses Missiles. Maximum range: 800 m
+> A bigger version of the rocket launcher, capable of using the conveyor system to automatically reload. Uses Rockets. Maximum range: 800 m
 
 static MyStringId Description_LargeTurretControlBlock
 
@@ -5805,7 +6241,7 @@ static MyStringId Description_MergeBlock
 
 static MyStringId Description_MissileTurret
 
-> Slow-shooting, explosive damage dealing, missile launcher that can be loaded through conveyors. Uses Missiles. Maximum range: 800 m
+> Slow-shooting, explosive damage dealing, rocket launcher that can be loaded through conveyors. Uses Rockets. Maximum range: 800 m
 
 static MyStringId Description_NeonTubes
 
@@ -5818,6 +6254,10 @@ static MyStringId Description_NotAvailable
 static MyStringId Description_Numbers
 
 > Number shaped blocks
+
+static MyStringId Description_OffensiveCombatBlock
+
+> Type: Combat This can detect, target lock, and engage enemy grids up to 2500m using customizable attack patterns. When enemies are detected, this block takes priority over any active Task type blocks.
 
 static MyStringId Description_OffsetDoor
 
@@ -5866,6 +6306,10 @@ static MyStringId Description_Passage
 static MyStringId Description_PassengerSeat
 
 > A passenger seat can be used to transport other players.
+
+static MyStringId Description_PathRecorderBlock
+
+> Type: Task This can record a path and action sequence. This path can be relative to another grid if the reference is set. This path and sequence can then be replayed, provided there is a Move type block available on the grid.
 
 static MyStringId Description_Piston
 
@@ -5965,11 +6409,11 @@ static MyStringId Description_Rifle
 
 static MyStringId Description_RocketLauncher
 
-> Slow-shooting, explosive damage dealing, rocket launcher that must be loaded manually. Uses Missiles. Maximum range: 800 m
+> Slow-shooting, explosive damage dealing, rocket launcher that must be loaded manually. Uses Rockets. Maximum range: 800 m
 
 static MyStringId Description_RocketLauncherReload
 
-> An advanced version of the rocket launcher, capable of using the conveyor system to automatically reload. Uses Missiles. Maximum range: 800 m
+> An advanced version of the rocket launcher, capable of using the conveyor system to automatically reload. Uses Rockets. Maximum range: 800 m
 
 static MyStringId Description_RotatingLight
 
@@ -5986,6 +6430,10 @@ static MyStringId Description_RotorPart
 static MyStringId Description_RoverCockpit
 
 > The Rover Cockpit is a compact cockpit designed for rovers but works just as well for small ships or large small grid interiors.
+
+static MyStringId Description_SabiroidPlushie
+
+> An advanced motivational device of pristine quality. Can not be crafted or disassembled.
 
 static MyStringId Description_SafeZone
 
@@ -6019,6 +6467,10 @@ static MyStringId Description_Shower
 
 > A shower for decorating interiors and an ideal place to practice singing. Show everyone you care about hygiene.
 
+static MyStringId Description_SignBlocks
+
+> Warning Signs can be used to attend crew to the dangers of their environment.
+
 static MyStringId Description_SmallCargoContainer
 
 > Small containers can be used to store items.
@@ -6042,6 +6494,10 @@ static MyStringId Description_SpaceBall
 static MyStringId Description_SpaceCredit
 
 > A Space Credit is a currency used for trading.
+
+static MyStringId Description_SpeederCockpit
+
+> The Saddle Cockpit can be used to pilot anything from modest rovers to small-scale ships.
 
 static MyStringId Description_Stairs
 
@@ -6311,6 +6767,22 @@ static MyStringId DisplayName_Block_2x1RailingRight
 
 > Railing 2x1 Right
 
+static MyStringId DisplayName_Block_AccessPanel1
+
+> Access Panel 1
+
+static MyStringId DisplayName_Block_AccessPanel2
+
+> Access Panel 2
+
+static MyStringId DisplayName_Block_AccessPanel3
+
+> Access Panel 3
+
+static MyStringId DisplayName_Block_AccessPanel4
+
+> Access Panel 4
+
 static MyStringId DisplayName_Block_AdvancedRotor
 
 > Advanced Rotor
@@ -6326,6 +6798,38 @@ static MyStringId DisplayName_Block_AdvancedRotorPart
 static MyStringId DisplayName_Block_AdvancedRotorPart3x3
 
 > Advanced Rotor Part 3x3
+
+static MyStringId DisplayName_Block_AirDuct1
+
+> Willis Duct
+
+static MyStringId DisplayName_Block_AirDuct2
+
+> Willis Duct 2
+
+static MyStringId DisplayName_Block_AirDuctCorner
+
+> Willis Duct Corner
+
+static MyStringId DisplayName_Block_AirDuctGrate
+
+> Willis Duct Grate
+
+static MyStringId DisplayName_Block_AirDuctLight
+
+> Willis Duct Light
+
+static MyStringId DisplayName_Block_AirDuctRamp
+
+> Willis Duct Ramp
+
+static MyStringId DisplayName_Block_AirDuctT
+
+> Willis Duct T Junction
+
+static MyStringId DisplayName_Block_AirDuctX
+
+> Willis Duct X Junction
 
 static MyStringId DisplayName_Block_AirtightHangarDoor
 
@@ -6351,9 +6855,29 @@ static MyStringId DisplayName_Block_AirVent
 
 > Air Vent
 
+static MyStringId DisplayName_Block_AirVentFan
+
+> Air Vent Fan
+
+static MyStringId DisplayName_Block_AirVentFanFull
+
+> Air Vent Fan Full
+
+static MyStringId DisplayName_Block_AirVentFull
+
+> Air Vent Full
+
 static MyStringId DisplayName_Block_Ammo_Assembler
 
 > Ammo Assembler
+
+static MyStringId DisplayName_Block_AngledInteriorWallA
+
+> Angled Interior Wall A
+
+static MyStringId DisplayName_Block_AngledInteriorWallB
+
+> Angled Interior Wall B
 
 static MyStringId DisplayName_Block_Antenna
 
@@ -6451,9 +6975,25 @@ static MyStringId DisplayName_Block_ArmorCenter
 
 > Blast Doors
 
+static MyStringId DisplayName_Block_ArmorCenterPanelHeavy
+
+> Heavy Armor Centered Panel
+
+static MyStringId DisplayName_Block_ArmorCenterPanelLight
+
+> Light Armor Centered Panel
+
 static MyStringId DisplayName_Block_ArmorCorner
 
 > Blast Door Corner
+
+static MyStringId DisplayName_Block_ArmorHalfCenterPanelHeavy
+
+> Heavy Armor Centered Half Panel
+
+static MyStringId DisplayName_Block_ArmorHalfCenterPanelLight
+
+> Light Armor Centered Half Panel
 
 static MyStringId DisplayName_Block_ArmorHalfPanelHeavy
 
@@ -6563,6 +7103,10 @@ static MyStringId DisplayName_Block_BasicAssembler
 
 > Basic Assembler
 
+static MyStringId DisplayName_Block_BasicMissionBlock
+
+> AI Basic (Task)
+
 static MyStringId DisplayName_Block_Bathroom
 
 > Bathroom
@@ -6667,6 +7211,10 @@ static MyStringId DisplayName_Block_Camera
 
 > Camera
 
+static MyStringId DisplayName_Block_CameraReskin
+
+> Top Mounted Camera
+
 static MyStringId DisplayName_Block_Cockpit1
 
 > Cockpit
@@ -6697,7 +7245,7 @@ static MyStringId DisplayName_Block_Connector
 
 static MyStringId DisplayName_Block_ConnectorSmall
 
-> Ejector
+> Small Connector
 
 static MyStringId DisplayName_Block_Console
 
@@ -6718,6 +7266,14 @@ static MyStringId DisplayName_Block_ControlPanel
 static MyStringId DisplayName_Block_Conveyor
 
 > Conveyor Junction
+
+static MyStringId DisplayName_Block_ConveyorCap
+
+> Conveyor Cap
+
+static MyStringId DisplayName_Block_ConveyorCapMedium
+
+> Conveyor Cap Medium
 
 static MyStringId DisplayName_Block_ConveyorConverter
 
@@ -6903,6 +7459,10 @@ static MyStringId DisplayName_Block_Decoy
 
 > Decoy
 
+static MyStringId DisplayName_Block_DefensiveCombatBlock
+
+> AI Defensive (Combat)
+
 static MyStringId DisplayName_Block_Desk
 
 > Desk
@@ -6955,6 +7515,10 @@ static MyStringId DisplayName_Block_EngineerPlushie
 
 > Engineer Plushie
 
+static MyStringId DisplayName_Block_EventController
+
+> Event Controller
+
 static MyStringId DisplayName_Block_ExhaustPipe
 
 > Exhaust Pipe
@@ -6970,6 +7534,10 @@ static MyStringId DisplayName_Block_FireCover
 static MyStringId DisplayName_Block_FireCoverCorner
 
 > Fire Cover Corner
+
+static MyStringId DisplayName_Block_FlightMovementBlock
+
+> AI Flight (Move)
 
 static MyStringId DisplayName_Block_FoodDispenser
 
@@ -7058,6 +7626,14 @@ static MyStringId DisplayName_Block_GravityGeneratorSphere
 static MyStringId DisplayName_Block_Gyroscope
 
 > Gyroscope
+
+static MyStringId DisplayName_Block_HalfBed
+
+> Half Bed
+
+static MyStringId DisplayName_Block_HalfBedOffset
+
+> Half Bed Offset
 
 static MyStringId DisplayName_Block_HalfCoverWall
 
@@ -7362,6 +7938,10 @@ static MyStringId DisplayName_Block_HydrogenThrustIndustrial
 static MyStringId DisplayName_Block_IndustrialConveyorSorter
 
 > Industrial Conveyor Sorter
+
+static MyStringId DisplayName_Block_InsetLight
+
+> Inset Light
 
 static MyStringId DisplayName_Block_InteriorLight
 
@@ -7715,6 +8295,10 @@ static MyStringId DisplayName_Block_MagneticPlateSmall
 
 > Magnetic Plate
 
+static MyStringId DisplayName_Block_MaintenancePanel
+
+> Maintenance Panel
+
 static MyStringId DisplayName_Block_MedicalRoom
 
 > Medical Room
@@ -7753,7 +8337,7 @@ static MyStringId DisplayName_Block_MergeBlockSmall
 
 static MyStringId DisplayName_Block_MissileTurret
 
-> Missile Turret
+> Rocket Turret
 
 static MyStringId DisplayName_Block_NeonTubesBendDown
 
@@ -7799,6 +8383,10 @@ static MyStringId DisplayName_Block_NeonTubesU
 
 > Neon Tubes U Shape
 
+static MyStringId DisplayName_Block_OffensiveCombatBlock
+
+> AI Offensive (Combat)
+
 static MyStringId DisplayName_Block_OffroadSuspension1x1
 
 > Offroad Wheel Suspension 1x1 Right
@@ -7806,6 +8394,14 @@ static MyStringId DisplayName_Block_OffroadSuspension1x1
 static MyStringId DisplayName_Block_OffroadSuspension1x1mirrored
 
 > Offroad Wheel Suspension 1x1 Left
+
+static MyStringId DisplayName_Block_OffroadSuspension2x2
+
+> Offroad Wheel Suspension 2x2 Right
+
+static MyStringId DisplayName_Block_OffroadSuspension2x2Mirrored
+
+> Offroad Wheel Suspension 2x2 Left
 
 static MyStringId DisplayName_Block_OffroadSuspension3x3
 
@@ -7830,6 +8426,10 @@ static MyStringId DisplayName_Block_OffroadWheel1x1
 static MyStringId DisplayName_Block_OffroadWheel1x1mirrored
 
 > Offroad Wheel 1x1
+
+static MyStringId DisplayName_Block_OffroadWheel2x2
+
+> Offroad Wheel 2x2
 
 static MyStringId DisplayName_Block_OffroadWheel3x3
 
@@ -7947,6 +8547,18 @@ static MyStringId DisplayName_Block_PassengerSeatOld
 
 > Passenger Seat Old
 
+static MyStringId DisplayName_Block_PipeCap
+
+> Conveyor Pipe Cap
+
+static MyStringId DisplayName_Block_PipeWorkBlockA
+
+> Pipeworks A
+
+static MyStringId DisplayName_Block_PipeWorkBlockB
+
+> Pipeworks B
+
 static MyStringId DisplayName_Block_PistonBase
 
 > Piston
@@ -8047,6 +8659,10 @@ static MyStringId DisplayName_Block_RoverCockpit
 
 > Rover Cockpit
 
+static MyStringId DisplayName_Block_SabiroidPlushie
+
+> Saberoid Plushie
+
 static MyStringId DisplayName_Block_SafeZone
 
 > Safe Zone
@@ -8074,6 +8690,10 @@ static MyStringId DisplayName_Block_Searchlight
 static MyStringId DisplayName_Block_Sensor
 
 > Sensor
+
+static MyStringId DisplayName_Block_SensorReskin
+
+> Automaton Sensor
 
 static MyStringId DisplayName_Block_ShipGrinder
 
@@ -8167,6 +8787,14 @@ static MyStringId DisplayName_Block_SpaceBall
 
 > Space Ball
 
+static MyStringId DisplayName_Block_SpeederCockpit
+
+> Saddle Cockpit
+
+static MyStringId DisplayName_Block_SpeederCockpitCompact
+
+> Saddle Cockpit Compact
+
 static MyStringId DisplayName_Block_Stairs
 
 > Stairs
@@ -8214,6 +8842,14 @@ static MyStringId DisplayName_Block_Suspension1x1
 static MyStringId DisplayName_Block_Suspension1x1mirrored
 
 > Wheel Suspension 1x1 Left
+
+static MyStringId DisplayName_Block_Suspension2x2
+
+> Wheel Suspension 2x2 Right
+
+static MyStringId DisplayName_Block_Suspension2x2Mirrored
+
+> Wheel Suspension 2x2 Left
 
 static MyStringId DisplayName_Block_Suspension3x3
 
@@ -8423,6 +9059,10 @@ static MyStringId DisplayName_Block_TimerBlock
 
 > Timer Block
 
+static MyStringId DisplayName_Block_TimerBlockReskin
+
+> Automaton Timer Block
+
 static MyStringId DisplayName_Block_Toilet
 
 > Toilet Seat
@@ -8463,6 +9103,58 @@ static MyStringId DisplayName_Block_Warhead
 
 > Warhead
 
+static MyStringId DisplayName_Block_WarningSign1
+
+> Warning Sign Trade
+
+static MyStringId DisplayName_Block_WarningSign10
+
+> Warning Sign Construction
+
+static MyStringId DisplayName_Block_WarningSign11
+
+> Warning Sign Gravity
+
+static MyStringId DisplayName_Block_WarningSign12
+
+> Warning Sign Airlock
+
+static MyStringId DisplayName_Block_WarningSign13
+
+> Warning Sign Hazard
+
+static MyStringId DisplayName_Block_WarningSign2
+
+> Warning Sign Access
+
+static MyStringId DisplayName_Block_WarningSign3
+
+> Warning Sign Safety
+
+static MyStringId DisplayName_Block_WarningSign4
+
+> Warning Sign Storage
+
+static MyStringId DisplayName_Block_WarningSign5
+
+> Warning Sign Explosive
+
+static MyStringId DisplayName_Block_WarningSign6
+
+> Warning Sign Notice
+
+static MyStringId DisplayName_Block_WarningSign7
+
+> Warning Sign Medical
+
+static MyStringId DisplayName_Block_WarningSign8
+
+> Warning Sign Caution
+
+static MyStringId DisplayName_Block_WarningSign9
+
+> Warning Sign Atmosphere
+
 static MyStringId DisplayName_Block_WeaponRack
 
 > Weapon Rack
@@ -8474,6 +9166,10 @@ static MyStringId DisplayName_Block_Wheel1x1
 static MyStringId DisplayName_Block_Wheel1x1mirrored
 
 > Wheel 1x1
+
+static MyStringId DisplayName_Block_Wheel2x2
+
+> Wheel 2x2
 
 static MyStringId DisplayName_Block_Wheel3x3
 
@@ -8879,6 +9575,10 @@ static MyStringId DisplayName_BlueprintClass_Tools
 
 > Tools
 
+static MyStringId DisplayName_CargoFilledEntityComponent
+
+> Cargo Filled %
+
 static MyStringId DisplayName_Category_AllBlocks
 
 > All Blocks
@@ -9002,6 +9702,14 @@ static MyStringId DisplayName_DanceDisco2
 static MyStringId DisplayName_Dead_Astronaut
 
 > Dead Astronaut
+
+static MyStringId DisplayName_DLC_AIUpdateDLC
+
+> Automatons
+
+static MyStringId DisplayName_DLC_Automatons
+
+> Automatons
 
 static MyStringId DisplayName_DLC_DecorativeBlocks
 
@@ -9143,6 +9851,118 @@ static MyStringId DisplayName_EmoteRPS_Scissors
 
 > Scissors
 
+static MyStringId DisplayName_EmotionController
+
+> Emotion Controller
+
+static MyStringId DisplayName_EventAngleChanged
+
+> Angle Changed
+
+static MyStringId DisplayName_EventBlockAddedRemoved
+
+> Block Added/Removed
+
+static MyStringId DisplayName_EventBlockIntegrity
+
+> Block Integrity %
+
+static MyStringId DisplayName_EventCockpitOccupied
+
+> Cockpit Occupied
+
+static MyStringId DisplayName_EventConnectorConnected
+
+> Connector Connected
+
+static MyStringId DisplayName_EventConnectorLockReady_NotReady
+
+> not ready to lock.
+
+static MyStringId DisplayName_EventConnectorLockReady_Ready
+
+> ready to lock.
+
+static MyStringId DisplayName_EventConnectorReadyToLock
+
+> Connector Ready to Lock
+
+static MyStringId DisplayName_EventDistanceToLockedTarget
+
+> Distance to Locked Target
+
+static MyStringId DisplayName_EventDistanceToLockedTarget_NotLocked
+
+> (not locked)
+
+static MyStringId DisplayName_EventDistanceToLockedTargetChanged
+
+> Distance to Locked Target
+
+static MyStringId DisplayName_EventDoorOpened
+
+> Door Opened
+
+static MyStringId DisplayName_EventGasTankFilled
+
+> Gas Tank Filled %
+
+static MyStringId DisplayName_EventGridSpeedChanged
+
+> Grid Speed Changed
+
+static MyStringId DisplayName_EventLandingGearLocked
+
+> Landing Gear Locked
+
+static MyStringId DisplayName_EventMagneticLockReady
+
+> Magnetic Lock Ready
+
+static MyStringId DisplayName_EventMagneticLockReady_NotReady
+
+> not ready to lock
+
+static MyStringId DisplayName_EventMagneticLockReady_Ready
+
+> ready to lock
+
+static MyStringId DisplayName_EventMerged
+
+> Merge Block Merged
+
+static MyStringId DisplayName_EventNaturalGravity
+
+> Natural gravity:
+
+static MyStringId DisplayName_EventNaturalGravityChanged
+
+> Natural Gravity Changed
+
+static MyStringId DisplayName_EventPistonPosition
+
+> Piston Position %
+
+static MyStringId DisplayName_EventPowerOutput
+
+> Power Output %
+
+static MyStringId DisplayName_EventRotorHingeAttachedDetached
+
+> Rotor/Hinge Attached/Detached
+
+static MyStringId DisplayName_EventStoredPower
+
+> Stored Power %
+
+static MyStringId DisplayName_EventSurfaceHeight
+
+> Altitude
+
+static MyStringId DisplayName_EventThrustPercentage
+
+> Thrust %
+
 static MyStringId DisplayName_Faction_FirstColonyFaction
 
 > {LOCG:DisplayName_Faction_FirstColonyFaction_Translation}
@@ -9175,6 +9995,10 @@ static MyStringId DisplayName_GotHit
 
 > Got Hit
 
+static MyStringId DisplayName_GridAutomation
+
+> Grid Automation
+
 static MyStringId DisplayName_GridCreateTool_CreateLargeShip
 
 > Create New Large Ship
@@ -9193,7 +10017,7 @@ static MyStringId DisplayName_InventoryConstraint_PersonalItems
 
 static MyStringId DisplayName_Item_AdvancedHandHeldLauncher
 
-> PRO-1
+> PRO-1 Rocket Launcher
 
 static MyStringId DisplayName_Item_AngleGrinder
 
@@ -9217,15 +10041,15 @@ static MyStringId DisplayName_Item_AutoCannonClip
 
 static MyStringId DisplayName_Item_AutomaticRifle
 
-> MR-20
+> MR-20 Rifle
 
 static MyStringId DisplayName_Item_AutomaticRifleGun_Mag_20rd
 
-> MR-20 Magazine
+> MR-20 Rifle Magazine
 
 static MyStringId DisplayName_Item_BasicHandHeldLauncher
 
-> RO-1
+> RO-1 Rocket Launcher
 
 static MyStringId DisplayName_Item_BulletproofGlass
 
@@ -9273,15 +10097,15 @@ static MyStringId DisplayName_Item_Display
 
 static MyStringId DisplayName_Item_EliteAutomaticRifle
 
-> MR-30E
+> MR-30E Rifle
 
 static MyStringId DisplayName_Item_ElitePistol
 
-> S-10E
+> S-10E Pistol
 
 static MyStringId DisplayName_Item_ElitePistolMagazine
 
-> S-10E Magazine
+> S-10E Pistol Magazine
 
 static MyStringId DisplayName_Item_Explosives
 
@@ -9289,11 +10113,11 @@ static MyStringId DisplayName_Item_Explosives
 
 static MyStringId DisplayName_Item_FullAutoPistol
 
-> S-20A
+> S-20A Pistol
 
 static MyStringId DisplayName_Item_FullAutoPistolMagazine
 
-> S-20A Magazine
+> S-20A Pistol Magazine
 
 static MyStringId DisplayName_Item_Girder
 
@@ -9401,7 +10225,7 @@ static MyStringId DisplayName_Item_MetalGrid
 
 static MyStringId DisplayName_Item_Missile200mm
 
-> Missile
+> Rocket
 
 static MyStringId DisplayName_Item_Motor
 
@@ -9465,11 +10289,11 @@ static MyStringId DisplayName_Item_Powerkit
 
 static MyStringId DisplayName_Item_PreciseAutomaticRifle
 
-> MR-8P
+> MR-8P Rifle
 
 static MyStringId DisplayName_Item_PreciseAutomaticRifleGun_Mag_5rd
 
-> MR-8P Magazine
+> MR-8P Rifle Magazine
 
 static MyStringId DisplayName_Item_RadioCommunicationComponents
 
@@ -9477,11 +10301,11 @@ static MyStringId DisplayName_Item_RadioCommunicationComponents
 
 static MyStringId DisplayName_Item_RapidFireAutomaticRifle
 
-> MR-50A
+> MR-50A Rifle
 
 static MyStringId DisplayName_Item_RapidFireAutomaticRifleGun_Mag_50rd
 
-> MR-50A Magazine
+> MR-50A Rifle Magazine
 
 static MyStringId DisplayName_Item_ReactorComponents
 
@@ -9497,11 +10321,11 @@ static MyStringId DisplayName_Item_ScrapIngot
 
 static MyStringId DisplayName_Item_SemiAutoPistol
 
-> S-10
+> S-10 Pistol
 
 static MyStringId DisplayName_Item_SemiAutoPistolMagazine
 
-> S-10 Magazine
+> S-10 Pistol Magazine
 
 static MyStringId DisplayName_Item_SiliconOre
 
@@ -9553,7 +10377,7 @@ static MyStringId DisplayName_Item_ThrustComponents
 
 static MyStringId DisplayName_Item_UltimateAutomaticRifleGun_Mag_30rd
 
-> MR-30E Magazine
+> MR-30E Rifle Magazine
 
 static MyStringId DisplayName_Item_Uncraftable
 
@@ -9615,9 +10439,17 @@ static MyStringId DisplayName_MarsLander
 
 > Mars Planet Landing
 
+static MyStringId DisplayName_MyEventBlockOnOff
+
+> Block On/Off Switched
+
 static MyStringId DisplayName_OpenHelmet
 
 > Open Helmet
+
+static MyStringId DisplayName_PathRecorderBlock
+
+> AI Recorder (Task)
 
 static MyStringId DisplayName_PlanetaryLander
 
@@ -9626,6 +10458,10 @@ static MyStringId DisplayName_PlanetaryLander
 static MyStringId DisplayName_Programmable_Block
 
 > Programmable Block
+
+static MyStringId DisplayName_Programmable_BlockReskin
+
+> Automaton Programmable Block
 
 static MyStringId DisplayName_RespawnPodSpace
 
@@ -9653,7 +10489,7 @@ static MyStringId DisplayName_RewardPunishmentTool
 
 static MyStringId DisplayName_Rifle
 
-> MR-20
+> MR-20 Rifle
 
 static MyStringId DisplayName_Salute
 
@@ -10119,6 +10955,14 @@ static MyStringId ElectricStorm
 
 > Electric Storm
 
+static MyStringId EmotionBlock_Currently_Selected_Emotion
+
+> Currently selected emotion :
+
+static MyStringId EmotionControll_UsableLCDs
+
+> Available LCDs
+
 static MyStringId EnableDamageEffects
 
 > Enable damage effects
@@ -10130,6 +10974,202 @@ static MyStringId EntityRename
 static MyStringId EntitySpawnOn
 
 > Entity Spawn on
+
+static MyStringId EventAboveEqualInfo
+
+> Condition: >=
+
+static MyStringId EventActionInfo
+
+> Output: Action slot {0}
+
+static MyStringId EventAddedRemoveInputInfo
+
+> Input: Block was {0}
+
+static MyStringId EventBellowEqualInfo
+
+> Condition: <=
+
+static MyStringId EventBlockInputInfo
+
+> Input: {0} at {1} {2}
+
+static MyStringId EventBlockValueAdded
+
+> added
+
+static MyStringId EventBlockValueRemoved
+
+> removed
+
+static MyStringId EventBoolBlockInputInfo
+
+> Input: {0} is {1}
+
+static MyStringId EventConditionInfo
+
+> Condition: {0}
+
+static MyStringId EventControllerBlock_AddBlocks_Title
+
+> Add Blocks
+
+static MyStringId EventControllerBlock_AddBlocks_Tooltip
+
+> Add Blocks
+
+static MyStringId EventControllerBlock_AgregateEvent_Title
+
+> AND Gate
+
+static MyStringId EventControllerBlock_AgregateEvent_Tooltip
+
+> The first action is triggered if each block meets the condition. Else, the second action is triggered.
+
+static MyStringId EventControllerBlock_AngleThreshold_Title
+
+> Angle Threshold
+
+static MyStringId EventControllerBlock_AngleThreshold_Tooltip
+
+> Angle Threshold
+
+static MyStringId EventControllerBlock_AvailableBlocks_Title
+
+> Available Blocks
+
+static MyStringId EventControllerBlock_AvailableBlocks_Tooltip
+
+> Available Blocks
+
+static MyStringId EventControllerBlock_AvailableEvents
+
+> Event
+
+static MyStringId EventControllerBlock_BoolTriggerState_Title
+
+> Target Prediction
+
+static MyStringId EventControllerBlock_Condition
+
+> Condition
+
+static MyStringId EventControllerBlock_Condition_Higher
+
+> Equal or greater than
+
+static MyStringId EventControllerBlock_Condition_Lower
+
+> Equal or less than
+
+static MyStringId EventControllerBlock_Condition_Tooltip
+
+> Sets under what condition the actions trigger.
+
+static MyStringId EventControllerBlock_Height_Title
+
+> Altitude
+
+static MyStringId EventControllerBlock_RemoveBlocks_Title
+
+> Remove Blocks
+
+static MyStringId EventControllerBlock_RemoveBlocks_Tooltip
+
+> Remove Blocks
+
+static MyStringId EventControllerBlock_SelectActions_Title
+
+> Select Actions
+
+static MyStringId EventControllerBlock_SelectActions_Tooltip
+
+> Select Actions
+
+static MyStringId EventControllerBlock_SelectedBlocks_Title
+
+> Selected Blocks
+
+static MyStringId EventControllerBlock_SelectedBlocks_Tooltip
+
+> Selected Blocks
+
+static MyStringId EventControllerBlock_SpeedThreshold_Title
+
+> Speed Threshold
+
+static MyStringId EventControllerBlock_SpeedThreshold_Tooltip
+
+> Speed Threshold
+
+static MyStringId EventControllerBlock_Threshold_Title
+
+> Threshold
+
+static MyStringId EventControllerBlock_Threshold_Tooltip
+
+> Threshold
+
+static MyStringId EventInfo
+
+> Event: {0}
+
+static MyStringId EventInputInfo
+
+> Input: {0} {1}
+
+static MyStringId EventOutputInfo
+
+> Output: Action Slot {0}
+
+static MyStringId EventState_CockpitOccupied
+
+> Occupied
+
+static MyStringId EventState_CockpitUnoccupied
+
+> Unoccupied
+
+static MyStringId EventState_ConnectorConnected
+
+> Connected
+
+static MyStringId EventState_ConnectorDisconnected
+
+> Disconnected
+
+static MyStringId EventState_DoorClosed
+
+> Closed
+
+static MyStringId EventState_DoorOpened
+
+> Opened
+
+static MyStringId EventState_EventThrustPercentage
+
+> Thrust:
+
+static MyStringId EventState_LandingGearLocked
+
+> Locked
+
+static MyStringId EventState_LandingGearUnlocked
+
+> Unlocked
+
+static MyStringId EventState_Merged
+
+> Merged
+
+static MyStringId EventState_NotMerged
+
+> Not Merged
+
+static MyStringId EventThresholdInfo
+
+> Threshold: {0} {1}
 
 static MyStringId Faction_Discovered_Info
 
@@ -10219,6 +11259,70 @@ static MyStringId FlaresIntensity
 
 > Flares intensity
 
+static MyStringId FlightBlock_Circle_StatusMessage_Circling
+
+> Status: Circling {0}
+
+static MyStringId FlightBlock_HitRun_StatusMessage_Attacking
+
+> Status: Attacking {0}
+
+static MyStringId FlightBlock_HitRun_StatusMessage_Retreating
+
+> Status: Retreating from {0}
+
+static MyStringId FlightBlock_Intercept_StatusMessage_Intercepting
+
+> Status: Intercepting {0}
+
+static MyStringId FlightBlock_PathRecorder_StatusMessage_MovingToWaypoint
+
+> Status: Moving to Recorder waypoint {0}
+
+static MyStringId FlightBlock_StatusMessage_Fleeing
+
+> Status: Fleeing from {0}
+
+static MyStringId FlightBlock_StatusMessage_Idle
+
+> Status: Idle
+
+static MyStringId FlightBlock_StatusMessage_MaintainingMinimalHeight
+
+> Status: Maintaining minimal altitude: {0}
+
+static MyStringId FlightBlock_StatusMessage_NoTaskBlock
+
+> [Color=#FFFF0000]ERROR: No movement input. Please add/activate a Task and/or Combat block![/Color]
+
+static MyStringId FlightBlock_StayAtRange_StatusMessage_Keeping
+
+> Status: Stay at range from {0}
+
+static MyStringId FlightMovementBlock_MaxPitchAngle
+
+> Max Pitch Angle
+
+static MyStringId FlightMovementBlock_MaxPitchAngle_Tooltip
+
+> When moving to a waypoint in P-Gravity, the grid may pitch up or down by this angle
+
+static MyStringId FlightMovementBlock_MaxRollAngle
+
+> Max Roll Angle
+
+static MyStringId FlightMovementBlock_MaxRollAngle_Tooltip
+
+> When moving to a waypoint in P-Gravity, the grid may roll left or right by this angle
+
+static MyStringId FlightMovementBlock_NoGyro
+
+> [Color=#FFFF0000]ERROR: Grid cannot rotate, please add a gyroscope![/Color]
+
+static MyStringId FlightMovementBlock_NoThrustInAllDirections
+
+> [Color=#FFFF0000]ERROR: Grid cannot move in one or more directions, please ensure a thruster is available for each direction![/Color]
+
 static MyStringId FloatingObjects
 
 > Floating Objects
@@ -10234,6 +11338,82 @@ static MyStringId FogLight
 static MyStringId FolderScreen_Help_Screen
 
 > {CONTROL:GUI:BUTTON_Y} Refresh {CONTROL:GUI:BUTTON_X} Open {CONTROL:GUI:CANCEL} Back
+
+static MyStringId FollowHome_HomeNotSet
+
+> [Color=#FFFF0000]ERROR: Home not set, please select a home position![/Color]
+
+static MyStringId FollowHome_MaxRange_Title
+
+> Max. Range from Home
+
+static MyStringId FollowHome_MaxRange_Tooltip
+
+> Set the max range away from the home position. The grid will stay between min and max range.
+
+static MyStringId FollowHome_MinRange_Title
+
+> Min. Range from Home
+
+static MyStringId FollowHome_MinRange_Tooltip
+
+> Set the min range away from the home position. The grid will stay between min and max range.
+
+static MyStringId FollowHome_PositionList
+
+> Home List
+
+static MyStringId FollowHome_PositionList_Tooltip
+
+> Available home positions.
+
+static MyStringId FollowHome_SetHome_Title
+
+> Set Current Position
+
+static MyStringId FollowHome_SetHome_Tooltip
+
+> Creates a GPS at the current location and selects it as the home position.
+
+static MyStringId FollowHome_StatusMessage_Wandering
+
+> Status: Wandering around {0}
+
+static MyStringId FollowHome_Wander_Title
+
+> Wander when idle
+
+static MyStringId FollowHome_Wander_Tooltip
+
+> If set, the grid will wander to random positions within the min and max range from home.
+
+static MyStringId FollowPlayer_FollowDistance_Title
+
+> Follow Distance
+
+static MyStringId FollowPlayer_FollowDistance_Tooltip
+
+> The grid will try to stay within this distance of the player it is following.
+
+static MyStringId FollowPlayer_Following
+
+> Status: Following {0}.
+
+static MyStringId FollowPlayer_FollowMe_Title
+
+> Follow Me
+
+static MyStringId FollowPlayer_FollowMe_Tooltip
+
+> This will make the grid attempt to follow you.
+
+static MyStringId FollowPlayer_StopFollowing_Title
+
+> Stop Following
+
+static MyStringId FollowPlayer_StopFollowing_Tooltip
+
+> Stop following the player.
 
 static MyStringId Format_OneParameter
 
@@ -12559,6 +13739,70 @@ static MyStringId LCD_Economy_Trinity
 
 > Trinity
 
+static MyStringId LCD_Emote_Angry
+
+> Angry
+
+static MyStringId LCD_Emote_Annoyed
+
+> Annoyed
+
+static MyStringId LCD_Emote_Confused
+
+> Confused
+
+static MyStringId LCD_Emote_Crying
+
+> Crying
+
+static MyStringId LCD_Emote_Dead
+
+> Dead
+
+static MyStringId LCD_Emote_Evil
+
+> Evil
+
+static MyStringId LCD_Emote_Happy
+
+> Happy
+
+static MyStringId LCD_Emote_Love
+
+> Love
+
+static MyStringId LCD_Emote_Neutral
+
+> Neutral
+
+static MyStringId LCD_Emote_Sad
+
+> Sad
+
+static MyStringId LCD_Emote_Shocked
+
+> Shocked
+
+static MyStringId LCD_Emote_Skeptical
+
+> Skeptical
+
+static MyStringId LCD_Emote_Sleepy
+
+> Sleepy
+
+static MyStringId LCD_Emote_Suspicious_Left
+
+> Suspicious Left
+
+static MyStringId LCD_Emote_Suspicious_Right
+
+> Suspicious Right
+
+static MyStringId LCD_Emote_Wink
+
+> Wink
+
 static MyStringId LCD_Exploration_Landscape
 
 > Poster Exploration H
@@ -12686,6 +13930,10 @@ static MyStringId LCD_ThunderFleet_Square
 static MyStringId LCD_WhiteScreen
 
 > White screen
+
+static MyStringId LeadIndicator_OutOfWeaponRange
+
+> Out of weapon range
 
 static MyStringId LoadingError_ModifiedOriginalContent
 
@@ -13111,6 +14359,14 @@ static MyStringId Notification_PlanetsNotSupported
 
 > Planets are not supported on this platform
 
+static MyStringId Notification_PlanetsTooBig
+
+> Planet is too big
+
+static MyStringId Notification_TargetOutOfRange
+
+> {0} Turret(s) have insufficient range
+
 static MyStringId Notification_TooManyPlanets
 
 > World contains too many planet types and could not be loaded.
@@ -13145,7 +14401,7 @@ static MyStringId NotificationArgLargeShip
 
 static MyStringId NotificationArgMissile
 
-> Missile
+> Rocket
 
 static MyStringId NotificationArgProjectile
 
@@ -13723,6 +14979,214 @@ static MyStringId OFF
 
 > OFF
 
+static MyStringId OffensiveCombatBlock_CharacterLocked
+
+> Attacking {0}
+
+static MyStringId OffensiveCombatBlock_FacingMode
+
+> Facing mode
+
+static MyStringId OffensiveCombatBlock_FacingMode_Tooltip
+
+> Use static weapons or manually set what side(s) should face the enemy
+
+static MyStringId OffensiveCombatBlock_FacingPriority_Title
+
+> Facing Priority
+
+static MyStringId OffensiveCombatBlock_Status_ErrorNotFacingForward
+
+> [Color=#FFFF0000]ERROR: {0} not facing in the forwards direction, this weapon will not be used![/Color]
+
+static MyStringId OffensiveCombatBlock_Status_Nominal
+
+> NOMINAL: {0} used as aiming reference
+
+static MyStringId OffensiveCombatBlock_Status_WarningMultipleAmmo
+
+> [Color=#FFFFBB00]WARNING: Multiple ammo types detected, accuracy may be reduced[/Color]
+
+static MyStringId OffensiveCombatBlock_StatusMessage_Attacking
+
+> Status: Attacking {0}
+
+static MyStringId OffensiveCombatBlock_StatusMessage_TargetLocked
+
+> Status: Target locked {0}
+
+static MyStringId OffensiveCombatBlock_UpdateTargetInterval
+
+> Target Search Interval
+
+static MyStringId OffensiveCombatBlock_UpdateTargetInterval_Tooltip
+
+> Determines how often this block checks and (possibly) changes targets. Warning: Setting this very low may result in erratic targeting behavior!
+
+static MyStringId OffensiveCombatCircleOrbit_CircleDistance_Title
+
+> Circle Distance
+
+static MyStringId OffensiveCombatCircleOrbit_CircleDistance_Tooltip
+
+> The distance the grid should circle around the target
+
+static MyStringId OffensiveCombatCircleOrbit_CircleInPGravity_Title
+
+> Circle in P-Gravity
+
+static MyStringId OffensiveCombatCircleOrbit_CircleInPGravity_Tooltip
+
+> If the engagement is taking place in P-gravity, the orbit will be around the gravity direction
+
+static MyStringId OffensiveCombatCircleOrbit_Front
+
+> Front
+
+static MyStringId OffensiveCombatCircleOrbit_PatternName
+
+> Circle/Orbit
+
+static MyStringId OffensiveCombatHitAndRun_AddWeapon_Title
+
+> Add Weapon
+
+static MyStringId OffensiveCombatHitAndRun_AddWeapon_Tooltip
+
+> Add the selected weapon to the Selected Weapons list
+
+static MyStringId OffensiveCombatHitAndRun_AvailiableWeapons_Title
+
+> Availiable Weapons
+
+static MyStringId OffensiveCombatHitAndRun_BreakOffDistance_Title
+
+> Break-off distance
+
+static MyStringId OffensiveCombatHitAndRun_BreakOffDistance_Tooltip
+
+> At this distance to the target, this grid should retreat
+
+static MyStringId OffensiveCombatHitAndRun_PassOverTarget_Title
+
+> Pass over target
+
+static MyStringId OffensiveCombatHitAndRun_PassOverTarget_Tooltip
+
+> If the retreat angle is greater than 90° and the engagement is taking place in P-gravity, this will set the retreat waypoint to the far side over the target
+
+static MyStringId OffensiveCombatHitAndRun_PatternName
+
+> Hit And Run
+
+static MyStringId OffensiveCombatHitAndRun_RemoveWeapon_Title
+
+> Remove Weapon
+
+static MyStringId OffensiveCombatHitAndRun_RemoveWeapon_Tooltip
+
+> Remove the selected weapon from the Selected Weapons list
+
+static MyStringId OffensiveCombatHitAndRun_RetreatAngle_Title
+
+> Retreat angle
+
+static MyStringId OffensiveCombatHitAndRun_RetreatAngle_Tooltip
+
+> The angle of the retreat vector relative to the attack run. A value of 180 means the grid will retreat back in the same direction it started the attack run from. A value of 0 means the retreat will continue in a straight line from the attack run.
+
+static MyStringId OffensiveCombatHitAndRun_RetreatDistance_Title
+
+> Retreat distance
+
+static MyStringId OffensiveCombatHitAndRun_RetreatDistance_Tooltip
+
+> The distance from the target to retreat to, before starting a new attack run
+
+static MyStringId OffensiveCombatHitAndRun_RetreatTimeout_Title
+
+> Retreat timeout
+
+static MyStringId OffensiveCombatHitAndRun_RetreatTimeout_Tooltip
+
+> The time this grid should take to attempt to reach its retreat distance. If it runs out of time, a new attack run will start regardless of distance from the target.
+
+static MyStringId OffensiveCombatHitAndRun_SelectedWeapons_Title
+
+> Selected Weapons
+
+static MyStringId OffensiveCombatIntercept_GuidanceBasic
+
+> Basic
+
+static MyStringId OffensiveCombatIntercept_GuidanceProportionalNavigation
+
+> Proportional Navigation
+
+static MyStringId OffensiveCombatIntercept_GuidanceTargetPrediction
+
+> Target Prediction
+
+static MyStringId OffensiveCombatIntercept_GuidanceType_Title
+
+> Guidance Type
+
+static MyStringId OffensiveCombatIntercept_OverrideCollisionAvoidance_Title
+
+> Override Collision Avoidance
+
+static MyStringId OffensiveCombatIntercept_OverrideCollisionAvoidance_Tooltip
+
+> If checked, the collision avoidance of the Move type block will be ignored
+
+static MyStringId OffensiveCombatIntercept_PatternName
+
+> Intercept
+
+static MyStringId OffensiveCombatStayAtRange_EvasiveManeuvers_Title
+
+> Evasive Maneuvers
+
+static MyStringId OffensiveCombatStayAtRange_EvasiveManeuvers_Tooltip
+
+> To evade enemy fire, the grid will move to random positions when it is within min and max distance
+
+static MyStringId OffensiveCombatStayAtRange_FacingPriority_Tooltip
+
+> The grid will attempt to keep the selected side(s) facing towards the target
+
+static MyStringId OffensiveCombatStayAtRange_MaximalDistance_Title
+
+> Maximal Distance
+
+static MyStringId OffensiveCombatStayAtRange_MaximalDistance_Tooltip
+
+> The maximal distance the grid should (try to) stay from the target
+
+static MyStringId OffensiveCombatStayAtRange_MinimalDistance_Title
+
+> Minimal Distance
+
+static MyStringId OffensiveCombatStayAtRange_MinimalDistance_Tooltip
+
+> The minimal distance the grid should (try to) stay from the target
+
+static MyStringId OffensiveCombatStayAtRange_PatternName
+
+> Stay At Range
+
+static MyStringId OffensiveDefensiveCombatBlock_CanTargetCharacters
+
+> Target Characters
+
+static MyStringId OffensiveDefensiveCombatBlock_TargetLocked
+
+> Status: Target locked {0}
+
+static MyStringId OffensiveDefensiveCombatBlock_TargetLocking_TimeLeft
+
+> Status: Target locking {0}. {1}s remaining.
+
 static MyStringId ON
 
 > ON
@@ -13810,6 +15274,114 @@ static MyStringId Parachute_DeployHeightTooltip
 static MyStringId PasteObject
 
 > Paste object
+
+static MyStringId PathRecorderBlock_Action
+
+> Action
+
+static MyStringId PathRecorderBlock_AddWaypoint
+
+> Add Waypoint
+
+static MyStringId PathRecorderBlock_ClearWaypointSelection
+
+> Clear selection
+
+static MyStringId PathRecorderBlock_DeleteAllWaypoints
+
+> Delete all waypoints
+
+static MyStringId PathRecorderBlock_DeleteSelected
+
+> Delete selected
+
+static MyStringId PathRecorderBlock_FarAwayBeacon
+
+> Faraway beacon
+
+static MyStringId PathRecorderBlock_HideWaypoints
+
+> Hide waypoints
+
+static MyStringId PathRecorderBlock_MinimalDistance
+
+> Minimal distance
+
+static MyStringId PathRecorderBlock_MinimalDistanceBetweenPoints
+
+> A waypoint is added when the distance to the last waypoint is greater than this value, and the time since the previous waypoint exceeds the Waypoint Addition Interval value.
+
+static MyStringId PathRecorderBlock_Play
+
+> Play
+
+static MyStringId PathRecorderBlock_Record
+
+> Record
+
+static MyStringId PathRecorderBlock_RecordInterval
+
+> Record interval
+
+static MyStringId PathRecorderBlock_ReferenceBeacon
+
+> Reference Beacon
+
+static MyStringId PathRecorderBlock_Repeat
+
+> Repeat
+
+static MyStringId PathRecorderBlock_ReversePathOrder
+
+> Reverse order
+
+static MyStringId PathRecorderBlock_SetupAction
+
+> Setup action
+
+static MyStringId PathRecorderBlock_ShowPath
+
+> Show path on HUD
+
+static MyStringId PathRecorderBlock_ShowSelectedPoints
+
+> Show selected points
+
+static MyStringId PathRecorderBlock_Stop
+
+> Stop
+
+static MyStringId PathRecorderBlock_Waypoint
+
+> Waypoint
+
+static MyStringId PathRecorderBlock_Waypoints
+
+> Waypoints
+
+static MyStringId PathRecorderComponent_StatusMessage_BehaviorDisabled
+
+> Status: Behavior disabled
+
+static MyStringId PathRecorderComponent_StatusMessage_BlockDisabled
+
+> Status: Block disabled
+
+static MyStringId PathRecorderComponent_StatusMessage_Idle
+
+> Status: Idle
+
+static MyStringId PathRecorderComponent_StatusMessage_NoWaypoints
+
+> [Color=#FFFF0000]ERROR: No sequence found! Please record a sequence[/Color]
+
+static MyStringId PathRecorderComponent_StatusMessage_PlayingPathNextWaypoint
+
+> Status: Moving to Recorder index: {0}
+
+static MyStringId PathRecorderComponent_StatusMessage_Recording
+
+> Status: Recording
 
 static MyStringId PbEditor_Help_Screen
 
@@ -13922,6 +15494,10 @@ static MyStringId PlayerTrade_Help_SubmitOffer
 static MyStringId PlayerTrade_Help_Transfer
 
 > {CONTROL:GUI:ACCEPT} Transfer all
+
+static MyStringId Plural_Seconds
+
+> seconds
 
 static MyStringId PressNumberAgain
 
@@ -18043,6 +19619,10 @@ static MyStringId StoreBuy_Error_Caption_SpawnFailed
 
 > Transaction Failed
 
+static MyStringId StoreBuy_Error_Caption_StoreNotOwnedByFaction
+
+> Transaction Failed
+
 static MyStringId StoreBuy_Error_Caption_WrongAmount
 
 > Transaction Failed
@@ -18054,6 +19634,10 @@ static MyStringId StoreBuy_Error_Caption_WrongInventory
 static MyStringId StoreBuy_Error_Caption_WrongOfferPricePerUnit
 
 > Transaction Failed
+
+static MyStringId StoreBuy_Error_StoreNotOwnedByFaction
+
+> Store not owned by faction.
 
 static MyStringId StoreBuy_Error_Text_FreePositionNotFound
 
@@ -18191,6 +19775,10 @@ static MyStringId StoreScreenSellHeader
 
 > Sell
 
+static MyStringId StoreSell_Error_Caption_NoFaction
+
+> Transaction Failed
+
 static MyStringId StoreSell_Error_Caption_NotEnoughAmount
 
 > Transaction Failed
@@ -18206,6 +19794,10 @@ static MyStringId StoreSell_Error_Caption_NotEnoughMoney
 static MyStringId StoreSell_Error_Caption_WrongAmount
 
 > Transaction Failed
+
+static MyStringId StoreSell_Error_Text_NoFaction
+
+> Store not owned by faction.
 
 static MyStringId StoreSell_Error_Text_NotEnoughAmount
 
@@ -18323,6 +19915,34 @@ static MyStringId TargetingControlHint
 
 > [RMB] to lock target
 
+static MyStringId TargetPriority_CircleOrOrbit
+
+> Circle/Orbit
+
+static MyStringId TargetPriority_Closest
+
+> Closest
+
+static MyStringId TargetPriority_HitAndRun
+
+> Hit and run
+
+static MyStringId TargetPriority_Intercept
+
+> Intercept
+
+static MyStringId TargetPriority_Largest
+
+> Largest
+
+static MyStringId TargetPriority_Smallest
+
+> Smallest
+
+static MyStringId TargetPriority_StayAtRange
+
+> Stay at range
+
 static MyStringId TemperatureCold
 
 > Cold
@@ -18358,6 +19978,14 @@ static MyStringId TemperatureWarm
 static MyStringId Terminal
 
 > Terminal
+
+static MyStringId Terminal_ActivateBehavior
+
+> AI Behavior
+
+static MyStringId Terminal_ActivateBehavior_Tooltip
+
+> Sets this block as the active block of its type. Deactivates all other blocks of the same type
 
 static MyStringId Terminal_AuthorshipNotAvailable
 
@@ -18422,6 +20050,10 @@ static MyStringId Terminal_Shoot
 static MyStringId Terminal_ShootOnce
 
 > Shoot once
+
+static MyStringId Terminal_ShowAiWaypointOnHud
+
+> - Waypoint
 
 static MyStringId Terminal_ShowAllInTerminal
 
@@ -19171,6 +20803,14 @@ static MyStringId TerminalTab_Info_ShipName
 
 > Grid Name:
 
+static MyStringId TerminalTab_Info_ShowAIfunctions
+
+> Show AI functions
+
+static MyStringId TerminalTab_Info_ShowAIfunctionsTooltip
+
+> Shows nearby AI blocks’ helper UI functions
+
 static MyStringId TerminalTab_Info_ShowAntenaGizmo
 
 > Show antenna range
@@ -19353,7 +20993,7 @@ static MyStringId ToolTipItemFilter_GenericProductionBlockOutput
 
 static MyStringId ToolTipItemFilter_Missile200mm
 
-> Missile 200 mm
+> Rocket 200 mm
 
 static MyStringId ToolTipItemFilter_NATO_25x184mm
 
@@ -20045,7 +21685,7 @@ static MyStringId ToolTipWorldSettings_EnableSunRotation
 
 static MyStringId TooltipWorldSettings_EnableTurrerFriendlyDamage
 
-> Enables explosion damage from missiles being applied to its own grid.
+> Enables explosion damage from rockets being applied to its own grid.
 
 static MyStringId ToolTipWorldSettings_EnableVoxelDestruction
 
@@ -20198,6 +21838,10 @@ static MyStringId ToolTipWorldSettingsEnableCopyPaste
 static MyStringId ToolTipWorldSettingsEnableGamepadAimAssist
 
 > Enables aim assist for gamepad controllers.
+
+static MyStringId ToolTipWorldSettingsEnableSpaceSuitRespawn
+
+> Enables Space Suit Respawn.
 
 static MyStringId ToolTipWorldSettingsEnableSpectator
 
@@ -21039,6 +22683,10 @@ static MyStringId WorldSettings_EnableRespawnShips
 
 > Enable respawn ships
 
+static MyStringId WorldSettings_EnableSpaceSuitRespawn
+
+> Enable Space Suit Respawn
+
 static MyStringId WorldSettings_EnableSpectator
 
 > Enable spectator
@@ -21065,7 +22713,7 @@ static MyStringId WorldSettings_EnableToolShake
 
 static MyStringId WorldSettings_EnableTurrerFriendlyDamage
 
-> Enable friendly missile damage
+> Enable friendly rocket damage
 
 static MyStringId WorldSettings_EnableVoxelDestruction
 

@@ -47,6 +47,10 @@ Describes piston block (PB scripting interface)
 
 > Gets or sets the minimum position the piston can retract to. See [LowestPosition](Sandbox.ModAPI.Ingame.IMyPistonBase.LowestPosition) and [HighestPosition](Sandbox.ModAPI.Ingame.IMyPistonBase.HighestPosition) for the limits of this value.
 
+[float NormalizedPosition { get; }](Sandbox.ModAPI.Ingame.IMyPistonBase.NormalizedPosition)
+
+> Gets the current position normalized between MinLimit and MaxLimit
+
 [PistonStatus Status { get; }](Sandbox.ModAPI.Ingame.IMyPistonBase.Status)
 
 > Gets the current status.

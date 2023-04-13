@@ -46,7 +46,9 @@ Describes cockpit block (PB scripting interface)
 * MyObjectBuilder_Cockpit/RoverCockpit  
 * MyObjectBuilder_Cockpit/SmallBlockCockpit  
 * MyObjectBuilder_Cockpit/SmallBlockCockpitIndustrial  
-* MyObjectBuilder_Cockpit/SmallBlockStandingCockpit
+* MyObjectBuilder_Cockpit/SmallBlockStandingCockpit  
+* MyObjectBuilder_Cockpit/SpeederCockpit  
+* MyObjectBuilder_Cockpit/SpeederCockpitCompact
 
 #### Properties
 

@@ -54,6 +54,10 @@ Prefer getting definition ID using object builder used to create the item. If yo
 
 #### Methods
 
+[static void DropToStringCache()](VRage.Game.MyDefinitionId.DropToStringCache)
+
+> 
+
 [static MyDefinitionId FromContent(MyObjectBuilder_Base content)](VRage.Game.MyDefinitionId.FromContent)
 
 > Creates a new definition ID from a given content.

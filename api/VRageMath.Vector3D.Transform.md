@@ -19,6 +19,22 @@ Transforms a Vector3 by a specified Quaternion rotation.
 ### Summary
 
 ```csharp
+public static Vector3D Transform(Vector3D value, QuaternionD rotation)
+```
+
+Transforms a Vector3 by a specified Quaternion rotation.
+
+### Returns
+
+[Vector3D](VRageMath.Vector3D)
+
+### Parameters
+
+* [Vector3D](VRageMath.Vector3D) value
+* [QuaternionD](VRageMath.QuaternionD) rotation
+### Summary
+
+```csharp
 public static void Transform(ref Vector3D value, ref Quaternion rotation, out Vector3D result)
 ```
 

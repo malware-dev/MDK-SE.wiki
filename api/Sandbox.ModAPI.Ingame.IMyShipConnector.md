@@ -28,6 +28,10 @@ Describes connector block (PB scripting interface)
 
 > Gets or sets whether this connector should be pulling items into its inventory.
 
+[bool IsConnected { get; }](Sandbox.ModAPI.Ingame.IMyShipConnector.IsConnected)
+
+> Gets whether the connector is connected. For more precise state use Status.
+
 [bool IsParkingEnabled { get; set; }](Sandbox.ModAPI.Ingame.IMyShipConnector.IsParkingEnabled)
 
 > Is this block triggered by the parking signal?
@@ -269,12 +273,6 @@ Describes connector block (PB scripting interface)
 > Gets bounding sphere of this entity  
 >   
 > _Inherited from [IMyEntity](VRage.Game.ModAPI.Ingame.IMyEntity)_
-
-[bool IsConnected { get; }](Sandbox.ModAPI.Ingame.IMyShipConnector.IsConnected)
-
-> _**Obsolete:** Use the Status property_  
->   
-> Obsolete
 
 [bool IsLocked { get; }](Sandbox.ModAPI.Ingame.IMyShipConnector.IsLocked)
 

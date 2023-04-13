@@ -17,9 +17,6 @@ Describes gas tank block (PB scripting interface)
 * [IMyFunctionalBlock](Sandbox.ModAPI.Ingame.IMyFunctionalBlock)  
 * [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)
 
-**Inheritors:**  
-* [IMyOxygenTank](Sandbox.ModAPI.Ingame.IMyOxygenTank)
-
 **Type Definitions:**  
 * MyObjectBuilder_OxygenTank/  
 * MyObjectBuilder_OxygenTank/LargeHydrogenTank  

@@ -32,6 +32,10 @@ Grid interface
 
 > Determines if the grid is static (unmoveable)
 
+[Vector3 LinearVelocity { get; }](VRage.Game.ModAPI.Ingame.IMyCubeGrid.LinearVelocity)
+
+> Gets linear velocity of the grid
+
 [Vector3I Max { get; }](VRage.Game.ModAPI.Ingame.IMyCubeGrid.Max)
 
 > Maximum coordinates of blocks in grid
@@ -39,6 +43,10 @@ Grid interface
 [Vector3I Min { get; }](VRage.Game.ModAPI.Ingame.IMyCubeGrid.Min)
 
 > Minimum coordinates of blocks in grid
+
+[float Speed { get; }](VRage.Game.ModAPI.Ingame.IMyCubeGrid.Speed)
+
+> Gets speed of the grid calculated from Linear Velocity. Rounded to two decimal places.
 
 [bool Closed { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Closed)
 

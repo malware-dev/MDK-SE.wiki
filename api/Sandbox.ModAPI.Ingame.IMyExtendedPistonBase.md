@@ -211,6 +211,12 @@ Describes piston block (PB scripting interface)
 >   
 > _Inherited from [IMyEntity](VRage.Game.ModAPI.Ingame.IMyEntity)_
 
+[float NormalizedPosition { get; }](Sandbox.ModAPI.Ingame.IMyPistonBase.NormalizedPosition)
+
+> Gets the current position normalized between MinLimit and MaxLimit  
+>   
+> _Inherited from [IMyPistonBase](Sandbox.ModAPI.Ingame.IMyPistonBase)_
+
 [int NumberInGrid { get; }](VRage.Game.ModAPI.Ingame.IMyCubeBlock.NumberInGrid)
 
 > Order in which were the blocks of same type added to grid Used in default display name  

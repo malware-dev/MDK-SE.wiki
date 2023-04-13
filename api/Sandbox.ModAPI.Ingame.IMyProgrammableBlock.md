@@ -20,7 +20,9 @@ Describes programmable block (PB scripting interface)
 
 **Type Definitions:**  
 * MyObjectBuilder_MyProgrammableBlock/LargeProgrammableBlock  
-* MyObjectBuilder_MyProgrammableBlock/SmallProgrammableBlock
+* MyObjectBuilder_MyProgrammableBlock/LargeProgrammableBlockReskin  
+* MyObjectBuilder_MyProgrammableBlock/SmallProgrammableBlock  
+* MyObjectBuilder_MyProgrammableBlock/SmallProgrammableBlockReskin
 
 #### Properties
 

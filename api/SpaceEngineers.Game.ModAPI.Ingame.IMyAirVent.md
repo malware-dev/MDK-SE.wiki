@@ -19,7 +19,13 @@ Describes Air Vent block (PB scripting interface)
 
 **Type Definitions:**  
 * MyObjectBuilder_AirVent/  
-* MyObjectBuilder_AirVent/SmallAirVent
+* MyObjectBuilder_AirVent/AirVentFan  
+* MyObjectBuilder_AirVent/AirVentFanFull  
+* MyObjectBuilder_AirVent/AirVentFull  
+* MyObjectBuilder_AirVent/SmallAirVent  
+* MyObjectBuilder_AirVent/SmallAirVentFan  
+* MyObjectBuilder_AirVent/SmallAirVentFanFull  
+* MyObjectBuilder_AirVent/SmallAirVentFull
 
 #### Properties
 

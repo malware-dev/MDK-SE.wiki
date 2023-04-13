@@ -85,6 +85,12 @@ Describes battery block (PB scripting interface)
 >   
 > _Inherited from [IMyPowerProducer](Sandbox.ModAPI.Ingame.IMyPowerProducer)_
 
+[float CurrentOutputRatio { get; }](Sandbox.ModAPI.Ingame.IMyPowerProducer.CurrentOutputRatio)
+
+> Gets ratio of current output  
+>   
+> _Inherited from [IMyPowerProducer](Sandbox.ModAPI.Ingame.IMyPowerProducer)_
+
 [string CustomData { get; set; }](Sandbox.ModAPI.Ingame.IMyTerminalBlock.CustomData)
 
 > Gets or sets the Custom Data string. NOTE: Only use this for user input. For storing large mod configs, create your own MyModStorageComponent  

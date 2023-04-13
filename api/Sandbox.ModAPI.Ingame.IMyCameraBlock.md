@@ -19,7 +19,9 @@ Describes Camera block (PB scripting interface)
 
 **Type Definitions:**  
 * MyObjectBuilder_CameraBlock/LargeCameraBlock  
-* MyObjectBuilder_CameraBlock/SmallCameraBlock
+* MyObjectBuilder_CameraBlock/LargeCameraTopMounted  
+* MyObjectBuilder_CameraBlock/SmallCameraBlock  
+* MyObjectBuilder_CameraBlock/SmallCameraTopMounted
 
 #### Properties
 

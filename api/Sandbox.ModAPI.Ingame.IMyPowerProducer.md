@@ -20,13 +20,18 @@ Describes power producer block (PB scripting interface)
 **Inheritors:**  
 * [IMyBatteryBlock](Sandbox.ModAPI.Ingame.IMyBatteryBlock)  
 * [IMyReactor](Sandbox.ModAPI.Ingame.IMyReactor)  
-* [IMySolarPanel](SpaceEngineers.Game.ModAPI.Ingame.IMySolarPanel)
+* [IMySolarPanel](SpaceEngineers.Game.ModAPI.Ingame.IMySolarPanel)  
+* [IMyWindTurbine](Sandbox.ModAPI.Ingame.IMyWindTurbine)
 
 #### Properties
 
 [float CurrentOutput { get; }](Sandbox.ModAPI.Ingame.IMyPowerProducer.CurrentOutput)
 
 > Gets current output in Megawatts
+
+[float CurrentOutputRatio { get; }](Sandbox.ModAPI.Ingame.IMyPowerProducer.CurrentOutputRatio)
+
+> Gets ratio of current output
 
 [float MaxOutput { get; }](Sandbox.ModAPI.Ingame.IMyPowerProducer.MaxOutput)
 

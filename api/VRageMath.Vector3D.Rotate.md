@@ -25,3 +25,17 @@ public static Vector3D Rotate(Vector3D vector, MatrixD rotationMatrix)
 
 * [Vector3D](VRageMath.Vector3D) vector
 * [MatrixD](VRageMath.MatrixD) rotationMatrix
+### Summary
+
+```csharp
+public Vector3D Rotate(Vector3D axis, double rotationInRadians)
+```
+
+### Returns
+
+[Vector3D](VRageMath.Vector3D)
+
+### Parameters
+
+* [Vector3D](VRageMath.Vector3D) axis
+* [double](https://docs.microsoft.com/en-us/dotnet/api/System.Double?view=netframework-4.6) rotationInRadians

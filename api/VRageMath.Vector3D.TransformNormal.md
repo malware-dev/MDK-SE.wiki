@@ -3,6 +3,22 @@
 ### Summary
 
 ```csharp
+public static Vector3D TransformNormal(Vector3D normal, MatrixD matrix)
+```
+
+Transforms a 3D vector normal by a matrix.
+
+### Returns
+
+[Vector3D](VRageMath.Vector3D)
+
+### Parameters
+
+* [Vector3D](VRageMath.Vector3D) normal
+* [MatrixD](VRageMath.MatrixD) matrix
+### Summary
+
+```csharp
 public static void TransformNormal(ref Vector3D normal, ref MatrixD matrix, out Vector3D result)
 ```
 
@@ -145,20 +161,4 @@ Transforms a 3D vector normal by a matrix.
 ### Parameters
 
 * [Vector3](VRageMath.Vector3) normal
-* [MatrixD](VRageMath.MatrixD) matrix
-### Summary
-
-```csharp
-public static Vector3D TransformNormal(Vector3D normal, MatrixD matrix)
-```
-
-Transforms a 3D vector normal by a matrix.
-
-### Returns
-
-[Vector3D](VRageMath.Vector3D)
-
-### Parameters
-
-* [Vector3D](VRageMath.Vector3D) normal
 * [MatrixD](VRageMath.MatrixD) matrix

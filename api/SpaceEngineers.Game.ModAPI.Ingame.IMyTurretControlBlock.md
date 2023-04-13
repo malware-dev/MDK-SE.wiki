@@ -9,7 +9,7 @@ public interface IMyTurretControlBlock: IMyFunctionalBlock, IMyTerminalBlock, IM
 Describes Turret Control block (PB scripting interface)
 
 **Namespace:** [SpaceEngineers.Game.ModAPI.Ingame](SpaceEngineers.Game.ModAPI.Ingame)  
-**Assembly:** SpaceEngineers.Game.dll
+**Assembly:** Sandbox.Common.dll
 
 **Implements:**  
 * [IMyCubeBlock](VRage.Game.ModAPI.Ingame.IMyCubeBlock)  
@@ -50,6 +50,10 @@ Describes Turret Control block (PB scripting interface)
 [bool IsAimed { get; }](SpaceEngineers.Game.ModAPI.Ingame.IMyTurretControlBlock.IsAimed)
 
 > Gets whether this block is aimed at the target
+
+[bool IsSunTrackerEnabled { get; set; }](SpaceEngineers.Game.ModAPI.Ingame.IMyTurretControlBlock.IsSunTrackerEnabled)
+
+> Gets or sets if turret control block should aim sun
 
 [bool IsUnderControl { get; }](SpaceEngineers.Game.ModAPI.Ingame.IMyTurretControlBlock.IsUnderControl)
 

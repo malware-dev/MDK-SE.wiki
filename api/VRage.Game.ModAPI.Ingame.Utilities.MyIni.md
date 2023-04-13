@@ -64,7 +64,7 @@ public void Main() {
 Using MyIni to deal with internal storage:  
   
 ```csharp  
-MyIni _ini = new MyIni();  
+MyIni _storage = new MyIni();  
 Vector3D _startupPosition;  
 bool _hasTarget;  
 Vector3D _currentTarget;  

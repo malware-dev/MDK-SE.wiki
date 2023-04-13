@@ -3,6 +3,35 @@
 ### Summary
 
 ```csharp
+public static void Transform(Vector3[] sourceArray, ref Quaternion rotation, Vector3[] destinationArray)
+```
+
+Transforms a source array of Vector3s by a specified Quaternion rotation and writes the results to an existing destination array.
+
+### Parameters
+
+* [Vector3&#91&#93;](VRageMath.Vector3&#91&#93;) sourceArray
+* [Quaternion](VRageMath.Quaternion) rotation
+* [Vector3&#91&#93;](VRageMath.Vector3&#91&#93;) destinationArray
+### Summary
+
+```csharp
+public static void Transform(Vector3[] sourceArray, int sourceIndex, ref Quaternion rotation, Vector3[] destinationArray, int destinationIndex, int length)
+```
+
+Applies a specified Quaternion rotation to a specified range of an array of Vector3s and writes the results into a specified range of a destination array.
+
+### Parameters
+
+* [Vector3&#91&#93;](VRageMath.Vector3&#91&#93;) sourceArray
+* [int](https://docs.microsoft.com/en-us/dotnet/api/System.Int32?view=netframework-4.6) sourceIndex
+* [Quaternion](VRageMath.Quaternion) rotation
+* [Vector3&#91&#93;](VRageMath.Vector3&#91&#93;) destinationArray
+* [int](https://docs.microsoft.com/en-us/dotnet/api/System.Int32?view=netframework-4.6) destinationIndex
+* [int](https://docs.microsoft.com/en-us/dotnet/api/System.Int32?view=netframework-4.6) length
+### Summary
+
+```csharp
 public static Vector3 Transform(Vector3 position, Matrix matrix)
 ```
 
@@ -125,35 +154,6 @@ Applies a specified transform Matrix to a specified range of an array of Vector3
 * [Vector3&#91&#93;](VRageMath.Vector3&#91&#93;) sourceArray
 * [int](https://docs.microsoft.com/en-us/dotnet/api/System.Int32?view=netframework-4.6) sourceIndex
 * [Matrix](VRageMath.Matrix) matrix
-* [Vector3&#91&#93;](VRageMath.Vector3&#91&#93;) destinationArray
-* [int](https://docs.microsoft.com/en-us/dotnet/api/System.Int32?view=netframework-4.6) destinationIndex
-* [int](https://docs.microsoft.com/en-us/dotnet/api/System.Int32?view=netframework-4.6) length
-### Summary
-
-```csharp
-public static void Transform(Vector3[] sourceArray, ref Quaternion rotation, Vector3[] destinationArray)
-```
-
-Transforms a source array of Vector3s by a specified Quaternion rotation and writes the results to an existing destination array.
-
-### Parameters
-
-* [Vector3&#91&#93;](VRageMath.Vector3&#91&#93;) sourceArray
-* [Quaternion](VRageMath.Quaternion) rotation
-* [Vector3&#91&#93;](VRageMath.Vector3&#91&#93;) destinationArray
-### Summary
-
-```csharp
-public static void Transform(Vector3[] sourceArray, int sourceIndex, ref Quaternion rotation, Vector3[] destinationArray, int destinationIndex, int length)
-```
-
-Applies a specified Quaternion rotation to a specified range of an array of Vector3s and writes the results into a specified range of a destination array.
-
-### Parameters
-
-* [Vector3&#91&#93;](VRageMath.Vector3&#91&#93;) sourceArray
-* [int](https://docs.microsoft.com/en-us/dotnet/api/System.Int32?view=netframework-4.6) sourceIndex
-* [Quaternion](VRageMath.Quaternion) rotation
 * [Vector3&#91&#93;](VRageMath.Vector3&#91&#93;) destinationArray
 * [int](https://docs.microsoft.com/en-us/dotnet/api/System.Int32?view=netframework-4.6) destinationIndex
 * [int](https://docs.microsoft.com/en-us/dotnet/api/System.Int32?view=netframework-4.6) length

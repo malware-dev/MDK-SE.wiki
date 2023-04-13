@@ -23,7 +23,14 @@ Describes ship controller block (cockpit/remote control/cryopod) (PB scripting i
 
 **Type Definitions:**  
 * MyObjectBuilder_TerminalBlock/ControlPanel  
+* MyObjectBuilder_TerminalBlock/LargeBlockAccessPanel1  
+* MyObjectBuilder_TerminalBlock/LargeBlockAccessPanel2  
+* MyObjectBuilder_TerminalBlock/LargeBlockAccessPanel4  
 * MyObjectBuilder_TerminalBlock/LargeBlockSciFiTerminal  
+* MyObjectBuilder_TerminalBlock/SmallBlockAccessPanel1  
+* MyObjectBuilder_TerminalBlock/SmallBlockAccessPanel2  
+* MyObjectBuilder_TerminalBlock/SmallBlockAccessPanel3  
+* MyObjectBuilder_TerminalBlock/SmallBlockAccessPanel4  
 * MyObjectBuilder_TerminalBlock/SmallControlPanel
 
 #### Properties

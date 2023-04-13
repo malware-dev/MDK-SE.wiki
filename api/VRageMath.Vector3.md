@@ -154,6 +154,10 @@ Defines a vector with three components.
 
 > Adds two vectors.
 
+[static double Angle(Vector3 a, Vector3 b)](VRageMath.Vector3.Angle)
+
+> Gets angle between 2 vectors in radians
+
 [static bool ArePerpendicular(ref Vector3 a, ref Vector3 b)](VRageMath.Vector3.ArePerpendicular)
 
 > 
@@ -191,6 +195,10 @@ Defines a vector with three components.
 > 
 
 [static Vector3 Clamp(Vector3 value1, Vector3 min, Vector3 max)](VRageMath.Vector3.Clamp)
+
+> Restricts a value to be within a specified range.
+
+[static Vector3 Clamp(Vector3 value1, Vector3 min, Vector3 max, out Vector3 clampedBy, out Vector3 minRemaining, out Vector3 maxRemaining)](VRageMath.Vector3.Clamp)
 
 > Restricts a value to be within a specified range.
 
@@ -458,6 +466,14 @@ Defines a vector with three components.
 
 > 
 
+[static void Transform(Vector3&#91&#93; sourceArray, ref Quaternion rotation, Vector3&#91&#93; destinationArray)](VRageMath.Vector3.Transform)
+
+> Transforms a source array of Vector3s by a specified Quaternion rotation and writes the results to an existing destination array.
+
+[static void Transform(Vector3&#91&#93; sourceArray, int sourceIndex, ref Quaternion rotation, Vector3&#91&#93; destinationArray, int destinationIndex, int length)](VRageMath.Vector3.Transform)
+
+> Applies a specified Quaternion rotation to a specified range of an array of Vector3s and writes the results into a specified range of a destination array.
+
 [static Vector3 Transform(Vector3 position, Matrix matrix)](VRageMath.Vector3.Transform)
 
 > Transforms a 3D vector by the given matrix.
@@ -493,14 +509,6 @@ Defines a vector with three components.
 [static void Transform(Vector3&#91&#93; sourceArray, int sourceIndex, ref Matrix matrix, Vector3&#91&#93; destinationArray, int destinationIndex, int length)](VRageMath.Vector3.Transform)
 
 > Applies a specified transform Matrix to a specified range of an array of Vector3s and writes the results into a specified range of a destination array.
-
-[static void Transform(Vector3&#91&#93; sourceArray, ref Quaternion rotation, Vector3&#91&#93; destinationArray)](VRageMath.Vector3.Transform)
-
-> Transforms a source array of Vector3s by a specified Quaternion rotation and writes the results to an existing destination array.
-
-[static void Transform(Vector3&#91&#93; sourceArray, int sourceIndex, ref Quaternion rotation, Vector3&#91&#93; destinationArray, int destinationIndex, int length)](VRageMath.Vector3.Transform)
-
-> Applies a specified Quaternion rotation to a specified range of an array of Vector3s and writes the results into a specified range of a destination array.
 
 [static void TransformNoProjection(ref Vector3 vector, ref Matrix matrix, out Vector3 result)](VRageMath.Vector3.TransformNoProjection)
 
@@ -661,6 +669,10 @@ Defines a vector with three components.
 [float Normalize()](VRageMath.Vector3.Normalize)
 
 > Turns the current vector into a unit vector. The result is a vector one unit in length pointing in the same direction as the original vector.
+
+[Vector3 Normalized()](VRageMath.Vector3.Normalized)
+
+> Creates a unit vector from the specified vector. The result is a vector one unit in length pointing in the same direction as the original vector.
 
 [void SetDim(int i, float value)](VRageMath.Vector3.SetDim)
 

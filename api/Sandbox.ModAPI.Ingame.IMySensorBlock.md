@@ -19,7 +19,9 @@ Describes sensor block (PB scripting interface)
 
 **Type Definitions:**  
 * MyObjectBuilder_SensorBlock/LargeBlockSensor  
-* MyObjectBuilder_SensorBlock/SmallBlockSensor
+* MyObjectBuilder_SensorBlock/LargeBlockSensorReskin  
+* MyObjectBuilder_SensorBlock/SmallBlockSensor  
+* MyObjectBuilder_SensorBlock/SmallBlockSensorReskin
 
 #### Properties
 

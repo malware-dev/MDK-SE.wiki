@@ -53,6 +53,10 @@ Describes assembler block (PB scripting interface)
 
 > Gets the current thrust amount, in Newtons (N)
 
+[float CurrentThrustPercentage { get; }](Sandbox.ModAPI.Ingame.IMyThrust.CurrentThrustPercentage)
+
+> Gets the current thrust amount, in %. CurrentThrust of MaxThrust
+
 [Vector3I GridThrustDirection { get; }](Sandbox.ModAPI.Ingame.IMyThrust.GridThrustDirection)
 
 > Gets the direction of thrust, relative to ship controller (cockpit).

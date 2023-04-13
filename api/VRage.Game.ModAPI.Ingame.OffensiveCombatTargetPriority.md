@@ -1,0 +1,27 @@
+← [Index](Api-Index) ← [Namespace Index](Namespace-Index)
+
+#### OffensiveCombatTargetPriority Enum
+
+```csharp
+public enum OffensiveCombatTargetPriority
+```
+
+Describes offensive combat block attack combat target priority enum
+
+**Namespace:** [VRage.Game.ModAPI.Ingame](VRage.Game.ModAPI.Ingame)  
+**Assembly:** VRage.Game.dll
+
+#### Fields
+
+OffensiveCombatTargetPriority Closest
+
+> Should target closest grid first
+
+OffensiveCombatTargetPriority Largest
+
+> Should target largest grid first
+
+OffensiveCombatTargetPriority Smallest
+
+> Should target smallest grid first
+

@@ -37,6 +37,10 @@ Describes inventory interface (PB scripting interface)
 
 > Returns entity this inventory belongs to.
 
+[float VolumeFillFactor { get; }](VRage.Game.ModAPI.Ingame.IMyInventory.VolumeFillFactor)
+
+> Gets the current volume fill factor of the inventory
+
 #### Methods
 
 [bool CanItemsBeAdded(MyFixedPoint amount, MyItemType itemType)](VRage.Game.ModAPI.Ingame.IMyInventory.CanItemsBeAdded)

@@ -17,6 +17,7 @@ public interface IMyButtonPanel: IMyTerminalBlock, IMyCubeBlock, IMyEntity
 **Type Definitions:**  
 * MyObjectBuilder_ButtonPanel/ButtonPanelLarge  
 * MyObjectBuilder_ButtonPanel/ButtonPanelSmall  
+* MyObjectBuilder_ButtonPanel/LargeBlockAccessPanel3  
 * MyObjectBuilder_ButtonPanel/LargeSciFiButtonPanel  
 * MyObjectBuilder_ButtonPanel/LargeSciFiButtonTerminal  
 * MyObjectBuilder_ButtonPanel/VerticalButtonPanelLarge  

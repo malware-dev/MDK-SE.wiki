@@ -6,7 +6,7 @@
 public bool IsConnected { get; }
 ```
 
-Obsolete
+Gets whether the connector is connected. For more precise state use Status.
 
 ### Returns
 
