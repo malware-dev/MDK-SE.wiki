@@ -1,6 +1,10 @@
 ## Overview
 **Note: Terminal actions and properties are for all intents and purposes obsolete since all vanilla block interfaces now contain proper API access to _most of_ this information. It is highly recommended you use those for less overhead.**
 
+
+### OBS!!! This list is currently incomplete. I am trying to troubleshoot why my generator is no longer able to retrieve all actions and properties but as of yet I've had no luck. Keen has changed _something_.
+
+
 [IMyAdvancedDoor](#imyadvanceddoor)  
 [IMyAirtightHangarDoor](#imyairtighthangardoor)  
 [IMyAirtightSlideDoor](#imyairtightslidedoor)  
