@@ -3,6 +3,8 @@ First of all, obviously, you need to make sure you have installed Visual Studio 
 
 https://visualstudio.microsoft.com/vs/community/
 
+_Note: Visual Studio 2017 and 2019 are no longer supported.  Visual Studio 2022 is required._
+
 For Space Engineers development you need at least:
 
 From the main installer tab:
@@ -15,9 +17,6 @@ From the "Individual Components" installer tab
 * **.NET Framework 4.8 Targeting Pack**
 
 ![Targeting packs](images/start-vs2022installer-02.jpg)
-
-Note: Visual Studio 2017 and 2019 are no longer supported.  Visual Studio 2022 is required.
-
 
 ### Step 2
 Download the extension from here:
