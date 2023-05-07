@@ -1,7 +1,20 @@
 ### Step 1
-First of all, obviously, you need to make sure you have installed Visual Studio 2022. This will work with all editions, but the Community edition is completely free. You can find instructions on how to install that here. For Space Engineers development you need at least the **.NET desktop development** workload. You will also need to make sure you check the  **.NET Framework 4.6.1 Targeting Pack** and the **.NET Framework 4.8 Targeting Pack** in the Individual Components section of the Visual Studio Installer.
+First of all, obviously, you need to make sure you have installed Visual Studio 2022. This will work with all editions, but the Community edition is completely free. You can find instructions on how to install that here.  
 
 https://visualstudio.microsoft.com/vs/community/
+
+For Space Engineers development you need at least:
+
+From the main installer tab:
+* **.NET desktop development** workload.  
+
+![.NET desktop development](images/start-vs2022installer-01.jpg)
+
+From the "Individual Components" installer tab
+* **.NET Framework 4.6.1 Targeting Pack**
+* **.NET Framework 4.8 Targeting Pack**
+
+![Targeting packs](images/start-vs2022installer-02.jpg)
 
 Note: Visual Studio 2017 and 2019 are no longer supported.  Visual Studio 2022 is required.
 
