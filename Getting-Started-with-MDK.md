@@ -20,19 +20,19 @@ You should stay away from any pre-release builds unless you know what you're doi
 
 After installing the extension, you can now start Visual Studio and create your script project. You will be presented with the Visual Studio splash screen. To begin, click the `Create a new project` button.
 
-![Select .NET Framework 4.6.1](images/start-vs2019-01.jpg)
+![Select .NET Framework 4.8](images/start-vs2022-01.jpg)
 
 
 
 After this you can search for `ingame script` in the search box, and select the `Ingame Script` template.
 
-![Select the Ingame Script template](images/start-vs2019-02.jpg)
+![Select the Ingame Script template](images/start-vs2022-02.jpg)
 
 
 
 Now you can select your project's location and names in the boxes below.
 
-![Enter your project information](images/start-vs2019-03.jpg)
+![Enter your project information](images/start-vs2022-03.jpg)
 
 Note the `Location` box. That is where your solution and project will be stored on disk: Visual Studio will add a subfolder there with the name of your solution, and below there it will create a `.sln` file. Make note of this file, because _this_ is the file you need to open when you're going back to your project later, not the individual `.cs` files.
 
