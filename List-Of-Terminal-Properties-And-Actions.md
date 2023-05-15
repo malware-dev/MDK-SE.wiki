@@ -1,16 +1,10 @@
 ## Overview
 **Note: Terminal actions and properties are for all intents and purposes obsolete since all vanilla block interfaces now contain proper API access to _most of_ this information. It is highly recommended you use those for less overhead.**
 
-
-### OBS!!! This list is currently incomplete. I am trying to troubleshoot why my generator is no longer able to retrieve all actions and properties but as of yet I've had no luck. Keen has changed _something_.
-
-
-[IMyAdvancedDoor](#imyadvanceddoor)  
 [IMyAirtightHangarDoor](#imyairtighthangardoor)  
 [IMyAirtightSlideDoor](#imyairtightslidedoor)  
 [IMyAirVent](#imyairvent)  
 [IMyArtificialMassBlock](#imyartificialmassblock)  
-[IMyAssembler](#imyassembler)  
 [IMyBasicMissionBlock](#imybasicmissionblock)  
 [IMyBatteryBlock](#imybatteryblock)  
 [IMyBeacon](#imybeacon)  
@@ -18,58 +12,28 @@
 [IMyCameraBlock](#imycamerablock)  
 [IMyCargoContainer](#imycargocontainer)  
 [IMyCockpit](#imycockpit)  
-[IMyCollector](#imycollector)  
-[IMyControlPanel](#imycontrolpanel)  
-[IMyConveyorSorter](#imyconveyorsorter)  
 [IMyCryoChamber](#imycryochamber)  
-[IMyDecoy](#imydecoy)  
 [IMyDefensiveCombatBlock](#imydefensivecombatblock)  
 [IMyDoor](#imydoor)  
 [IMyEmotionControllerBlock](#imyemotioncontrollerblock)  
 [IMyEventControllerBlock](#imyeventcontrollerblock)  
-[IMyExtendedPistonBase](#imyextendedpistonbase)  
 [IMyFlightMovementBlock](#imyflightmovementblock)  
-[IMyFunctionalBlock](#imyfunctionalblock)  
-[IMyGasGenerator](#imygasgenerator)  
-[IMyGasTank](#imygastank)  
 [IMyGravityGenerator](#imygravitygenerator)  
 [IMyGravityGeneratorSphere](#imygravitygeneratorsphere)  
 [IMyGyro](#imygyro)  
-[IMyHeatVent](#imyheatvent)  
 [IMyInteriorLight](#imyinteriorlight)  
-[IMyJumpDrive](#imyjumpdrive)  
 [IMyLandingGear](#imylandinggear)  
-[IMyLargeGatlingTurret](#imylargegatlingturret)  
-[IMyLargeInteriorTurret](#imylargeinteriorturret)  
 [IMyLaserAntenna](#imylaserantenna)  
-[IMyMedicalRoom](#imymedicalroom)  
-[IMyMotorAdvancedStator](#imymotoradvancedstator)  
-[IMyMotorSuspension](#imymotorsuspension)  
 [IMyOffensiveCombatBlock](#imyoffensivecombatblock)  
-[IMyOreDetector](#imyoredetector)  
-[IMyOxygenFarm](#imyoxygenfarm)  
-[IMyParachute](#imyparachute)  
 [IMyPathRecorderBlock](#imypathrecorderblock)  
-[IMyPistonBase](#imypistonbase)  
 [IMyProgrammableBlock](#imyprogrammableblock)  
 [IMyProjector](#imyprojector)  
 [IMyRadioAntenna](#imyradioantenna)  
 [IMyReactor](#imyreactor)  
-[IMyRefinery](#imyrefinery)  
 [IMyReflectorLight](#imyreflectorlight)  
 [IMyRemoteControl](#imyremotecontrol)  
 [IMySafeZoneBlock](#imysafezoneblock)  
-[IMySearchlight](#imysearchlight)  
 [IMySensorBlock](#imysensorblock)  
-[IMyShipConnector](#imyshipconnector)  
-[IMyShipController](#imyshipcontroller)  
-[IMyShipDrill](#imyshipdrill)  
-[IMyShipGrinder](#imyshipgrinder)  
-[IMyShipMergeBlock](#imyshipmergeblock)  
-[IMyShipWelder](#imyshipwelder)  
-[IMySmallGatlingGun](#imysmallgatlinggun)  
-[IMySmallMissileLauncher](#imysmallmissilelauncher)  
-[IMySmallMissileLauncherReload](#imysmallmissilelauncherreload)  
 [IMySolarPanel](#imysolarpanel)  
 [IMySoundBlock](#imysoundblock)  
 [IMySpaceBall](#imyspaceball)  
@@ -77,54 +41,9 @@
 [IMyTargetDummyBlock](#imytargetdummyblock)  
 [IMyTerminalBlock](#imyterminalblock)  
 [IMyTextPanel](#imytextpanel)  
-[IMyThrust](#imythrust)  
 [IMyTimerBlock](#imytimerblock)  
 [IMyTurretControlBlock](#imyturretcontrolblock)  
-[IMyUpgradeModule](#imyupgrademodule)  
-[IMyWarhead](#imywarhead)  
 [IMyWindTurbine](#imywindturbine)  
-
-## IMyAdvancedDoor
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
 
 ## IMyAirtightHangarDoor
 
@@ -132,6 +51,7 @@
 
 |Name|Description|
 |-|-|
+|AnyoneCanUse|Anyone Can Use On/Off|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
@@ -141,6 +61,9 @@
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
+|Open| Open/Closed|
+|Open_Off| Closed|
+|Open_On| Open|
 |PreserveAspectRatio|Preserve aspect ratio On/Off|
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
@@ -151,6 +74,7 @@
 |Name|Type|
 |-|-|
 |alignment|long|
+|AnyoneCanUse|bool|
 |BackgroundColor|Color|
 |ChangeIntervalSlider|float|
 |Content|long|
@@ -159,6 +83,7 @@
 |FontSize|float|
 |Name|StringBuilder|
 |OnOff|bool|
+|Open|bool|
 |PreserveAspectRatio|bool|
 |ScriptBackgroundColor|Color|
 |ScriptForegroundColor|Color|
@@ -174,6 +99,7 @@
 
 |Name|Description|
 |-|-|
+|AnyoneCanUse|Anyone Can Use On/Off|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
@@ -183,6 +109,9 @@
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
+|Open| Open/Closed|
+|Open_Off| Closed|
+|Open_On| Open|
 |PreserveAspectRatio|Preserve aspect ratio On/Off|
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
@@ -193,6 +122,7 @@
 |Name|Type|
 |-|-|
 |alignment|long|
+|AnyoneCanUse|bool|
 |BackgroundColor|Color|
 |ChangeIntervalSlider|float|
 |Content|long|
@@ -201,6 +131,7 @@
 |FontSize|float|
 |Name|StringBuilder|
 |OnOff|bool|
+|Open|bool|
 |PreserveAspectRatio|bool|
 |ScriptBackgroundColor|Color|
 |ScriptForegroundColor|Color|
@@ -219,6 +150,9 @@
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
+|Depressurize|Depressurize On/Off|
+|Depressurize_Off|Depressurize Off|
+|Depressurize_On|Depressurize On|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
 |IncreaseTextPaddingSlider|Increase Text Padding|
@@ -238,6 +172,7 @@
 |BackgroundColor|Color|
 |ChangeIntervalSlider|float|
 |Content|long|
+|Depressurize|bool|
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
@@ -294,89 +229,67 @@
 |ShowOnHUD|bool|
 |TextPaddingSlider|float|
 
-## IMyAssembler
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
 ## IMyBasicMissionBlock
 
 ### Actions
 
 |Name|Description|
 |-|-|
+|ActivateBehavior|AI Behavior On/Off|
+|ActivateBehavior_Off|AI Behavior Off|
+|ActivateBehavior_On|AI Behavior On|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
+|DecreaseFollowDistance|Decrease Follow Distance|
+|DecreaseFollowHomeMaxRange|Decrease Max. Range from Home|
+|DecreaseFollowHomeMinRange|Decrease Min. Range from Home|
 |DecreaseFontSize|Decrease Font Size|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
+|FollowMe|Follow Me|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
+|IncreaseFollowDistance|Increase Follow Distance|
+|IncreaseFollowHomeMaxRange|Increase Max. Range from Home|
+|IncreaseFollowHomeMinRange|Increase Min. Range from Home|
 |IncreaseFontSize|Increase Font Size|
 |IncreaseTextPaddingSlider|Increase Text Padding|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
 |PreserveAspectRatio|Preserve aspect ratio On/Off|
+|SetCurrentPositionHome|Set Current Position|
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
 |ShowOnHUD_On|Show on HUD On|
+|StopFollowing|Stop Following|
+|Wander|Wander when idle On/Off|
 
 ### Properties
 
 |Name|Type|
 |-|-|
+|ActivateBehavior|bool|
 |alignment|long|
 |BackgroundColor|Color|
 |ChangeIntervalSlider|float|
 |Content|long|
+|FollowDistance|float|
+|FollowHomeMaxRange|float|
+|FollowHomeMinRange|float|
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
+|ID_MODE_SELECTOR_COMBOBOX|long|
 |Name|StringBuilder|
 |OnOff|bool|
 |PreserveAspectRatio|bool|
 |ScriptBackgroundColor|Color|
 |ScriptForegroundColor|Color|
+|SelectMission|long|
 |ShowInInventory|bool|
 |ShowInTerminal|bool|
 |ShowInToolbarConfig|bool|
 |ShowOnHUD|bool|
 |TextPaddingSlider|float|
+|Wander|bool|
 
 ## IMyBatteryBlock
 
@@ -432,9 +345,11 @@
 |-|-|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
+|DecreaseRadius|Decrease Broadcast radius|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
+|IncreaseRadius|Increase Broadcast radius|
 |IncreaseTextPaddingSlider|Increase Text Padding|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
@@ -452,12 +367,14 @@
 |BackgroundColor|Color|
 |ChangeIntervalSlider|float|
 |Content|long|
+|CustomName|StringBuilder|
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
-|Name|StringBuilder|
+|HudText|StringBuilder|
 |OnOff|bool|
 |PreserveAspectRatio|bool|
+|Radius|float|
 |ScriptBackgroundColor|Color|
 |ScriptForegroundColor|Color|
 |ShowInInventory|bool|
@@ -472,6 +389,7 @@
 
 |Name|Description|
 |-|-|
+|AnyoneCanUse|Anyone Can Use On/Off|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
@@ -491,7 +409,9 @@
 |Name|Type|
 |-|-|
 |alignment|long|
+|AnyoneCanUse|bool|
 |BackgroundColor|Color|
+|ButtonName|StringBuilder|
 |ChangeIntervalSlider|float|
 |Content|long|
 |Font|long|
@@ -626,110 +546,6 @@
 |TargetLocking|bool|
 |TextPaddingSlider|float|
 
-## IMyCollector
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMyControlPanel
-
-### Actions
-
-|Name|Description|
-|-|-|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|Name|StringBuilder|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-
-## IMyConveyorSorter
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
 ## IMyCryoChamber
 
 ### Actions
@@ -786,64 +602,34 @@
 |TargetLocking|bool|
 |TextPaddingSlider|float|
 
-## IMyDecoy
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
 ## IMyDefensiveCombatBlock
 
 ### Actions
 
 |Name|Description|
 |-|-|
+|ActivateBehavior|AI Behavior On/Off|
+|ActivateBehavior_Off|AI Behavior Off|
+|ActivateBehavior_On|AI Behavior On|
+|CanTargetCharacters|Target Characters On/Off|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
+|DecreaseWaypointZoneSize|Decrease Flee waypoint size|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
 |IncreaseTextPaddingSlider|Increase Text Padding|
+|IncreaseWaypointZoneSize|Increase Flee waypoint size|
+|LockTarget|Lock Target On/Off|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
 |PreserveAspectRatio|Preserve aspect ratio On/Off|
+|SetAttackMode_EnemiesAndNeutrals|Set Attack Mode: Enemies And Neutrals|
+|SetAttackMode_EnemiesOnly|Set Attack Mode: Enemies Only|
+|SetTargetingGroup_PowerSystems|Target Power systems|
+|SetTargetingGroup_Propulsion|Target Propulsion|
+|SetTargetingGroup_Weapons|Target Weapons|
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
 |ShowOnHUD_On|Show on HUD On|
@@ -852,13 +638,17 @@
 
 |Name|Type|
 |-|-|
+|ActivateBehavior|bool|
 |alignment|long|
 |BackgroundColor|Color|
+|CanTargetCharacters|bool|
 |ChangeIntervalSlider|float|
 |Content|long|
+|Flee|long|
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
+|LockTarget|bool|
 |Name|StringBuilder|
 |OnOff|bool|
 |PreserveAspectRatio|bool|
@@ -868,7 +658,10 @@
 |ShowInTerminal|bool|
 |ShowInToolbarConfig|bool|
 |ShowOnHUD|bool|
+|TargetingGroup|long|
+|TargetLock|long|
 |TextPaddingSlider|float|
+|WaypointZoneSize|float|
 
 ## IMyDoor
 
@@ -876,6 +669,7 @@
 
 |Name|Description|
 |-|-|
+|AnyoneCanUse|Anyone Can Use On/Off|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
@@ -885,6 +679,9 @@
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
+|Open| Open/Closed|
+|Open_Off| Closed|
+|Open_On| Open|
 |PreserveAspectRatio|Preserve aspect ratio On/Off|
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
@@ -895,6 +692,7 @@
 |Name|Type|
 |-|-|
 |alignment|long|
+|AnyoneCanUse|bool|
 |BackgroundColor|Color|
 |ChangeIntervalSlider|float|
 |Content|long|
@@ -903,6 +701,7 @@
 |FontSize|float|
 |Name|StringBuilder|
 |OnOff|bool|
+|Open|bool|
 |PreserveAspectRatio|bool|
 |ScriptBackgroundColor|Color|
 |ScriptForegroundColor|Color|
@@ -931,6 +730,22 @@
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
 |ShowOnHUD_On|Show on HUD On|
+|Textures\Models\Emotes\Angry.dds|Angry|
+|Textures\Models\Emotes\Annoyed.dds|Annoyed|
+|Textures\Models\Emotes\Confused.dds|Confused|
+|Textures\Models\Emotes\Crying.dds|Crying|
+|Textures\Models\Emotes\Dead.dds|Dead|
+|Textures\Models\Emotes\Evil.dds|Evil|
+|Textures\Models\Emotes\Happy.dds|Happy|
+|Textures\Models\Emotes\Love.dds|Love|
+|Textures\Models\Emotes\Neutral.dds|Neutral|
+|Textures\Models\Emotes\Sad.dds|Sad|
+|Textures\Models\Emotes\Shocked.dds|Shocked|
+|Textures\Models\Emotes\Skeptical.dds|Skeptical|
+|Textures\Models\Emotes\Sleepy.dds|Sleepy|
+|Textures\Models\Emotes\Suspicious_Left.dds|Suspicious Left|
+|Textures\Models\Emotes\Suspicious_Right.dds|Suspicious Right|
+|Textures\Models\Emotes\Wink.dds|Wink|
 
 ### Properties
 
@@ -960,12 +775,25 @@
 
 |Name|Description|
 |-|-|
+|ANDCheckbox|AND Gate On/Off|
+|DecreaseAngle|Decrease Angle Threshold|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
+|DecreaseNaturalGravityChangedSlider|Decrease Natural gravity:|
+|DecreaseNaturalGravityChangedSlider|Decrease Distance to Locked Target|
+|DecreaseSpeed|Decrease Speed Threshold|
+|DecreaseSurfaceheightSlider|Decrease Altitude|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
+|DecreaseThreshold|Decrease Threshold|
+|IncreaseAngle|Increase Angle Threshold|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
+|IncreaseNaturalGravityChangedSlider|Increase Natural gravity:|
+|IncreaseNaturalGravityChangedSlider|Increase Distance to Locked Target|
+|IncreaseSpeed|Increase Speed Threshold|
+|IncreaseSurfaceheightSlider|Increase Altitude|
 |IncreaseTextPaddingSlider|Increase Text Padding|
+|IncreaseThreshold|Increase Threshold|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
@@ -979,64 +807,32 @@
 |Name|Type|
 |-|-|
 |alignment|long|
+|ANDCheckbox|bool|
+|Angle|float|
+|AvailableEvents|long|
 |BackgroundColor|Color|
 |ChangeIntervalSlider|float|
+|Condition|long|
 |Content|long|
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
 |Name|StringBuilder|
+|NaturalGravityChangedSlider|float|
+|NaturalGravityChangedSlider|float|
 |OnOff|bool|
 |PreserveAspectRatio|bool|
 |ScriptBackgroundColor|Color|
 |ScriptForegroundColor|Color|
+|SearchBox|StringBuilder|
 |ShowInInventory|bool|
 |ShowInTerminal|bool|
 |ShowInToolbarConfig|bool|
 |ShowOnHUD|bool|
+|Speed|float|
+|SurfaceheightSlider|float|
 |TextPaddingSlider|float|
-
-## IMyExtendedPistonBase
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
+|Threshold|float|
 
 ## IMyFlightMovementBlock
 
@@ -1044,11 +840,29 @@
 
 |Name|Description|
 |-|-|
+|ActivateBehavior|AI Behavior On/Off|
+|ActivateBehavior_Off|AI Behavior Off|
+|ActivateBehavior_On|AI Behavior On|
+|AlignToGravity|Align to P-Gravity On/Off|
+|CollisionAvoidance|Collision avoidance On/Off|
+|CollisionAvoidance_Off|Collision avoidance Off|
+|CollisionAvoidance_On|Collision avoidance On|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
+|DecreaseMaxPitchAngle|Decrease Max Pitch Angle|
+|DecreaseMaxRollAngle|Decrease Max Roll Angle|
+|DecreaseMinHeightAboveTerrain|Decrease Min. altitude|
+|DecreaseSpeedLimit|Decrease Speed limit|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
+|DockingMode|Precision Mode On/Off|
+|DockingMode_Off|Precision Mode Off|
+|DockingMode_On|Precision Mode On|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
+|IncreaseMaxPitchAngle|Increase Max Pitch Angle|
+|IncreaseMaxRollAngle|Increase Max Roll Angle|
+|IncreaseMinHeightAboveTerrain|Increase Min. altitude|
+|IncreaseSpeedLimit|Increase Speed limit|
 |IncreaseTextPaddingSlider|Increase Text Padding|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
@@ -1062,13 +876,20 @@
 
 |Name|Type|
 |-|-|
+|ActivateBehavior|bool|
 |alignment|long|
+|AlignToGravity|bool|
 |BackgroundColor|Color|
 |ChangeIntervalSlider|float|
+|CollisionAvoidance|bool|
 |Content|long|
+|DockingMode|bool|
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
+|MaxPitchAngle|float|
+|MaxRollAngle|float|
+|MinHeightAboveTerrain|float|
 |Name|StringBuilder|
 |OnOff|bool|
 |PreserveAspectRatio|bool|
@@ -1078,137 +899,7 @@
 |ShowInTerminal|bool|
 |ShowInToolbarConfig|bool|
 |ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMyFunctionalBlock
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMyGasGenerator
-
-### Actions
-
-|Name|Description|
-|-|-|
-|Auto-Refill|Auto-Refill On/Off|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|Refill|Refill Bottles|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-|UseConveyor|Use Conveyor System On/Off|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|Auto-Refill|bool|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-|UseConveyor|bool|
-
-## IMyGasTank
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
+|SpeedLimit|float|
 |TextPaddingSlider|float|
 
 ## IMyGravityGenerator
@@ -1273,9 +964,13 @@
 |-|-|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
+|DecreaseGravity|Decrease Acceleration|
+|DecreaseRadius|Decrease Radius|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
+|IncreaseGravity|Increase Acceleration|
+|IncreaseRadius|Increase Radius|
 |IncreaseTextPaddingSlider|Increase Text Padding|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
@@ -1296,9 +991,11 @@
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
+|Gravity|float|
 |Name|StringBuilder|
 |OnOff|bool|
 |PreserveAspectRatio|bool|
+|Radius|float|
 |ScriptBackgroundColor|Color|
 |ScriptForegroundColor|Color|
 |ShowInInventory|bool|
@@ -1362,48 +1059,6 @@
 |ShowOnHUD|bool|
 |TextPaddingSlider|float|
 |Yaw|float|
-
-## IMyHeatVent
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
 
 ## IMyInteriorLight
 
@@ -1469,67 +1124,21 @@
 |ShowOnHUD|bool|
 |TextPaddingSlider|float|
 
-## IMyJumpDrive
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseJumpDistance|Decrease Distance|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseJumpDistance|Increase Distance|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|Recharge|Recharge On/Off|
-|Recharge_Off|Recharge Off|
-|Recharge_On|Recharge On|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|JumpDistance|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|Recharge|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
 ## IMyLandingGear
 
 ### Actions
 
 |Name|Description|
 |-|-|
+|Autolock|Autolock On/Off|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
+|EnableParking|Used for parking On/Off|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
 |IncreaseTextPaddingSlider|Increase Text Padding|
+|Lock|Lock|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
@@ -1537,99 +1146,19 @@
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
 |ShowOnHUD_On|Show on HUD On|
+|SwitchLock|Switch lock|
+|Unlock|Unlock|
 
 ### Properties
 
 |Name|Type|
 |-|-|
 |alignment|long|
+|Autolock|bool|
 |BackgroundColor|Color|
 |ChangeIntervalSlider|float|
 |Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMyLargeGatlingTurret
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMyLargeInteriorTurret
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
+|EnableParking|bool|
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
@@ -1650,15 +1179,21 @@
 
 |Name|Description|
 |-|-|
+|ConnectGPS|Connect to coords|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
+|DecreaseRange|Decrease Range|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
+|Idle|Idle|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
+|IncreaseRange|Increase Range|
 |IncreaseTextPaddingSlider|Increase Text Padding|
+|isPerm|Permanent connection On/Off|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
+|PasteGpsCoords|Paste coords|
 |PreserveAspectRatio|Preserve aspect ratio On/Off|
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
@@ -1675,135 +1210,12 @@
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
+|gpsCoords|StringBuilder|
+|isPerm|bool|
 |Name|StringBuilder|
 |OnOff|bool|
 |PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMyMedicalRoom
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMyMotorAdvancedStator
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMyMotorSuspension
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
+|Range|float|
 |ScriptBackgroundColor|Color|
 |ScriptForegroundColor|Color|
 |ShowInInventory|bool|
@@ -1818,16 +1230,57 @@
 
 |Name|Description|
 |-|-|
+|ActivateBehavior|AI Behavior On/Off|
+|ActivateBehavior_Off|AI Behavior Off|
+|ActivateBehavior_On|AI Behavior On|
+|CanTargetCharacters|Target Characters On/Off|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
+|DecreaseOffensiveCombatCircleOrbit_CircleDistance|Decrease Circle Distance|
+|DecreaseOffensiveCombatHitAndRun_BreakOffDistance|Decrease Break-off distance|
+|DecreaseOffensiveCombatHitAndRun_RetreatAngle|Decrease Retreat angle|
+|DecreaseOffensiveCombatHitAndRun_RetreatDistance|Decrease Retreat distance|
+|DecreaseOffensiveCombatHitAndRun_RetreatTimeout|Decrease Retreat timeout|
+|DecreaseOffensiveCombatStayAtRange_MaximalDistance|Decrease Maximal Distance|
+|DecreaseOffensiveCombatStayAtRange_MinimalDistance|Decrease Minimal Distance|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
+|IncreaseOffensiveCombatCircleOrbit_CircleDistance|Increase Circle Distance|
+|IncreaseOffensiveCombatHitAndRun_BreakOffDistance|Increase Break-off distance|
+|IncreaseOffensiveCombatHitAndRun_RetreatAngle|Increase Retreat angle|
+|IncreaseOffensiveCombatHitAndRun_RetreatDistance|Increase Retreat distance|
+|IncreaseOffensiveCombatHitAndRun_RetreatTimeout|Increase Retreat timeout|
+|IncreaseOffensiveCombatStayAtRange_MaximalDistance|Increase Maximal Distance|
+|IncreaseOffensiveCombatStayAtRange_MinimalDistance|Increase Minimal Distance|
 |IncreaseTextPaddingSlider|Increase Text Padding|
+|OffensiveCombatCircleOrbit_CircleInPGravity|Circle in P-Gravity On/Off|
+|OffensiveCombatCircleOrbit_FacingBack|Backward On/Off|
+|OffensiveCombatCircleOrbit_FacingDown|Down On/Off|
+|OffensiveCombatCircleOrbit_FacingFront|Front On/Off|
+|OffensiveCombatCircleOrbit_FacingLeft|Left On/Off|
+|OffensiveCombatCircleOrbit_FacingRight|Right On/Off|
+|OffensiveCombatCircleOrbit_FacingUp|Up On/Off|
+|OffensiveCombatIntercept_OverrideCollisionAvoidance|Override Collision Avoidance On/Off|
+|OffensiveCombatStayAtRange_EvasiveManeuvers|Evasive Maneuvers On/Off|
+|OffensiveCombatStayAtRange_FacingBack|Backward On/Off|
+|OffensiveCombatStayAtRange_FacingDown|Down On/Off|
+|OffensiveCombatStayAtRange_FacingFront|Front On/Off|
+|OffensiveCombatStayAtRange_FacingLeft|Left On/Off|
+|OffensiveCombatStayAtRange_FacingRight|Right On/Off|
+|OffensiveCombatStayAtRange_FacingUp|Up On/Off|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
 |PreserveAspectRatio|Preserve aspect ratio On/Off|
+|SetAttackMode_EnemiesAndNeutrals|Set Attack Mode: Enemies And Neutrals|
+|SetAttackMode_EnemiesOnly|Set Attack Mode: Enemies Only|
+|SetTargetingGroup_PowerSystems|Target Power systems|
+|SetTargetingGroup_Propulsion|Target Propulsion|
+|SetTargetingGroup_Weapons|Target Weapons|
+|SetTargetPriority_Closest|Set Target Priority: Closest|
+|SetTargetPriority_Largest|Set Target Priority: Largest|
+|SetTargetPriority_Smallest|Set Target Priority: Smallest|
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
 |ShowOnHUD_On|Show on HUD On|
@@ -1836,14 +1289,42 @@
 
 |Name|Type|
 |-|-|
+|ActivateBehavior|bool|
 |alignment|long|
+|AttackPattern|long|
 |BackgroundColor|Color|
+|CanTargetCharacters|bool|
 |ChangeIntervalSlider|float|
 |Content|long|
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
 |Name|StringBuilder|
+|OffensiveCombatCircleOrbit_CircleDistance|float|
+|OffensiveCombatCircleOrbit_CircleInPGravity|bool|
+|OffensiveCombatCircleOrbit_FacingBack|bool|
+|OffensiveCombatCircleOrbit_FacingDown|bool|
+|OffensiveCombatCircleOrbit_FacingFront|bool|
+|OffensiveCombatCircleOrbit_FacingLeft|bool|
+|OffensiveCombatCircleOrbit_FacingMode|long|
+|OffensiveCombatCircleOrbit_FacingRight|bool|
+|OffensiveCombatCircleOrbit_FacingUp|bool|
+|OffensiveCombatHitAndRun_BreakOffDistance|float|
+|OffensiveCombatHitAndRun_RetreatAngle|float|
+|OffensiveCombatHitAndRun_RetreatDistance|float|
+|OffensiveCombatHitAndRun_RetreatTimeout|float|
+|OffensiveCombatIntercept_GuidanceType|long|
+|OffensiveCombatIntercept_OverrideCollisionAvoidance|bool|
+|OffensiveCombatStayAtRange_EvasiveManeuvers|bool|
+|OffensiveCombatStayAtRange_FacingBack|bool|
+|OffensiveCombatStayAtRange_FacingDown|bool|
+|OffensiveCombatStayAtRange_FacingFront|bool|
+|OffensiveCombatStayAtRange_FacingLeft|bool|
+|OffensiveCombatStayAtRange_FacingMode|long|
+|OffensiveCombatStayAtRange_FacingRight|bool|
+|OffensiveCombatStayAtRange_FacingUp|bool|
+|OffensiveCombatStayAtRange_MaximalDistance|float|
+|OffensiveCombatStayAtRange_MinimalDistance|float|
 |OnOff|bool|
 |PreserveAspectRatio|bool|
 |ScriptBackgroundColor|Color|
@@ -1852,136 +1333,11 @@
 |ShowInTerminal|bool|
 |ShowInToolbarConfig|bool|
 |ShowOnHUD|bool|
+|TargetingGroup|long|
+|TargetLock|long|
+|TargetPriority|long|
 |TextPaddingSlider|float|
-
-## IMyOreDetector
-
-### Actions
-
-|Name|Description|
-|-|-|
-|BroadcastUsingAntennas|Broadcast using antennas On/Off|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|BroadcastUsingAntennas|bool|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|Range|float|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMyOxygenFarm
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMyParachute
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
+|UpdateInterval|float|
 
 ## IMyPathRecorderBlock
 
@@ -1989,16 +1345,30 @@
 
 |Name|Description|
 |-|-|
+|ActivateBehavior|AI Behavior On/Off|
+|ActivateBehavior_Off|AI Behavior Off|
+|ActivateBehavior_On|AI Behavior On|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
+|DecreaseID_MINIMAL_DISTANCE_SLIDER|Decrease Minimal distance|
+|DecreaseID_RECORD_STEPS_SLIDER|Decrease Record interval|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
+|ID_ADD_WAYPOINT|Add Waypoint|
+|ID_PLAY_CHECKBOX|Play On/Off|
+|ID_RECORD_CHECKBOX|Record On/Off|
+|ID_REPEAT_CHEKBOX|Repeat On/Off|
+|ID_SHOW_PATH_CHECKBOX|Show path on HUD On/Off|
+|ID_SHOW_POINTS_CHECKBOX|Show selected points On/Off|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
+|IncreaseID_MINIMAL_DISTANCE_SLIDER|Increase Minimal distance|
+|IncreaseID_RECORD_STEPS_SLIDER|Increase Record interval|
 |IncreaseTextPaddingSlider|Increase Text Padding|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
 |PreserveAspectRatio|Preserve aspect ratio On/Off|
+|ReversePath|Reverse order|
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
 |ShowOnHUD_On|Show on HUD On|
@@ -2007,6 +1377,7 @@
 
 |Name|Type|
 |-|-|
+|ActivateBehavior|bool|
 |alignment|long|
 |BackgroundColor|Color|
 |ChangeIntervalSlider|float|
@@ -2014,48 +1385,13 @@
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMyPistonBase
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
+|ID_MINIMAL_DISTANCE_SLIDER|float|
+|ID_PLAY_CHECKBOX|bool|
+|ID_RECORD_CHECKBOX|bool|
+|ID_RECORD_STEPS_SLIDER|float|
+|ID_REPEAT_CHEKBOX|bool|
+|ID_SHOW_PATH_CHECKBOX|bool|
+|ID_SHOW_POINTS_CHECKBOX|bool|
 |Name|StringBuilder|
 |OnOff|bool|
 |PreserveAspectRatio|bool|
@@ -2083,6 +1419,8 @@
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
 |PreserveAspectRatio|Preserve aspect ratio On/Off|
+|Run|Run|
+|RunWithDefaultArgument|Run with default argument|
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
 |ShowOnHUD_On|Show on HUD On|
@@ -2094,6 +1432,7 @@
 |alignment|long|
 |BackgroundColor|Color|
 |ChangeIntervalSlider|float|
+|ConsoleCommand|StringBuilder|
 |Content|long|
 |Font|long|
 |FontColor|Color|
@@ -2117,10 +1456,25 @@
 |-|-|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
+|DecreaseRotX|Decrease Pitch|
+|DecreaseRotY|Decrease Yaw|
+|DecreaseRotZ|Decrease Roll|
+|DecreaseScale|Decrease Scale|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
+|DecreaseX|Decrease Horizontal offset|
+|DecreaseY|Decrease Vertical offset|
+|DecreaseZ|Decrease Forward offset|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
+|IncreaseRotX|Increase Pitch|
+|IncreaseRotY|Increase Yaw|
+|IncreaseRotZ|Increase Roll|
+|IncreaseScale|Increase Scale|
 |IncreaseTextPaddingSlider|Increase Text Padding|
+|IncreaseX|Increase Horizontal offset|
+|IncreaseY|Increase Vertical offset|
+|IncreaseZ|Increase Forward offset|
+|KeepProjection|Keep Projection On/Off|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
@@ -2128,6 +1482,7 @@
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
 |ShowOnHUD_On|Show on HUD On|
+|SpawnProjection|Spawn projection|
 
 ### Properties
 
@@ -2140,16 +1495,29 @@
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
+|GetOwnership|bool|
+|InstantBuilding|bool|
+|KeepProjection|bool|
 |Name|StringBuilder|
+|NumberOfBlocks|float|
+|NumberOfProjections|float|
 |OnOff|bool|
 |PreserveAspectRatio|bool|
+|RotX|float|
+|RotY|float|
+|RotZ|float|
+|Scale|float|
 |ScriptBackgroundColor|Color|
 |ScriptForegroundColor|Color|
 |ShowInInventory|bool|
 |ShowInTerminal|bool|
 |ShowInToolbarConfig|bool|
 |ShowOnHUD|bool|
+|ShowOnlyBuildable|bool|
 |TextPaddingSlider|float|
+|X|float|
+|Y|float|
+|Z|float|
 
 ## IMyRadioAntenna
 
@@ -2240,48 +1608,6 @@
 |TextPaddingSlider|float|
 |UseConveyor|bool|
 
-## IMyRefinery
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
 ## IMyReflectorLight
 
 ### Actions
@@ -2355,36 +1681,62 @@
 
 |Name|Description|
 |-|-|
+|AutoPilot|Autopilot On/Off|
+|AutoPilot_Off|Autopilot Off|
+|AutoPilot_On|Autopilot On|
+|Backward|Backward|
+|CollisionAvoidance|Collision avoidance On/Off|
+|CollisionAvoidance_Off|Collision avoidance Off|
+|CollisionAvoidance_On|Collision avoidance On|
 |ControlGyros|Control Gyros On/Off|
 |ControlThrusters|Control thrusters On/Off|
 |ControlWheels|Control wheels On/Off|
 |DampenersOverride|Inertia dampeners On/Off|
+|DecreaseSpeedLimit|Decrease Speed limit|
+|DockingMode|Precision Mode On/Off|
+|DockingMode_Off|Precision Mode Off|
+|DockingMode_On|Precision Mode On|
+|Down|Down|
+|Forward|Forward|
 |HandBrake|Handbrake On/Off|
 |HorizonIndicator|Show horizon and altitude On/Off|
+|IncreaseSpeedLimit|Increase Speed limit|
+|Left|Left|
 |MainCockpit|Main cockpit On/Off|
+|MainRemoteControl|Main Remote Control On/Off|
 |Park|Park On/Off|
+|Right|Right|
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
 |ShowOnHUD_On|Show on HUD On|
 |TargetLocking|Enable target locking On/Off|
+|Up|Up|
 
 ### Properties
 
 |Name|Type|
 |-|-|
+|AutoPilot|bool|
+|CameraList|long|
+|CollisionAvoidance|bool|
 |ControlGyros|bool|
 |ControlThrusters|bool|
 |ControlWheels|bool|
 |DampenersOverride|bool|
+|Direction|long|
+|DockingMode|bool|
+|FlightMode|long|
 |HandBrake|bool|
 |HorizonIndicator|bool|
 |MainCockpit|bool|
+|MainRemoteControl|bool|
 |Name|StringBuilder|
 |Park|bool|
 |ShowInInventory|bool|
 |ShowInTerminal|bool|
 |ShowInToolbarConfig|bool|
 |ShowOnHUD|bool|
+|SpeedLimit|float|
 |TargetLocking|bool|
 
 ## IMySafeZoneBlock
@@ -2395,9 +1747,11 @@
 |-|-|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
+|DecreaseSafeZoneXSlider|Decrease Set Width|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
+|IncreaseSafeZoneXSlider|Increase Set Width|
 |IncreaseTextPaddingSlider|Increase Text Padding|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
@@ -2421,48 +1775,24 @@
 |Name|StringBuilder|
 |OnOff|bool|
 |PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMySearchlight
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
+|SafeZoneBuildingCb|bool|
+|SafeZoneBuildingProjectionCb|bool|
+|SafeZoneColor|Color|
+|SafeZoneConvertToStationCb|bool|
+|SafeZoneCreate|bool|
+|SafeZoneDamageCb|bool|
+|SafeZoneDrillingCb|bool|
+|SafeZoneGrindingCb|bool|
+|SafeZoneLandingGearCb|bool|
+|SafeZoneShapeCombo|long|
+|SafeZoneShootingCb|bool|
+|SafeZoneSlider|float|
+|SafeZoneTextureCombo|long|
+|SafeZoneVoxelHandCb|bool|
+|SafeZoneWeldingCb|bool|
+|SafeZoneXSlider|float|
+|SafeZoneYSlider|float|
+|SafeZoneZSlider|float|
 |ScriptBackgroundColor|Color|
 |ScriptForegroundColor|Color|
 |ShowInInventory|bool|
@@ -2477,12 +1807,57 @@
 
 |Name|Description|
 |-|-|
+|DecreaseBack|Decrease Back extent|
+|DecreaseBottom|Decrease Bottom extent|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
+|DecreaseFront|Decrease Front extent|
+|DecreaseLeft|Decrease Left extent|
+|DecreaseRight|Decrease Right extent|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
+|DecreaseTop|Decrease Top extent|
+|Detect Asteroids|Detect asteroids On/Off|
+|Detect Asteroids_Off|Detect asteroids Off|
+|Detect Asteroids_On|Detect asteroids On|
+|Detect Enemy|Detect enemy On/Off|
+|Detect Enemy_Off|Detect enemy Off|
+|Detect Enemy_On|Detect enemy On|
+|Detect Floating Objects|Detect floating objects On/Off|
+|Detect Floating Objects_Off|Detect floating objects Off|
+|Detect Floating Objects_On|Detect floating objects On|
+|Detect Friendly|Detect friendly On/Off|
+|Detect Friendly_Off|Detect friendly Off|
+|Detect Friendly_On|Detect friendly On|
+|Detect Large Ships|Detect large ships On/Off|
+|Detect Large Ships_Off|Detect large ships Off|
+|Detect Large Ships_On|Detect large ships On|
+|Detect Neutral|Detect neutral On/Off|
+|Detect Neutral_Off|Detect neutral Off|
+|Detect Neutral_On|Detect neutral On|
+|Detect Owner|Detect owner On/Off|
+|Detect Owner_Off|Detect owner Off|
+|Detect Owner_On|Detect owner On|
+|Detect Players|Detect players On/Off|
+|Detect Players_Off|Detect players Off|
+|Detect Players_On|Detect players On|
+|Detect Small Ships|Detect small ships On/Off|
+|Detect Small Ships_Off|Detect small ships Off|
+|Detect Small Ships_On|Detect small ships On|
+|Detect Stations|Detect stations On/Off|
+|Detect Stations_Off|Detect stations Off|
+|Detect Stations_On|Detect stations On|
+|Detect Subgrids|Detect subgrids On/Off|
+|Detect Subgrids_Off|Detect subgrids Off|
+|Detect Subgrids_On|Detect subgrids On|
+|IncreaseBack|Increase Back extent|
+|IncreaseBottom|Increase Bottom extent|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
+|IncreaseFront|Increase Front extent|
+|IncreaseLeft|Increase Left extent|
+|IncreaseRight|Increase Right extent|
 |IncreaseTextPaddingSlider|Increase Text Padding|
+|IncreaseTop|Increase Top extent|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
@@ -2496,15 +1871,32 @@
 |Name|Type|
 |-|-|
 |alignment|long|
+|Audible Proximity Alert|bool|
+|Back|float|
 |BackgroundColor|Color|
+|Bottom|float|
 |ChangeIntervalSlider|float|
 |Content|long|
+|Detect Asteroids|bool|
+|Detect Enemy|bool|
+|Detect Floating Objects|bool|
+|Detect Friendly|bool|
+|Detect Large Ships|bool|
+|Detect Neutral|bool|
+|Detect Owner|bool|
+|Detect Players|bool|
+|Detect Small Ships|bool|
+|Detect Stations|bool|
+|Detect Subgrids|bool|
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
+|Front|float|
+|Left|float|
 |Name|StringBuilder|
 |OnOff|bool|
 |PreserveAspectRatio|bool|
+|Right|float|
 |ScriptBackgroundColor|Color|
 |ScriptForegroundColor|Color|
 |ShowInInventory|bool|
@@ -2512,401 +1904,7 @@
 |ShowInToolbarConfig|bool|
 |ShowOnHUD|bool|
 |TextPaddingSlider|float|
-
-## IMyShipConnector
-
-### Actions
-
-|Name|Description|
-|-|-|
-|CollectAll|Collect All On/Off|
-|DecreaseAutoUnlockTime|Decrease Autounlock Time|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseStrength|Decrease Strength|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|EnableParking|Used for parking On/Off|
-|IncreaseAutoUnlockTime|Increase Autounlock Time|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseStrength|Increase Strength|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|Lock|Lock|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PowerTransferOverride|Override Power Transfer On/Off|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-|SwitchLock|Switch lock|
-|ThrowOut|Throw Out On/Off|
-|Trading|Trading Mode On/Off|
-|Unlock|Unlock|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|AutoUnlockTime|float|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|CollectAll|bool|
-|Content|long|
-|EnableParking|bool|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PowerTransferOverride|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|Strength|float|
-|TextPaddingSlider|float|
-|ThrowOut|bool|
-|Trading|bool|
-
-## IMyShipController
-
-### Actions
-
-|Name|Description|
-|-|-|
-|ControlGyros|Control Gyros On/Off|
-|ControlThrusters|Control thrusters On/Off|
-|ControlWheels|Control wheels On/Off|
-|DampenersOverride|Inertia dampeners On/Off|
-|HandBrake|Handbrake On/Off|
-|HorizonIndicator|Show horizon and altitude On/Off|
-|MainCockpit|Main cockpit On/Off|
-|Park|Park On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-|TargetLocking|Enable target locking On/Off|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|ControlGyros|bool|
-|ControlThrusters|bool|
-|ControlWheels|bool|
-|DampenersOverride|bool|
-|HandBrake|bool|
-|HorizonIndicator|bool|
-|MainCockpit|bool|
-|Name|StringBuilder|
-|Park|bool|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TargetLocking|bool|
-
-## IMyShipDrill
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-|UseConveyor|Use Conveyor System On/Off|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-|UseConveyor|bool|
-
-## IMyShipGrinder
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMyShipMergeBlock
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMyShipWelder
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMySmallGatlingGun
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMySmallMissileLauncher
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMySmallMissileLauncherReload
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
+|Top|float|
 
 ## IMySolarPanel
 
@@ -2958,17 +1956,25 @@
 |-|-|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
+|DecreaseLoopableSlider|Decrease Loop time|
+|DecreaseRangeSlider|Decrease Range|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
+|DecreaseVolumeSlider|Decrease Volume|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
+|IncreaseLoopableSlider|Increase Loop time|
+|IncreaseRangeSlider|Increase Range|
 |IncreaseTextPaddingSlider|Increase Text Padding|
+|IncreaseVolumeSlider|Increase Volume|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
+|PlaySound|Play|
 |PreserveAspectRatio|Preserve aspect ratio On/Off|
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
 |ShowOnHUD_On|Show on HUD On|
+|StopSound|Stop|
 
 ### Properties
 
@@ -2981,9 +1987,11 @@
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
+|LoopableSlider|float|
 |Name|StringBuilder|
 |OnOff|bool|
 |PreserveAspectRatio|bool|
+|RangeSlider|float|
 |ScriptBackgroundColor|Color|
 |ScriptForegroundColor|Color|
 |ShowInInventory|bool|
@@ -2991,6 +1999,7 @@
 |ShowInToolbarConfig|bool|
 |ShowOnHUD|bool|
 |TextPaddingSlider|float|
+|VolumeSlider|float|
 
 ## IMySpaceBall
 
@@ -3001,9 +2010,12 @@
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
+|DecreaseVirtualMass|Decrease Virtual mass|
+|EnableBroadCast|Enable broadcasting On/Off|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
 |IncreaseTextPaddingSlider|Increase Text Padding|
+|IncreaseVirtualMass|Increase Virtual mass|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
@@ -3020,6 +2032,7 @@
 |BackgroundColor|Color|
 |ChangeIntervalSlider|float|
 |Content|long|
+|EnableBroadCast|bool|
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
@@ -3033,6 +2046,7 @@
 |ShowInToolbarConfig|bool|
 |ShowOnHUD|bool|
 |TextPaddingSlider|float|
+|VirtualMass|float|
 
 ## IMyStoreBlock
 
@@ -3040,6 +2054,7 @@
 
 |Name|Description|
 |-|-|
+|AnyoneCanUse|Anyone Can Use On/Off|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
@@ -3053,12 +2068,14 @@
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
 |ShowOnHUD_On|Show on HUD On|
+|UseConveyor|Use Conveyor System On/Off|
 
 ### Properties
 
 |Name|Type|
 |-|-|
 |alignment|long|
+|AnyoneCanUse|bool|
 |BackgroundColor|Color|
 |ChangeIntervalSlider|float|
 |Content|long|
@@ -3075,6 +2092,7 @@
 |ShowInToolbarConfig|bool|
 |ShowOnHUD|bool|
 |TextPaddingSlider|float|
+|UseConveyor|bool|
 
 ## IMyTargetDummyBlock
 
@@ -3083,9 +2101,11 @@
 |Name|Description|
 |-|-|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
+|DecreaseDelay|Decrease Regeneration delay|
 |DecreaseFontSize|Decrease Font Size|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
+|IncreaseDelay|Increase Regeneration delay|
 |IncreaseFontSize|Increase Font Size|
 |IncreaseTextPaddingSlider|Increase Text Padding|
 |OnOff|Toggle block On/Off|
@@ -3104,6 +2124,8 @@
 |BackgroundColor|Color|
 |ChangeIntervalSlider|float|
 |Content|long|
+|Delay|float|
+|Enable Restoration|bool|
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
@@ -3145,58 +2167,23 @@
 |Name|Description|
 |-|-|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMyThrust
-
-### Actions
-
-|Name|Description|
-|-|-|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
-|DecreaseOverride|Decrease Thrust override|
+|DecreaseFontSize|Decrease Font Size|
+|DecreaseRotate|Decrease Rotation|
+|DecreaseTextPaddingSlider|Decrease Text Padding|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
+|IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
-|IncreaseOverride|Increase Thrust override|
+|IncreaseFontSize|Increase Font Size|
+|IncreaseRotate|Increase Rotation|
+|IncreaseTextPaddingSlider|Increase Text Padding|
 |IncreaseTextPaddingSlider|Increase Text Padding|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
+|PreserveAspectRatio|Preserve aspect ratio On/Off|
 |PreserveAspectRatio|Preserve aspect ratio On/Off|
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
@@ -3207,23 +2194,35 @@
 |Name|Type|
 |-|-|
 |alignment|long|
+|alignment|long|
+|BackgroundColor|Color|
 |BackgroundColor|Color|
 |ChangeIntervalSlider|float|
+|ChangeIntervalSlider|float|
+|Content|long|
 |Content|long|
 |Font|long|
+|Font|long|
 |FontColor|Color|
+|FontColor|Color|
+|FontSize|float|
 |FontSize|float|
 |Name|StringBuilder|
 |OnOff|bool|
-|Override|float|
 |PreserveAspectRatio|bool|
+|PreserveAspectRatio|bool|
+|Rotate|float|
 |ScriptBackgroundColor|Color|
+|ScriptBackgroundColor|Color|
+|ScriptForegroundColor|Color|
 |ScriptForegroundColor|Color|
 |ShowInInventory|bool|
 |ShowInTerminal|bool|
 |ShowInToolbarConfig|bool|
 |ShowOnHUD|bool|
 |TextPaddingSlider|float|
+|TextPaddingSlider|float|
+|Title|StringBuilder|
 
 ## IMyTimerBlock
 
@@ -3234,9 +2233,11 @@
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
+|DecreaseTriggerDelay|Decrease Delay|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
 |IncreaseTextPaddingSlider|Increase Text Padding|
+|IncreaseTriggerDelay|Increase Delay|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
 |OnOff_On|Toggle block On|
@@ -3244,6 +2245,10 @@
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
 |ShowOnHUD_On|Show on HUD On|
+|Silent|Silent On/Off|
+|Start|Start|
+|Stop|Stop|
+|TriggerNow|Trigger now|
 
 ### Properties
 
@@ -3265,7 +2270,9 @@
 |ShowInTerminal|bool|
 |ShowInToolbarConfig|bool|
 |ShowOnHUD|bool|
+|Silent|bool|
 |TextPaddingSlider|float|
+|TriggerDelay|float|
 
 ## IMyTurretControlBlock
 
@@ -3273,11 +2280,24 @@
 
 |Name|Description|
 |-|-|
+|AI|Enable AI On/Off|
+|AI_Off|Enable AI Off|
+|AI_On|Enable AI On|
+|DecreaseAngleDeviation|Decrease Angle deviation|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
 |DecreaseFontSize|Decrease Font Size|
+|DecreaseMultiplierAz|Decrease Azimuth velocity multiplier|
+|DecreaseMultiplierEl|Decrease Elevation velocity multiplier|
+|DecreaseRange|Decrease AI aiming radius|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
+|EnableTargetLocking|Enable target locking On/Off|
+|FocusLockedTarget|Focus Locked Target|
+|IncreaseAngleDeviation|Increase Angle deviation|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
 |IncreaseFontSize|Increase Font Size|
+|IncreaseMultiplierAz|Increase Azimuth velocity multiplier|
+|IncreaseMultiplierEl|Increase Elevation velocity multiplier|
+|IncreaseRange|Increase AI aiming radius|
 |IncreaseTextPaddingSlider|Increase Text Padding|
 |OnOff|Toggle block On/Off|
 |OnOff_Off|Toggle block Off|
@@ -3286,90 +2306,82 @@
 |ShowOnHUD|Show on HUD On/Off|
 |ShowOnHUD_Off|Show on HUD Off|
 |ShowOnHUD_On|Show on HUD On|
+|SunTracking|Always aim at sun On/Off|
+|SunTracking_Off|Always aim at sun Off|
+|SunTracking_On|Always aim at sun On|
+|TargetCharacters|Target characters On/Off|
+|TargetCharacters_Off|Target characters Off|
+|TargetCharacters_On|Target characters On|
+|TargetEnemies|Target Enemies On/Off|
+|TargetEnemies_Off|Target Enemies Off|
+|TargetEnemies_On|Target Enemies On|
+|TargetFriends|Target Friends On/Off|
+|TargetFriends_Off|Target Friends Off|
+|TargetFriends_On|Target Friends On|
+|TargetingGroup_CycleSubsystems|Cycle Subsystems|
+|TargetingGroup_PowerSystems|Target Power systems|
+|TargetingGroup_Propulsion|Target Propulsion|
+|TargetingGroup_Weapons|Target Weapons|
+|TargetLargeShips|Target large ships On/Off|
+|TargetLargeShips_Off|Target large ships Off|
+|TargetLargeShips_On|Target large ships On|
+|TargetMeteors|Target meteors On/Off|
+|TargetMeteors_Off|Target meteors Off|
+|TargetMeteors_On|Target meteors On|
+|TargetMissiles|Target rockets On/Off|
+|TargetMissiles_Off|Target rockets Off|
+|TargetMissiles_On|Target rockets On|
+|TargetNeutrals|Target neutrals On/Off|
+|TargetNeutrals_Off|Target neutrals Off|
+|TargetNeutrals_On|Target neutrals On|
+|TargetSmallShips|Target small ships On/Off|
+|TargetSmallShips_Off|Target small ships Off|
+|TargetSmallShips_On|Target small ships On|
+|TargetStations|Target stations On/Off|
+|TargetStations_Off|Target stations Off|
+|TargetStations_On|Target stations On|
 
 ### Properties
 
 |Name|Type|
 |-|-|
+|AI|bool|
 |alignment|long|
+|AngleDeviation|float|
 |BackgroundColor|Color|
+|CameraList|long|
 |ChangeIntervalSlider|float|
 |Content|long|
+|EnableTargetLocking|bool|
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
+|MultiplierAz|float|
+|MultiplierEl|float|
 |Name|StringBuilder|
 |OnOff|bool|
 |PreserveAspectRatio|bool|
+|Range|float|
+|RotorAzimuth|long|
+|RotorElevation|long|
 |ScriptBackgroundColor|Color|
 |ScriptForegroundColor|Color|
 |ShowInInventory|bool|
 |ShowInTerminal|bool|
 |ShowInToolbarConfig|bool|
 |ShowOnHUD|bool|
+|SunTracking|bool|
+|TargetCharacters|bool|
+|TargetEnemies|bool|
+|TargetFriends|bool|
+|TargetingGroup_Selector|long|
+|TargetLargeShips|bool|
+|TargetMeteors|bool|
+|TargetMissiles|bool|
+|TargetNeutrals|bool|
+|TargetSmallShips|bool|
+|TargetStations|bool|
 |TextPaddingSlider|float|
-
-## IMyUpgradeModule
-
-### Actions
-
-|Name|Description|
-|-|-|
-|DecreaseChangeIntervalSlider|Decrease Image change interval|
-|DecreaseFontSize|Decrease Font Size|
-|DecreaseTextPaddingSlider|Decrease Text Padding|
-|IncreaseChangeIntervalSlider|Increase Image change interval|
-|IncreaseFontSize|Increase Font Size|
-|IncreaseTextPaddingSlider|Increase Text Padding|
-|OnOff|Toggle block On/Off|
-|OnOff_Off|Toggle block Off|
-|OnOff_On|Toggle block On|
-|PreserveAspectRatio|Preserve aspect ratio On/Off|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|alignment|long|
-|BackgroundColor|Color|
-|ChangeIntervalSlider|float|
-|Content|long|
-|Font|long|
-|FontColor|Color|
-|FontSize|float|
-|Name|StringBuilder|
-|OnOff|bool|
-|PreserveAspectRatio|bool|
-|ScriptBackgroundColor|Color|
-|ScriptForegroundColor|Color|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
-|TextPaddingSlider|float|
-
-## IMyWarhead
-
-### Actions
-
-|Name|Description|
-|-|-|
-|ShowOnHUD|Show on HUD On/Off|
-|ShowOnHUD_Off|Show on HUD Off|
-|ShowOnHUD_On|Show on HUD On|
-
-### Properties
-
-|Name|Type|
-|-|-|
-|Name|StringBuilder|
-|ShowInInventory|bool|
-|ShowInTerminal|bool|
-|ShowInToolbarConfig|bool|
-|ShowOnHUD|bool|
 
 ## IMyWindTurbine
 
