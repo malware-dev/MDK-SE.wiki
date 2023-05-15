@@ -5,6 +5,7 @@
 [IMyAirtightSlideDoor](#imyairtightslidedoor)  
 [IMyAirVent](#imyairvent)  
 [IMyArtificialMassBlock](#imyartificialmassblock)  
+[IMyAssembler](#imyassembler)  
 [IMyBasicMissionBlock](#imybasicmissionblock)  
 [IMyBatteryBlock](#imybatteryblock)  
 [IMyBeacon](#imybeacon)  
@@ -12,12 +13,16 @@
 [IMyCameraBlock](#imycamerablock)  
 [IMyCargoContainer](#imycargocontainer)  
 [IMyCockpit](#imycockpit)  
+[IMyCollector](#imycollector)  
+[IMyConveyorSorter](#imyconveyorsorter)  
 [IMyCryoChamber](#imycryochamber)  
 [IMyDefensiveCombatBlock](#imydefensivecombatblock)  
 [IMyDoor](#imydoor)  
 [IMyEmotionControllerBlock](#imyemotioncontrollerblock)  
 [IMyEventControllerBlock](#imyeventcontrollerblock)  
+[IMyExtendedPistonBase](#imyextendedpistonbase)  
 [IMyFlightMovementBlock](#imyflightmovementblock)  
+[IMyGasTank](#imygastank)  
 [IMyGravityGenerator](#imygravitygenerator)  
 [IMyGravityGeneratorSphere](#imygravitygeneratorsphere)  
 [IMyGyro](#imygyro)  
@@ -26,14 +31,17 @@
 [IMyLaserAntenna](#imylaserantenna)  
 [IMyOffensiveCombatBlock](#imyoffensivecombatblock)  
 [IMyPathRecorderBlock](#imypathrecorderblock)  
+[IMyPistonBase](#imypistonbase)  
 [IMyProgrammableBlock](#imyprogrammableblock)  
 [IMyProjector](#imyprojector)  
 [IMyRadioAntenna](#imyradioantenna)  
 [IMyReactor](#imyreactor)  
+[IMyRefinery](#imyrefinery)  
 [IMyReflectorLight](#imyreflectorlight)  
 [IMyRemoteControl](#imyremotecontrol)  
 [IMySafeZoneBlock](#imysafezoneblock)  
 [IMySensorBlock](#imysensorblock)  
+[IMyShipConnector](#imyshipconnector)  
 [IMySolarPanel](#imysolarpanel)  
 [IMySoundBlock](#imysoundblock)  
 [IMySpaceBall](#imyspaceball)  
@@ -41,6 +49,7 @@
 [IMyTargetDummyBlock](#imytargetdummyblock)  
 [IMyTerminalBlock](#imyterminalblock)  
 [IMyTextPanel](#imytextpanel)  
+[IMyThrust](#imythrust)  
 [IMyTimerBlock](#imytimerblock)  
 [IMyTurretControlBlock](#imyturretcontrolblock)  
 [IMyWindTurbine](#imywindturbine)  
@@ -228,6 +237,52 @@
 |ShowInToolbarConfig|bool|
 |ShowOnHUD|bool|
 |TextPaddingSlider|float|
+
+## IMyAssembler
+
+### Actions
+
+|Name|Description|
+|-|-|
+|DecreaseChangeIntervalSlider|Decrease Image change interval|
+|DecreaseFontSize|Decrease Font Size|
+|DecreaseTextPaddingSlider|Decrease Text Padding|
+|IncreaseChangeIntervalSlider|Increase Image change interval|
+|IncreaseFontSize|Increase Font Size|
+|IncreaseTextPaddingSlider|Increase Text Padding|
+|OnOff|Toggle block On/Off|
+|OnOff_Off|Toggle block Off|
+|OnOff_On|Toggle block On|
+|PreserveAspectRatio|Preserve aspect ratio On/Off|
+|ShowOnHUD|Show on HUD On/Off|
+|ShowOnHUD_Off|Show on HUD Off|
+|ShowOnHUD_On|Show on HUD On|
+|slaveMode|Cooperative Mode On/Off|
+|UseConveyor|Use Conveyor System On/Off|
+
+### Properties
+
+|Name|Type|
+|-|-|
+|alignment|long|
+|BackgroundColor|Color|
+|ChangeIntervalSlider|float|
+|Content|long|
+|Font|long|
+|FontColor|Color|
+|FontSize|float|
+|Name|StringBuilder|
+|OnOff|bool|
+|PreserveAspectRatio|bool|
+|ScriptBackgroundColor|Color|
+|ScriptForegroundColor|Color|
+|ShowInInventory|bool|
+|ShowInTerminal|bool|
+|ShowInToolbarConfig|bool|
+|ShowOnHUD|bool|
+|slaveMode|bool|
+|TextPaddingSlider|float|
+|UseConveyor|bool|
 
 ## IMyBasicMissionBlock
 
@@ -546,6 +601,95 @@
 |TargetLocking|bool|
 |TextPaddingSlider|float|
 
+## IMyCollector
+
+### Actions
+
+|Name|Description|
+|-|-|
+|DecreaseChangeIntervalSlider|Decrease Image change interval|
+|DecreaseFontSize|Decrease Font Size|
+|DecreaseTextPaddingSlider|Decrease Text Padding|
+|IncreaseChangeIntervalSlider|Increase Image change interval|
+|IncreaseFontSize|Increase Font Size|
+|IncreaseTextPaddingSlider|Increase Text Padding|
+|OnOff|Toggle block On/Off|
+|OnOff_Off|Toggle block Off|
+|OnOff_On|Toggle block On|
+|PreserveAspectRatio|Preserve aspect ratio On/Off|
+|ShowOnHUD|Show on HUD On/Off|
+|ShowOnHUD_Off|Show on HUD Off|
+|ShowOnHUD_On|Show on HUD On|
+|UseConveyor|Use Conveyor System On/Off|
+
+### Properties
+
+|Name|Type|
+|-|-|
+|alignment|long|
+|BackgroundColor|Color|
+|ChangeIntervalSlider|float|
+|Content|long|
+|Font|long|
+|FontColor|Color|
+|FontSize|float|
+|Name|StringBuilder|
+|OnOff|bool|
+|PreserveAspectRatio|bool|
+|ScriptBackgroundColor|Color|
+|ScriptForegroundColor|Color|
+|ShowInInventory|bool|
+|ShowInTerminal|bool|
+|ShowInToolbarConfig|bool|
+|ShowOnHUD|bool|
+|TextPaddingSlider|float|
+|UseConveyor|bool|
+
+## IMyConveyorSorter
+
+### Actions
+
+|Name|Description|
+|-|-|
+|DecreaseChangeIntervalSlider|Decrease Image change interval|
+|DecreaseFontSize|Decrease Font Size|
+|DecreaseTextPaddingSlider|Decrease Text Padding|
+|DrainAll|Drain All On/Off|
+|IncreaseChangeIntervalSlider|Increase Image change interval|
+|IncreaseFontSize|Increase Font Size|
+|IncreaseTextPaddingSlider|Increase Text Padding|
+|OnOff|Toggle block On/Off|
+|OnOff_Off|Toggle block Off|
+|OnOff_On|Toggle block On|
+|PreserveAspectRatio|Preserve aspect ratio On/Off|
+|ShowOnHUD|Show on HUD On/Off|
+|ShowOnHUD_Off|Show on HUD Off|
+|ShowOnHUD_On|Show on HUD On|
+
+### Properties
+
+|Name|Type|
+|-|-|
+|alignment|long|
+|BackgroundColor|Color|
+|blacklistWhitelist|long|
+|ChangeIntervalSlider|float|
+|Content|long|
+|DrainAll|bool|
+|Font|long|
+|FontColor|Color|
+|FontSize|float|
+|Name|StringBuilder|
+|OnOff|bool|
+|PreserveAspectRatio|bool|
+|ScriptBackgroundColor|Color|
+|ScriptForegroundColor|Color|
+|ShowInInventory|bool|
+|ShowInTerminal|bool|
+|ShowInToolbarConfig|bool|
+|ShowOnHUD|bool|
+|TextPaddingSlider|float|
+
 ## IMyCryoChamber
 
 ### Actions
@@ -834,6 +978,78 @@
 |TextPaddingSlider|float|
 |Threshold|float|
 
+## IMyExtendedPistonBase
+
+### Actions
+
+|Name|Description|
+|-|-|
+|Add Top Part|Add Piston Head|
+|DecreaseChangeIntervalSlider|Decrease Image change interval|
+|DecreaseFontSize|Decrease Font Size|
+|DecreaseLowerLimit|Decrease Minimum distance|
+|DecreaseMaxImpulseAxis|Decrease Max Impulse Axis|
+|DecreaseMaxImpulseNonAxis|Decrease Max Impulse NonAxis|
+|DecreaseSafetyDetach|Decrease Safety detach|
+|DecreaseTextPaddingSlider|Decrease Text Padding|
+|DecreaseUpperLimit|Decrease Maximum distance|
+|DecreaseVelocity|Decrease Velocity|
+|DecreaseWeld speed|Decrease Safety lock speed|
+|Extend|Extend|
+|Force weld|Safety lock override On/Off|
+|IncreaseChangeIntervalSlider|Increase Image change interval|
+|IncreaseFontSize|Increase Font Size|
+|IncreaseLowerLimit|Increase Minimum distance|
+|IncreaseMaxImpulseAxis|Increase Max Impulse Axis|
+|IncreaseMaxImpulseNonAxis|Increase Max Impulse NonAxis|
+|IncreaseSafetyDetach|Increase Safety detach|
+|IncreaseTextPaddingSlider|Increase Text Padding|
+|IncreaseUpperLimit|Increase Maximum distance|
+|IncreaseVelocity|Increase Velocity|
+|IncreaseWeld speed|Increase Safety lock speed|
+|OnOff|Toggle block On/Off|
+|OnOff_Off|Toggle block Off|
+|OnOff_On|Toggle block On|
+|PreserveAspectRatio|Preserve aspect ratio On/Off|
+|ResetVelocity|Reset Velocity|
+|Retract|Retract|
+|Reverse|Reverse|
+|ShareInertiaTensor|Share inertia tensor On/Off|
+|ShowOnHUD|Show on HUD On/Off|
+|ShowOnHUD_Off|Show on HUD Off|
+|ShowOnHUD_On|Show on HUD On|
+
+### Properties
+
+|Name|Type|
+|-|-|
+|alignment|long|
+|BackgroundColor|Color|
+|ChangeIntervalSlider|float|
+|Content|long|
+|Font|long|
+|FontColor|Color|
+|FontSize|float|
+|Force weld|bool|
+|LowerLimit|float|
+|MaxImpulseAxis|float|
+|MaxImpulseNonAxis|float|
+|Name|StringBuilder|
+|OnOff|bool|
+|PreserveAspectRatio|bool|
+|SafetyDetach|float|
+|ScriptBackgroundColor|Color|
+|ScriptForegroundColor|Color|
+|ShareInertiaTensor|bool|
+|ShowInInventory|bool|
+|ShowInTerminal|bool|
+|ShowInToolbarConfig|bool|
+|ShowOnHUD|bool|
+|TextPaddingSlider|float|
+|UpperLimit|float|
+|Velocity|float|
+|Weld speed|float|
+
 ## IMyFlightMovementBlock
 
 ### Actions
@@ -900,6 +1116,55 @@
 |ShowInToolbarConfig|bool|
 |ShowOnHUD|bool|
 |SpeedLimit|float|
+|TextPaddingSlider|float|
+
+## IMyGasTank
+
+### Actions
+
+|Name|Description|
+|-|-|
+|Auto-Refill|Auto-Refill On/Off|
+|DecreaseChangeIntervalSlider|Decrease Image change interval|
+|DecreaseFontSize|Decrease Font Size|
+|DecreaseTextPaddingSlider|Decrease Text Padding|
+|IncreaseChangeIntervalSlider|Increase Image change interval|
+|IncreaseFontSize|Increase Font Size|
+|IncreaseTextPaddingSlider|Increase Text Padding|
+|OnOff|Toggle block On/Off|
+|OnOff_Off|Toggle block Off|
+|OnOff_On|Toggle block On|
+|PreserveAspectRatio|Preserve aspect ratio On/Off|
+|Refill|Refill Bottles|
+|ShowOnHUD|Show on HUD On/Off|
+|ShowOnHUD_Off|Show on HUD Off|
+|ShowOnHUD_On|Show on HUD On|
+|Stockpile|Stockpile On/Off|
+|Stockpile_Off|Stockpile Off|
+|Stockpile_On|Stockpile On|
+
+### Properties
+
+|Name|Type|
+|-|-|
+|alignment|long|
+|Auto-Refill|bool|
+|BackgroundColor|Color|
+|ChangeIntervalSlider|float|
+|Content|long|
+|Font|long|
+|FontColor|Color|
+|FontSize|float|
+|Name|StringBuilder|
+|OnOff|bool|
+|PreserveAspectRatio|bool|
+|ScriptBackgroundColor|Color|
+|ScriptForegroundColor|Color|
+|ShowInInventory|bool|
+|ShowInTerminal|bool|
+|ShowInToolbarConfig|bool|
+|ShowOnHUD|bool|
+|Stockpile|bool|
 |TextPaddingSlider|float|
 
 ## IMyGravityGenerator
@@ -1403,6 +1668,78 @@
 |ShowOnHUD|bool|
 |TextPaddingSlider|float|
 
+## IMyPistonBase
+
+### Actions
+
+|Name|Description|
+|-|-|
+|Add Top Part|Add Piston Head|
+|DecreaseChangeIntervalSlider|Decrease Image change interval|
+|DecreaseFontSize|Decrease Font Size|
+|DecreaseLowerLimit|Decrease Minimum distance|
+|DecreaseMaxImpulseAxis|Decrease Max Impulse Axis|
+|DecreaseMaxImpulseNonAxis|Decrease Max Impulse NonAxis|
+|DecreaseSafetyDetach|Decrease Safety detach|
+|DecreaseTextPaddingSlider|Decrease Text Padding|
+|DecreaseUpperLimit|Decrease Maximum distance|
+|DecreaseVelocity|Decrease Velocity|
+|DecreaseWeld speed|Decrease Safety lock speed|
+|Extend|Extend|
+|Force weld|Safety lock override On/Off|
+|IncreaseChangeIntervalSlider|Increase Image change interval|
+|IncreaseFontSize|Increase Font Size|
+|IncreaseLowerLimit|Increase Minimum distance|
+|IncreaseMaxImpulseAxis|Increase Max Impulse Axis|
+|IncreaseMaxImpulseNonAxis|Increase Max Impulse NonAxis|
+|IncreaseSafetyDetach|Increase Safety detach|
+|IncreaseTextPaddingSlider|Increase Text Padding|
+|IncreaseUpperLimit|Increase Maximum distance|
+|IncreaseVelocity|Increase Velocity|
+|IncreaseWeld speed|Increase Safety lock speed|
+|OnOff|Toggle block On/Off|
+|OnOff_Off|Toggle block Off|
+|OnOff_On|Toggle block On|
+|PreserveAspectRatio|Preserve aspect ratio On/Off|
+|ResetVelocity|Reset Velocity|
+|Retract|Retract|
+|Reverse|Reverse|
+|ShareInertiaTensor|Share inertia tensor On/Off|
+|ShowOnHUD|Show on HUD On/Off|
+|ShowOnHUD_Off|Show on HUD Off|
+|ShowOnHUD_On|Show on HUD On|
+
+### Properties
+
+|Name|Type|
+|-|-|
+|alignment|long|
+|BackgroundColor|Color|
+|ChangeIntervalSlider|float|
+|Content|long|
+|Font|long|
+|FontColor|Color|
+|FontSize|float|
+|Force weld|bool|
+|LowerLimit|float|
+|MaxImpulseAxis|float|
+|MaxImpulseNonAxis|float|
+|Name|StringBuilder|
+|OnOff|bool|
+|PreserveAspectRatio|bool|
+|SafetyDetach|float|
+|ScriptBackgroundColor|Color|
+|ScriptForegroundColor|Color|
+|ShareInertiaTensor|bool|
+|ShowInInventory|bool|
+|ShowInTerminal|bool|
+|ShowInToolbarConfig|bool|
+|ShowOnHUD|bool|
+|TextPaddingSlider|float|
+|UpperLimit|float|
+|Velocity|float|
+|Weld speed|float|
+
 ## IMyProgrammableBlock
 
 ### Actions
@@ -1565,6 +1902,50 @@
 |TextPaddingSlider|float|
 
 ## IMyReactor
+
+### Actions
+
+|Name|Description|
+|-|-|
+|DecreaseChangeIntervalSlider|Decrease Image change interval|
+|DecreaseFontSize|Decrease Font Size|
+|DecreaseTextPaddingSlider|Decrease Text Padding|
+|IncreaseChangeIntervalSlider|Increase Image change interval|
+|IncreaseFontSize|Increase Font Size|
+|IncreaseTextPaddingSlider|Increase Text Padding|
+|OnOff|Toggle block On/Off|
+|OnOff_Off|Toggle block Off|
+|OnOff_On|Toggle block On|
+|PreserveAspectRatio|Preserve aspect ratio On/Off|
+|ShowOnHUD|Show on HUD On/Off|
+|ShowOnHUD_Off|Show on HUD Off|
+|ShowOnHUD_On|Show on HUD On|
+|UseConveyor|Use Conveyor System On/Off|
+
+### Properties
+
+|Name|Type|
+|-|-|
+|alignment|long|
+|BackgroundColor|Color|
+|ChangeIntervalSlider|float|
+|Content|long|
+|Font|long|
+|FontColor|Color|
+|FontSize|float|
+|Name|StringBuilder|
+|OnOff|bool|
+|PreserveAspectRatio|bool|
+|ScriptBackgroundColor|Color|
+|ScriptForegroundColor|Color|
+|ShowInInventory|bool|
+|ShowInTerminal|bool|
+|ShowInToolbarConfig|bool|
+|ShowOnHUD|bool|
+|TextPaddingSlider|float|
+|UseConveyor|bool|
+
+## IMyRefinery
 
 ### Actions
 
@@ -1906,6 +2287,67 @@
 |TextPaddingSlider|float|
 |Top|float|
 
+## IMyShipConnector
+
+### Actions
+
+|Name|Description|
+|-|-|
+|CollectAll|Collect All On/Off|
+|DecreaseAutoUnlockTime|Decrease Autounlock Time|
+|DecreaseChangeIntervalSlider|Decrease Image change interval|
+|DecreaseFontSize|Decrease Font Size|
+|DecreaseStrength|Decrease Strength|
+|DecreaseTextPaddingSlider|Decrease Text Padding|
+|EnableParking|Used for parking On/Off|
+|IncreaseAutoUnlockTime|Increase Autounlock Time|
+|IncreaseChangeIntervalSlider|Increase Image change interval|
+|IncreaseFontSize|Increase Font Size|
+|IncreaseStrength|Increase Strength|
+|IncreaseTextPaddingSlider|Increase Text Padding|
+|Lock|Lock|
+|OnOff|Toggle block On/Off|
+|OnOff_Off|Toggle block Off|
+|OnOff_On|Toggle block On|
+|PowerTransferOverride|Override Power Transfer On/Off|
+|PreserveAspectRatio|Preserve aspect ratio On/Off|
+|ShowOnHUD|Show on HUD On/Off|
+|ShowOnHUD_Off|Show on HUD Off|
+|ShowOnHUD_On|Show on HUD On|
+|SwitchLock|Switch lock|
+|ThrowOut|Throw Out On/Off|
+|Trading|Trading Mode On/Off|
+|Unlock|Unlock|
+
+### Properties
+
+|Name|Type|
+|-|-|
+|alignment|long|
+|AutoUnlockTime|float|
+|BackgroundColor|Color|
+|ChangeIntervalSlider|float|
+|CollectAll|bool|
+|Content|long|
+|EnableParking|bool|
+|Font|long|
+|FontColor|Color|
+|FontSize|float|
+|Name|StringBuilder|
+|OnOff|bool|
+|PowerTransferOverride|bool|
+|PreserveAspectRatio|bool|
+|ScriptBackgroundColor|Color|
+|ScriptForegroundColor|Color|
+|ShowInInventory|bool|
+|ShowInTerminal|bool|
+|ShowInToolbarConfig|bool|
+|ShowOnHUD|bool|
+|Strength|float|
+|TextPaddingSlider|float|
+|ThrowOut|bool|
+|Trading|bool|
+
 ## IMySolarPanel
 
 ### Actions
@@ -2223,6 +2665,51 @@
 |TextPaddingSlider|float|
 |TextPaddingSlider|float|
 |Title|StringBuilder|
+
+## IMyThrust
+
+### Actions
+
+|Name|Description|
+|-|-|
+|DecreaseChangeIntervalSlider|Decrease Image change interval|
+|DecreaseFontSize|Decrease Font Size|
+|DecreaseOverride|Decrease Thrust override|
+|DecreaseTextPaddingSlider|Decrease Text Padding|
+|IncreaseChangeIntervalSlider|Increase Image change interval|
+|IncreaseFontSize|Increase Font Size|
+|IncreaseOverride|Increase Thrust override|
+|IncreaseTextPaddingSlider|Increase Text Padding|
+|OnOff|Toggle block On/Off|
+|OnOff_Off|Toggle block Off|
+|OnOff_On|Toggle block On|
+|PreserveAspectRatio|Preserve aspect ratio On/Off|
+|ShowOnHUD|Show on HUD On/Off|
+|ShowOnHUD_Off|Show on HUD Off|
+|ShowOnHUD_On|Show on HUD On|
+
+### Properties
+
+|Name|Type|
+|-|-|
+|alignment|long|
+|BackgroundColor|Color|
+|ChangeIntervalSlider|float|
+|Content|long|
+|Font|long|
+|FontColor|Color|
+|FontSize|float|
+|Name|StringBuilder|
+|OnOff|bool|
+|Override|float|
+|PreserveAspectRatio|bool|
+|ScriptBackgroundColor|Color|
+|ScriptForegroundColor|Color|
+|ShowInInventory|bool|
+|ShowInTerminal|bool|
+|ShowInToolbarConfig|bool|
+|ShowOnHUD|bool|
+|TextPaddingSlider|float|
 
 ## IMyTimerBlock
 
