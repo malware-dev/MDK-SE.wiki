@@ -22,6 +22,13 @@ Describes interface for airtight doors (PB scripting interface)
 * [IMyAirtightHangarDoor](Sandbox.ModAPI.Ingame.IMyAirtightHangarDoor)  
 * [IMyAirtightSlideDoor](Sandbox.ModAPI.Ingame.IMyAirtightSlideDoor)
 
+**Type Definitions:**  
+* MyObjectBuilder_AirtightHangarDoor/  
+* MyObjectBuilder_AirtightHangarDoor/AirtightHangarDoorWarfare2A  
+* MyObjectBuilder_AirtightHangarDoor/AirtightHangarDoorWarfare2B  
+* MyObjectBuilder_AirtightHangarDoor/AirtightHangarDoorWarfare2C  
+* MyObjectBuilder_AirtightSlideDoor/LargeBlockSlideDoor
+
 #### Properties
 
 [SerializableDefinitionId BlockDefinition { get; }](VRage.Game.ModAPI.Ingame.IMyCubeBlock.BlockDefinition)

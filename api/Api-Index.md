@@ -290,7 +290,6 @@ Math utilities
 Currently ungrouped types
 
 [ArrayExtensions](System.ArrayExtensions)  
-[BroadcasterShortInfo](Sandbox.ModAPI.Ingame.BroadcasterShortInfo)  
 [ChargeMode](Sandbox.ModAPI.Ingame.ChargeMode)  
 [ClearToken&lt;T&gt;](System.Collections.Generic.ClearToken`1)  
 [ContentType](VRage.Game.GUI.TextPanel.ContentType)  

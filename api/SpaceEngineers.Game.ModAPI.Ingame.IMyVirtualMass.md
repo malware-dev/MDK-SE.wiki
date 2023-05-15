@@ -21,6 +21,12 @@ Describes any virtual mass block (PB Scripting interface)
 * [IMyArtificialMassBlock](SpaceEngineers.Game.ModAPI.Ingame.IMyArtificialMassBlock)  
 * [IMySpaceBall](SpaceEngineers.Game.ModAPI.Ingame.IMySpaceBall)
 
+**Type Definitions:**  
+* MyObjectBuilder_SpaceBall/SpaceBallLarge  
+* MyObjectBuilder_SpaceBall/SpaceBallSmall  
+* MyObjectBuilder_VirtualMass/VirtualMassLarge  
+* MyObjectBuilder_VirtualMass/VirtualMassSmall
+
 #### Properties
 
 [float VirtualMass { get; }](SpaceEngineers.Game.ModAPI.Ingame.IMyVirtualMass.VirtualMass)

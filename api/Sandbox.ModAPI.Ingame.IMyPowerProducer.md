@@ -23,6 +23,24 @@ Describes power producer block (PB scripting interface)
 * [IMySolarPanel](SpaceEngineers.Game.ModAPI.Ingame.IMySolarPanel)  
 * [IMyWindTurbine](Sandbox.ModAPI.Ingame.IMyWindTurbine)
 
+**Type Definitions:**  
+* MyObjectBuilder_BatteryBlock/LargeBlockBatteryBlock  
+* MyObjectBuilder_BatteryBlock/LargeBlockBatteryBlockWarfare2  
+* MyObjectBuilder_BatteryBlock/SmallBlockBatteryBlock  
+* MyObjectBuilder_BatteryBlock/SmallBlockBatteryBlockWarfare2  
+* MyObjectBuilder_BatteryBlock/SmallBlockSmallBatteryBlock  
+* MyObjectBuilder_Reactor/LargeBlockLargeGenerator  
+* MyObjectBuilder_Reactor/LargeBlockLargeGeneratorWarfare2  
+* MyObjectBuilder_Reactor/LargeBlockSmallGenerator  
+* MyObjectBuilder_Reactor/LargeBlockSmallGeneratorWarfare2  
+* MyObjectBuilder_Reactor/SmallBlockLargeGenerator  
+* MyObjectBuilder_Reactor/SmallBlockLargeGeneratorWarfare2  
+* MyObjectBuilder_Reactor/SmallBlockSmallGenerator  
+* MyObjectBuilder_Reactor/SmallBlockSmallGeneratorWarfare2  
+* MyObjectBuilder_SolarPanel/LargeBlockSolarPanel  
+* MyObjectBuilder_SolarPanel/SmallBlockSolarPanel  
+* MyObjectBuilder_WindTurbine/LargeBlockWindTurbine
+
 #### Properties
 
 [float CurrentOutput { get; }](Sandbox.ModAPI.Ingame.IMyPowerProducer.CurrentOutput)

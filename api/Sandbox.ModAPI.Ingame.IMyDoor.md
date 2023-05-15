@@ -24,6 +24,11 @@ Describes door block (PB scripting interface)
 * [IMyAirtightSlideDoor](Sandbox.ModAPI.Ingame.IMyAirtightSlideDoor)
 
 **Type Definitions:**  
+* MyObjectBuilder_AirtightHangarDoor/  
+* MyObjectBuilder_AirtightHangarDoor/AirtightHangarDoorWarfare2A  
+* MyObjectBuilder_AirtightHangarDoor/AirtightHangarDoorWarfare2B  
+* MyObjectBuilder_AirtightHangarDoor/AirtightHangarDoorWarfare2C  
+* MyObjectBuilder_AirtightSlideDoor/LargeBlockSlideDoor  
 * MyObjectBuilder_Door/  
 * MyObjectBuilder_Door/LargeBlockGate  
 * MyObjectBuilder_Door/LargeBlockOffsetDoor  

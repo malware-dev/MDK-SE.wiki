@@ -1,10 +1,10 @@
 ## Blocks
 
-<a name="blocks-Access%20Panel%201">**Access Panel 1**</a> ([IMyShipController](Sandbox.ModAPI.Ingame.IMyShipController))  
+<a name="blocks-Access%20Panel%201">**Access Panel 1**</a> ([IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_TerminalBlock/LargeBlockAccessPanel1`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_TerminalBlock/SmallBlockAccessPanel1`  
   
-<a name="blocks-Access%20Panel%202">**Access Panel 2**</a> ([IMyShipController](Sandbox.ModAPI.Ingame.IMyShipController))  
+<a name="blocks-Access%20Panel%202">**Access Panel 2**</a> ([IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_TerminalBlock/LargeBlockAccessPanel2`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_TerminalBlock/SmallBlockAccessPanel2`  
   
@@ -12,7 +12,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_ButtonPanel/LargeBlockAccessPanel3`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_TerminalBlock/SmallBlockAccessPanel3`  
   
-<a name="blocks-Access%20Panel%204">**Access Panel 4**</a> ([IMyShipController](Sandbox.ModAPI.Ingame.IMyShipController))  
+<a name="blocks-Access%20Panel%204">**Access Panel 4**</a> ([IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_TerminalBlock/LargeBlockAccessPanel4`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_TerminalBlock/SmallBlockAccessPanel4`  
   
@@ -280,7 +280,7 @@
 <a name="blocks-Contracts">**Contracts**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_ContractBlock/ContractBlock`  
   
-<a name="blocks-Control%20Panel">**Control Panel**</a> ([IMyShipController](Sandbox.ModAPI.Ingame.IMyShipController))  
+<a name="blocks-Control%20Panel">**Control Panel**</a> ([IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_TerminalBlock/ControlPanel`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_TerminalBlock/SmallControlPanel`  
   
@@ -1637,7 +1637,7 @@
 <a name="blocks-Sci-Fi%20Bar%20Counter%20Corner">**Sci-Fi Bar Counter Corner**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeBlockBarCounterCorner`  
   
-<a name="blocks-Sci-Fi%20Control%20Panel">**Sci-Fi Control Panel**</a> ([IMyShipController](Sandbox.ModAPI.Ingame.IMyShipController))  
+<a name="blocks-Sci-Fi%20Control%20Panel">**Sci-Fi Control Panel**</a> ([IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_TerminalBlock/LargeBlockSciFiTerminal`  
   
 <a name="blocks-Sci-Fi%20Four-Button%20Panel">**Sci-Fi Four-Button Panel**</a> ([IMyButtonPanel](SpaceEngineers.Game.ModAPI.Ingame.IMyButtonPanel))  

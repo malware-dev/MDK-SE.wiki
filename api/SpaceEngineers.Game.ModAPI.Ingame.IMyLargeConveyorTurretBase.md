@@ -21,6 +21,11 @@ public interface IMyLargeConveyorTurretBase: IMyLargeTurretBase, IMyUserControll
 * [IMyLargeGatlingTurret](SpaceEngineers.Game.ModAPI.Ingame.IMyLargeGatlingTurret)  
 * [IMyLargeMissileTurret](SpaceEngineers.Game.ModAPI.Ingame.IMyLargeMissileTurret)
 
+**Type Definitions:**  
+* MyObjectBuilder_LargeGatlingTurret/  
+* MyObjectBuilder_LargeGatlingTurret/AutoCannonTurret  
+* MyObjectBuilder_LargeGatlingTurret/SmallGatlingTurret
+
 #### Properties
 
 [bool UseConveyorSystem { get; }](SpaceEngineers.Game.ModAPI.Ingame.IMyLargeConveyorTurretBase.UseConveyorSystem)

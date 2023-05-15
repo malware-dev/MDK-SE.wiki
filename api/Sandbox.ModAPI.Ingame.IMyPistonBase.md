@@ -21,6 +21,10 @@ Describes piston block (PB scripting interface)
 **Inheritors:**  
 * [IMyExtendedPistonBase](Sandbox.ModAPI.Ingame.IMyExtendedPistonBase)
 
+**Type Definitions:**  
+* MyObjectBuilder_ExtendedPistonBase/LargePistonBase  
+* MyObjectBuilder_ExtendedPistonBase/SmallPistonBase
+
 #### Properties
 
 [float CurrentPosition { get; }](Sandbox.ModAPI.Ingame.IMyPistonBase.CurrentPosition)

@@ -17,6 +17,43 @@ Describes block, that has at least 1 text surface (PB scripting interface)
 * [IMyProgrammableBlock](Sandbox.ModAPI.Ingame.IMyProgrammableBlock)  
 * [IMyProjector](Sandbox.ModAPI.Ingame.IMyProjector)
 
+**Type Definitions:**  
+* MyObjectBuilder_Cockpit/BuggyCockpit  
+* MyObjectBuilder_Cockpit/CockpitOpen  
+* MyObjectBuilder_Cockpit/DBSmallBlockFighterCockpit  
+* MyObjectBuilder_Cockpit/LargeBlockBathroom  
+* MyObjectBuilder_Cockpit/LargeBlockBathroomOpen  
+* MyObjectBuilder_Cockpit/LargeBlockCockpit  
+* MyObjectBuilder_Cockpit/LargeBlockCockpitIndustrial  
+* MyObjectBuilder_Cockpit/LargeBlockCockpitSeat  
+* MyObjectBuilder_Cockpit/LargeBlockCouch  
+* MyObjectBuilder_Cockpit/LargeBlockCouchCorner  
+* MyObjectBuilder_Cockpit/LargeBlockDesk  
+* MyObjectBuilder_Cockpit/LargeBlockDeskCorner  
+* MyObjectBuilder_Cockpit/LargeBlockDeskCornerInv  
+* MyObjectBuilder_Cockpit/LargeBlockStandingCockpit  
+* MyObjectBuilder_Cockpit/LargeBlockToilet  
+* MyObjectBuilder_Cockpit/OpenCockpitLarge  
+* MyObjectBuilder_Cockpit/OpenCockpitSmall  
+* MyObjectBuilder_Cockpit/PassengerBench  
+* MyObjectBuilder_Cockpit/PassengerSeatLarge  
+* MyObjectBuilder_Cockpit/PassengerSeatSmallNew  
+* MyObjectBuilder_Cockpit/PassengerSeatSmallOffset  
+* MyObjectBuilder_Cockpit/RoverCockpit  
+* MyObjectBuilder_Cockpit/SmallBlockCockpit  
+* MyObjectBuilder_Cockpit/SmallBlockCockpitIndustrial  
+* MyObjectBuilder_Cockpit/SmallBlockStandingCockpit  
+* MyObjectBuilder_Cockpit/SpeederCockpit  
+* MyObjectBuilder_Cockpit/SpeederCockpitCompact  
+* MyObjectBuilder_CryoChamber/LargeBlockBed  
+* MyObjectBuilder_CryoChamber/LargeBlockCryoChamber  
+* MyObjectBuilder_CryoChamber/SmallBlockCryoChamber  
+* MyObjectBuilder_MyProgrammableBlock/LargeProgrammableBlock  
+* MyObjectBuilder_MyProgrammableBlock/LargeProgrammableBlockReskin  
+* MyObjectBuilder_MyProgrammableBlock/SmallProgrammableBlock  
+* MyObjectBuilder_MyProgrammableBlock/SmallProgrammableBlockReskin  
+* MyObjectBuilder_Projector/LargeBlockConsole
+
 #### Properties
 
 [int SurfaceCount { get; }](Sandbox.ModAPI.Ingame.IMyTextSurfaceProvider.SurfaceCount)

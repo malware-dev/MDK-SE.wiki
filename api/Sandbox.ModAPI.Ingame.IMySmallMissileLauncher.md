@@ -25,7 +25,11 @@ Describes missile launcher block (PB scripting interface)
 * MyObjectBuilder_SmallMissileLauncher/  
 * MyObjectBuilder_SmallMissileLauncher/LargeBlockLargeCalibreGun  
 * MyObjectBuilder_SmallMissileLauncher/LargeMissileLauncher  
-* MyObjectBuilder_SmallMissileLauncher/SmallMissileLauncherWarfare2
+* MyObjectBuilder_SmallMissileLauncher/SmallMissileLauncherWarfare2  
+* MyObjectBuilder_SmallMissileLauncherReload/LargeRailgun  
+* MyObjectBuilder_SmallMissileLauncherReload/SmallBlockMediumCalibreGun  
+* MyObjectBuilder_SmallMissileLauncherReload/SmallRailgun  
+* MyObjectBuilder_SmallMissileLauncherReload/SmallRocketLauncherReload
 
 #### Properties
 

@@ -27,6 +27,23 @@ Describes gun block (PB scripting interface)
 * [IMySmallMissileLauncher](Sandbox.ModAPI.Ingame.IMySmallMissileLauncher)  
 * [IMySmallMissileLauncherReload](Sandbox.ModAPI.Ingame.IMySmallMissileLauncherReload)
 
+**Type Definitions:**  
+* MyObjectBuilder_InteriorTurret/LargeInteriorTurret  
+* MyObjectBuilder_LargeGatlingTurret/  
+* MyObjectBuilder_LargeGatlingTurret/AutoCannonTurret  
+* MyObjectBuilder_LargeGatlingTurret/SmallGatlingTurret  
+* MyObjectBuilder_SmallGatlingGun/  
+* MyObjectBuilder_SmallGatlingGun/SmallBlockAutocannon  
+* MyObjectBuilder_SmallGatlingGun/SmallGatlingGunWarfare2  
+* MyObjectBuilder_SmallMissileLauncher/  
+* MyObjectBuilder_SmallMissileLauncher/LargeBlockLargeCalibreGun  
+* MyObjectBuilder_SmallMissileLauncher/LargeMissileLauncher  
+* MyObjectBuilder_SmallMissileLauncher/SmallMissileLauncherWarfare2  
+* MyObjectBuilder_SmallMissileLauncherReload/LargeRailgun  
+* MyObjectBuilder_SmallMissileLauncherReload/SmallBlockMediumCalibreGun  
+* MyObjectBuilder_SmallMissileLauncherReload/SmallRailgun  
+* MyObjectBuilder_SmallMissileLauncherReload/SmallRocketLauncherReload
+
 #### Properties
 
 [bool IsShooting { get; }](Sandbox.ModAPI.Ingame.IMyUserControllableGun.IsShooting)

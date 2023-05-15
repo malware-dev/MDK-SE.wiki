@@ -32,7 +32,6 @@ This index contains all types and members available to ingame scripting - with e
 
 ### Sandbox.ModAPI.Ingame
 
-[BroadcasterShortInfo](Sandbox.ModAPI.Ingame.BroadcasterShortInfo)  
 [ChargeMode](Sandbox.ModAPI.Ingame.ChargeMode)  
 [DoorStatus](Sandbox.ModAPI.Ingame.DoorStatus)  
 [FlightMode](Sandbox.ModAPI.Ingame.FlightMode)  

@@ -48,7 +48,10 @@ Describes cockpit block (PB scripting interface)
 * MyObjectBuilder_Cockpit/SmallBlockCockpitIndustrial  
 * MyObjectBuilder_Cockpit/SmallBlockStandingCockpit  
 * MyObjectBuilder_Cockpit/SpeederCockpit  
-* MyObjectBuilder_Cockpit/SpeederCockpitCompact
+* MyObjectBuilder_Cockpit/SpeederCockpitCompact  
+* MyObjectBuilder_CryoChamber/LargeBlockBed  
+* MyObjectBuilder_CryoChamber/LargeBlockCryoChamber  
+* MyObjectBuilder_CryoChamber/SmallBlockCryoChamber
 
 #### Properties
 

@@ -4371,6 +4371,10 @@ static MyStringId CreateManageBlueprints
 
 > Create/manage blueprints
 
+static MyStringId Crossplay_Disabled_Warning
+
+> Crossplay servers are disabled. Go to the Game Options menu to enable.
+
 static MyStringId CubeBuilder_CubeSizeModeChange
 
 > Press {0} again{1}to change block size.
@@ -4550,6 +4554,10 @@ static MyStringId DatapadEditScreen_ContentUsage
 static MyStringId DatapadEditScreen_Name
 
 > Datapad Name:
+
+static MyStringId DedicatedServer_Join_CrossPlayError
+
+> To be able to join a dedicated server you need to enable crossplay in Game Options
 
 static MyStringId Default_Astronaut
 
@@ -4798,6 +4806,10 @@ static MyStringId Department_Music
 static MyStringId Department_Office
 
 > Office
+
+static MyStringId Department_PlaystationPort
+
+> PlayStation®4 and PlayStation®5 Port
 
 static MyStringId Department_Programmers
 
@@ -5285,7 +5297,7 @@ static MyStringId Description_EngineerPlushie
 
 static MyStringId Description_EventController
 
-> Event Controllers trigger actions based on grid or block conditions.
+> Event Controllers trigger actions based on block or grid conditions.
 
 static MyStringId Description_ExhaustPipe
 
@@ -10963,6 +10975,10 @@ static MyStringId EmotionControll_UsableLCDs
 
 > Available LCDs
 
+static MyStringId EnableCrossplay
+
+> Enable Crossplay
+
 static MyStringId EnableDamageEffects
 
 > Enable damage effects
@@ -12157,7 +12173,7 @@ static MyStringId HintGamepadOnly01Control1
 
 static MyStringId HintGamepadOnly01Text
 
-> Did you know? {0} and {1} are modifier keys. Try holding them while performing any action in-game. And most of the times the action will do something slightly different.
+> Did you know? {0} and {1} are modifier buttons. Try holding them while performing any action in-game. And most of the times the action will do something slightly different.
 
 static MyStringId HintGamepadOnly02Control0
 
@@ -12685,7 +12701,7 @@ static MyStringId IngameHelp_Building2_Detail2_Gamepad
 
 static MyStringId IngameHelp_Building2_Detail3
 
-> Use {CONTROL:CUBE_ROTATE_ROLL_POSITIVE}, {CONTROL:CUBE_ROTATE_VERTICAL_NEGATIVE}, {CONTROL:CUBE_ROTATE_HORISONTAL_POSITIVE}, {CONTROL:CUBE_ROTATE_HORISONTAL_NEGATIVE}, {CONTROL:CUBE_ROTATE_ROLL_NEGATIVE} and {CONTROL:CUBE_ROTATE_VERTICAL_POSITIVE} keys to rotate blocks.
+> Use {CONTROL:CUBE_ROTATE_ROLL_POSITIVE}, {CONTROL:CUBE_ROTATE_VERTICAL_NEGATIVE}, {CONTROL:CUBE_ROTATE_HORISONTAL_POSITIVE}, {CONTROL:CUBE_ROTATE_HORISONTAL_NEGATIVE}, {CONTROL:CUBE_ROTATE_ROLL_NEGATIVE} and {CONTROL:CUBE_ROTATE_VERTICAL_POSITIVE} to rotate blocks.
 
 static MyStringId IngameHelp_Building2_Detail3_Gamepad
 
@@ -13109,7 +13125,7 @@ static MyStringId IngameHelp_Jetpack_Detail3
 
 static MyStringId IngameHelp_Jetpack_Detail4
 
-> Use {CONTROL:FORWARD} {CONTROL:BACKWARD} {CONTROL:STRAFE_LEFT} {CONTROL:STRAFE_RIGHT} keys to move and strafe.
+> Use {CONTROL:FORWARD} {CONTROL:BACKWARD} {CONTROL:STRAFE_LEFT} {CONTROL:STRAFE_RIGHT} to move and strafe.
 
 static MyStringId IngameHelp_Jetpack_Detail5
 
@@ -13161,7 +13177,7 @@ static MyStringId IngameHelp_Movement_Detail1
 
 static MyStringId IngameHelp_Movement_Detail2
 
-> Use {CONTROL:FORWARD} {CONTROL:BACKWARD} {CONTROL:STRAFE_LEFT} {CONTROL:STRAFE_RIGHT} keys to walk and strafe.
+> Use {CONTROL:FORWARD} {CONTROL:BACKWARD} {CONTROL:STRAFE_LEFT} {CONTROL:STRAFE_RIGHT} to walk and strafe.
 
 static MyStringId IngameHelp_Movement_Detail3
 
@@ -13361,7 +13377,7 @@ static MyStringId IngameHelp_WheeledVehicles_Detail3
 
 static MyStringId IngameHelp_WheeledVehicles_Detail4
 
-> Use {CONTROL:FORWARD}, {CONTROL:BACKWARD}, {CONTROL:STRAFE_LEFT}, {CONTROL:STRAFE_RIGHT} keys to move.
+> Use {CONTROL:FORWARD}, {CONTROL:BACKWARD}, {CONTROL:STRAFE_LEFT}, {CONTROL:STRAFE_RIGHT} to move.
 
 static MyStringId IngameHelp_WheeledVehicles_Detail5
 
@@ -15203,6 +15219,10 @@ static MyStringId OpenDlcShop
 
 > Open store
 
+static MyStringId OpenDlcShop_ps
+
+> Open PlayStation™Store
+
 static MyStringId OpenSpawnScreen
 
 > Open spawn screen
@@ -15458,6 +15478,10 @@ static MyStringId PlayerCharacterColorYellow
 static MyStringId PlayersScreen_Help_PlayersList
 
 > {CONTROL:GUI:ACCEPT} Profile {CONTROL:GUI:BUTTON_X} Trade {CONTROL:GUI:BUTTON_Y} Toggle mute
+
+static MyStringId PlayersScreen_Help_PlayersList_ProfileDisabled
+
+> {CONTROL:GUI:BUTTON_X} Trade {CONTROL:GUI:BUTTON_Y} Toggle mute
 
 static MyStringId PlayersScreen_Help_Screen
 
@@ -18335,6 +18359,10 @@ static MyStringId ScreenModIoConsent_ConsentTextPart2
 
 > • {0} User ID • Display name • Avatar
 
+static MyStringId ScreenModIoConsent_ConsentTextPart2_ps
+
+> • Sign-in ID • Display name • Avatar
+
 static MyStringId ScreenModIoConsent_ConsentTextPart3
 
 > You agree that your display name, avatar and content will be shared through the mod.io API and website which may be publicly accessible. You can manage your mod.io account and opt out any time via mod.io.
@@ -18457,7 +18485,7 @@ static MyStringId ScreenSteamAndModIoConsent_ConsentTextPart1
 
 static MyStringId ScreenSteamAndModIoConsent_ConsentTextPart2
 
-> • {0} User ID • Display name • Avatar
+> • {0} User online ID • Display name • Avatar
 
 static MyStringId ScreenSteamAndModIoConsent_ConsentTextPart3
 
@@ -21307,6 +21335,10 @@ static MyStringId ToolTipOptionsGame_BuildingMode
 
 > Select default block-placement mode (Affects only building in creative)
 
+static MyStringId ToolTipOptionsGame_Crossplay
+
+> Allows games not created on PlayStation®4 console and PlayStation®5 console
+
 static MyStringId ToolTipOptionsGame_GDPRConsent
 
 > By checking this you agree to our privacy policy according to GDPR. You can change your mind at any time.
@@ -21837,7 +21869,7 @@ static MyStringId ToolTipWorldSettingsEnableCopyPaste
 
 static MyStringId ToolTipWorldSettingsEnableGamepadAimAssist
 
-> Enables aim assist for gamepad controllers.
+> Enables aim assist for controllers.
 
 static MyStringId ToolTipWorldSettingsEnableSpaceSuitRespawn
 
@@ -22319,6 +22351,10 @@ static MyStringId WelcomeScreen_Text3
 
 > If you experience any issues, please do not hesitate to visit the support site or our Discord server where there are developers and many experienced players available to assist you! If you're interested in seeing some of the potential of Space Engineers, be sure to visit the {0} Community Hub. We look forward to seeing your creations and screenshots on there in the future. Good luck engineering your dreams!
 
+static MyStringId WelcomeScreen_Text3_console
+
+> If you experience any issues, please do not hesitate to visit the support site or our Discord server where there are developers and many experienced players available to assist you! Good luck engineering your dreams!
+
 static MyStringId WelderPrimaryActionBuild
 
 > Press {0} to weld target
@@ -22758,6 +22794,10 @@ static MyStringId WorldSettings_EnvironmentHostilityNormal
 static MyStringId WorldSettings_EnvironmentHostilitySafe
 
 > Safe
+
+static MyStringId WorldSettings_Error_MustSignIn
+
+> To be able to change online mode you need to sign-in
 
 static MyStringId WorldSettings_Error_NameExists
 

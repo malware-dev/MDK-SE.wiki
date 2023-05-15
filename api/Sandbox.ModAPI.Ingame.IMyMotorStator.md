@@ -22,6 +22,14 @@ Describes motor stator block (PB scripting interface)
 **Inheritors:**  
 * [IMyMotorAdvancedStator](Sandbox.ModAPI.Ingame.IMyMotorAdvancedStator)
 
+**Type Definitions:**  
+* MyObjectBuilder_MotorAdvancedStator/LargeAdvancedStator  
+* MyObjectBuilder_MotorAdvancedStator/LargeHinge  
+* MyObjectBuilder_MotorAdvancedStator/MediumHinge  
+* MyObjectBuilder_MotorAdvancedStator/SmallAdvancedStator  
+* MyObjectBuilder_MotorAdvancedStator/SmallAdvancedStatorSmall  
+* MyObjectBuilder_MotorAdvancedStator/SmallHinge
+
 #### Properties
 
 [float Angle { get; }](Sandbox.ModAPI.Ingame.IMyMotorStator.Angle)

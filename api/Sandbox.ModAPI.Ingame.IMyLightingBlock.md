@@ -21,6 +21,26 @@ Describes lighting block (PB scripting interface)
 * [IMyInteriorLight](SpaceEngineers.Game.ModAPI.Ingame.IMyInteriorLight)  
 * [IMyReflectorLight](Sandbox.ModAPI.Ingame.IMyReflectorLight)
 
+**Type Definitions:**  
+* MyObjectBuilder_InteriorLight/AirDuctLight  
+* MyObjectBuilder_InteriorLight/LargeBlockInsetLight  
+* MyObjectBuilder_InteriorLight/LargeBlockLight_1corner  
+* MyObjectBuilder_InteriorLight/LargeBlockLight_2corner  
+* MyObjectBuilder_InteriorLight/LargeLightPanel  
+* MyObjectBuilder_InteriorLight/OffsetLight  
+* MyObjectBuilder_InteriorLight/PassageSciFiLight  
+* MyObjectBuilder_InteriorLight/SmallBlockInsetLight  
+* MyObjectBuilder_InteriorLight/SmallBlockLight_1corner  
+* MyObjectBuilder_InteriorLight/SmallBlockLight_2corner  
+* MyObjectBuilder_InteriorLight/SmallBlockSmallLight  
+* MyObjectBuilder_InteriorLight/SmallLight  
+* MyObjectBuilder_InteriorLight/SmallLightPanel  
+* MyObjectBuilder_ReflectorLight/LargeBlockFrontLight  
+* MyObjectBuilder_ReflectorLight/OffsetSpotlight  
+* MyObjectBuilder_ReflectorLight/RotatingLightLarge  
+* MyObjectBuilder_ReflectorLight/RotatingLightSmall  
+* MyObjectBuilder_ReflectorLight/SmallBlockFrontLight
+
 #### Properties
 
 [float BlinkIntervalSeconds { get; set; }](Sandbox.ModAPI.Ingame.IMyLightingBlock.BlinkIntervalSeconds)

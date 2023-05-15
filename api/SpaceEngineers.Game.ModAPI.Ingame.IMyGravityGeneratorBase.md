@@ -19,6 +19,10 @@ public interface IMyGravityGeneratorBase: IMyFunctionalBlock, IMyTerminalBlock, 
 * [IMyGravityGenerator](SpaceEngineers.Game.ModAPI.Ingame.IMyGravityGenerator)  
 * [IMyGravityGeneratorSphere](SpaceEngineers.Game.ModAPI.Ingame.IMyGravityGeneratorSphere)
 
+**Type Definitions:**  
+* MyObjectBuilder_GravityGenerator/  
+* MyObjectBuilder_GravityGeneratorSphere/
+
 #### Properties
 
 [float GravityAcceleration { get; set; }](SpaceEngineers.Game.ModAPI.Ingame.IMyGravityGeneratorBase.GravityAcceleration)

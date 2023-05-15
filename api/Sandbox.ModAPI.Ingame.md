@@ -2,7 +2,6 @@
 
 # Sandbox.ModAPI.Ingame
 
-**[BroadcasterShortInfo](Sandbox.ModAPI.Ingame.BroadcasterShortInfo)**  
 **[ChargeMode](Sandbox.ModAPI.Ingame.ChargeMode)**  
 **[DoorStatus](Sandbox.ModAPI.Ingame.DoorStatus)**  
 **[FlightMode](Sandbox.ModAPI.Ingame.FlightMode)**  

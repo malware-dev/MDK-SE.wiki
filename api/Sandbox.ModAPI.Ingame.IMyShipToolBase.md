@@ -22,6 +22,14 @@ Describes ship tool block (drill/grinder/welder) (PB scripting interface)
 * [IMyShipGrinder](Sandbox.ModAPI.Ingame.IMyShipGrinder)  
 * [IMyShipWelder](Sandbox.ModAPI.Ingame.IMyShipWelder)
 
+**Type Definitions:**  
+* MyObjectBuilder_Drill/LargeBlockDrill  
+* MyObjectBuilder_Drill/SmallBlockDrill  
+* MyObjectBuilder_ShipGrinder/LargeShipGrinder  
+* MyObjectBuilder_ShipGrinder/SmallShipGrinder  
+* MyObjectBuilder_ShipWelder/LargeShipWelder  
+* MyObjectBuilder_ShipWelder/SmallShipWelder
+
 #### Properties
 
 [bool IsActivated { get; }](Sandbox.ModAPI.Ingame.IMyShipToolBase.IsActivated)

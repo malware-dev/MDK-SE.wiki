@@ -14,6 +14,27 @@ Describes one of block LCDs where you can write text or draw things (PB scriptin
 **Inheritors:**  
 * [IMyTextPanel](Sandbox.ModAPI.Ingame.IMyTextPanel)
 
+**Type Definitions:**  
+* MyObjectBuilder_TextPanel/LargeBlockCorner_LCD_1  
+* MyObjectBuilder_TextPanel/LargeBlockCorner_LCD_2  
+* MyObjectBuilder_TextPanel/LargeBlockCorner_LCD_Flat_1  
+* MyObjectBuilder_TextPanel/LargeBlockCorner_LCD_Flat_2  
+* MyObjectBuilder_TextPanel/LargeLCDPanel  
+* MyObjectBuilder_TextPanel/LargeLCDPanel3x3  
+* MyObjectBuilder_TextPanel/LargeLCDPanel5x3  
+* MyObjectBuilder_TextPanel/LargeLCDPanel5x5  
+* MyObjectBuilder_TextPanel/LargeLCDPanelWide  
+* MyObjectBuilder_TextPanel/LargeTextPanel  
+* MyObjectBuilder_TextPanel/SmallBlockCorner_LCD_1  
+* MyObjectBuilder_TextPanel/SmallBlockCorner_LCD_2  
+* MyObjectBuilder_TextPanel/SmallBlockCorner_LCD_Flat_1  
+* MyObjectBuilder_TextPanel/SmallBlockCorner_LCD_Flat_2  
+* MyObjectBuilder_TextPanel/SmallLCDPanel  
+* MyObjectBuilder_TextPanel/SmallLCDPanelWide  
+* MyObjectBuilder_TextPanel/SmallTextPanel  
+* MyObjectBuilder_TextPanel/TransparentLCDLarge  
+* MyObjectBuilder_TextPanel/TransparentLCDSmall
+
 #### Properties
 
 [TextAlignment Alignment { get; set; }](Sandbox.ModAPI.Ingame.IMyTextSurface.Alignment)

@@ -24,6 +24,12 @@ Describes turret block (PB scripting interface)
 * [IMyLargeInteriorTurret](SpaceEngineers.Game.ModAPI.Ingame.IMyLargeInteriorTurret)  
 * [IMyLargeMissileTurret](SpaceEngineers.Game.ModAPI.Ingame.IMyLargeMissileTurret)
 
+**Type Definitions:**  
+* MyObjectBuilder_InteriorTurret/LargeInteriorTurret  
+* MyObjectBuilder_LargeGatlingTurret/  
+* MyObjectBuilder_LargeGatlingTurret/AutoCannonTurret  
+* MyObjectBuilder_LargeGatlingTurret/SmallGatlingTurret
+
 #### Properties
 
 [bool AIEnabled { get; }](Sandbox.ModAPI.Ingame.IMyLargeTurretBase.AIEnabled)

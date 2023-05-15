@@ -287,10 +287,6 @@ Describes defensive combat block interface
 
 > Starts flee mechanic
 
-[void GetBroadcasters(List&lt;BroadcasterShortInfo&gt; broadcasters)](Sandbox.ModAPI.Ingame.IMyDefensiveCombatBlock.GetBroadcasters)
-
-> Get list of visible broadcasters
-
 [void GetActions(List&lt;ITerminalAction&gt; resultList, Func&lt;ITerminalAction, bool&gt; collect = null)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.GetActions)
 
 > Get all terminal actions available for block  

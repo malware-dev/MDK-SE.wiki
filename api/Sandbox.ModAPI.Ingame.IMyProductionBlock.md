@@ -21,6 +21,14 @@ Describes production block (assembler/refinery/survival kit) (PB scripting inter
 * [IMyAssembler](Sandbox.ModAPI.Ingame.IMyAssembler)  
 * [IMyRefinery](Sandbox.ModAPI.Ingame.IMyRefinery)
 
+**Type Definitions:**  
+* MyObjectBuilder_Assembler/BasicAssembler  
+* MyObjectBuilder_Assembler/LargeAssembler  
+* MyObjectBuilder_Assembler/LargeAssemblerIndustrial  
+* MyObjectBuilder_Refinery/Blast Furnace  
+* MyObjectBuilder_Refinery/LargeRefinery  
+* MyObjectBuilder_Refinery/LargeRefineryIndustrial
+
 #### Properties
 
 [IMyInventory InputInventory { get; }](Sandbox.ModAPI.Ingame.IMyProductionBlock.InputInventory)

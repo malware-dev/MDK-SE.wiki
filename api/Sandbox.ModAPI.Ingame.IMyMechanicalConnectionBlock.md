@@ -25,6 +25,48 @@ Describes blocks linked with [VRage.Game.ModAPI.GridLinkTypeEnum.Mechanical](htt
 * [IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension)  
 * [IMyPistonBase](Sandbox.ModAPI.Ingame.IMyPistonBase)
 
+**Type Definitions:**  
+* MyObjectBuilder_ExtendedPistonBase/LargePistonBase  
+* MyObjectBuilder_ExtendedPistonBase/SmallPistonBase  
+* MyObjectBuilder_MotorAdvancedStator/LargeAdvancedStator  
+* MyObjectBuilder_MotorAdvancedStator/LargeHinge  
+* MyObjectBuilder_MotorAdvancedStator/MediumHinge  
+* MyObjectBuilder_MotorAdvancedStator/SmallAdvancedStator  
+* MyObjectBuilder_MotorAdvancedStator/SmallAdvancedStatorSmall  
+* MyObjectBuilder_MotorAdvancedStator/SmallHinge  
+* MyObjectBuilder_MotorSuspension/OffroadSmallSuspension1x1  
+* MyObjectBuilder_MotorSuspension/OffroadSmallSuspension1x1mirrored  
+* MyObjectBuilder_MotorSuspension/OffroadSmallSuspension2x2  
+* MyObjectBuilder_MotorSuspension/OffroadSmallSuspension2x2Mirrored  
+* MyObjectBuilder_MotorSuspension/OffroadSmallSuspension3x3  
+* MyObjectBuilder_MotorSuspension/OffroadSmallSuspension3x3mirrored  
+* MyObjectBuilder_MotorSuspension/OffroadSmallSuspension5x5  
+* MyObjectBuilder_MotorSuspension/OffroadSmallSuspension5x5mirrored  
+* MyObjectBuilder_MotorSuspension/OffroadSuspension1x1  
+* MyObjectBuilder_MotorSuspension/OffroadSuspension1x1mirrored  
+* MyObjectBuilder_MotorSuspension/OffroadSuspension2x2  
+* MyObjectBuilder_MotorSuspension/OffroadSuspension2x2Mirrored  
+* MyObjectBuilder_MotorSuspension/OffroadSuspension3x3  
+* MyObjectBuilder_MotorSuspension/OffroadSuspension3x3mirrored  
+* MyObjectBuilder_MotorSuspension/OffroadSuspension5x5  
+* MyObjectBuilder_MotorSuspension/OffroadSuspension5x5mirrored  
+* MyObjectBuilder_MotorSuspension/SmallSuspension1x1  
+* MyObjectBuilder_MotorSuspension/SmallSuspension1x1mirrored  
+* MyObjectBuilder_MotorSuspension/SmallSuspension2x2  
+* MyObjectBuilder_MotorSuspension/SmallSuspension2x2Mirrored  
+* MyObjectBuilder_MotorSuspension/SmallSuspension3x3  
+* MyObjectBuilder_MotorSuspension/SmallSuspension3x3mirrored  
+* MyObjectBuilder_MotorSuspension/SmallSuspension5x5  
+* MyObjectBuilder_MotorSuspension/SmallSuspension5x5mirrored  
+* MyObjectBuilder_MotorSuspension/Suspension1x1  
+* MyObjectBuilder_MotorSuspension/Suspension1x1mirrored  
+* MyObjectBuilder_MotorSuspension/Suspension2x2  
+* MyObjectBuilder_MotorSuspension/Suspension2x2Mirrored  
+* MyObjectBuilder_MotorSuspension/Suspension3x3  
+* MyObjectBuilder_MotorSuspension/Suspension3x3mirrored  
+* MyObjectBuilder_MotorSuspension/Suspension5x5  
+* MyObjectBuilder_MotorSuspension/Suspension5x5mirrored
+
 #### Properties
 
 [bool IsAttached { get; }](Sandbox.ModAPI.Ingame.IMyMechanicalConnectionBlock.IsAttached)
