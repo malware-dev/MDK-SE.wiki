@@ -79,6 +79,10 @@ Dynamic aabb tree implementation as a prunning structure
 
 > 
 
+[void GetAproximateClustersForAabbDebug(ref BoundingBoxD bbox, double minSize, List&lt;BoundingBoxD&gt; boundList, List&lt;MyTuple&lt;bool, int, object&gt;&gt; nodeList)](VRageMath.MyDynamicAABBTreeD.GetAproximateClustersForAabbDebug)
+
+> 
+
 [void GetChildren(int proxyId, out int left, out int right)](VRageMath.MyDynamicAABBTreeD.GetChildren)
 
 > 

@@ -22,6 +22,10 @@ Describes cryo chamber block (PB scripting interface)
 **Type Definitions:**  
 * MyObjectBuilder_CryoChamber/LargeBlockBed  
 * MyObjectBuilder_CryoChamber/LargeBlockCryoChamber  
+* MyObjectBuilder_CryoChamber/LargeBlockCryoRoom  
+* MyObjectBuilder_CryoChamber/LargeBlockHalfBed  
+* MyObjectBuilder_CryoChamber/LargeBlockHalfBedOffset  
+* MyObjectBuilder_CryoChamber/LargeBlockInsetBed  
 * MyObjectBuilder_CryoChamber/SmallBlockCryoChamber
 
 #### Properties
@@ -50,7 +54,7 @@ Describes cryo chamber block (PB scripting interface)
 >   
 > _Inherited from [IMyEntity](VRage.Game.ModAPI.Ingame.IMyEntity)_
 
-[MyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
+[IMyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
 
 > Gets blocks component logic container  
 >   

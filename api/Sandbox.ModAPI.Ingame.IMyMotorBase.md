@@ -30,6 +30,22 @@ Describes base class for motor, advanced rotor and motor suspension block (PB sc
 * MyObjectBuilder_MotorAdvancedStator/SmallAdvancedStator  
 * MyObjectBuilder_MotorAdvancedStator/SmallAdvancedStatorSmall  
 * MyObjectBuilder_MotorAdvancedStator/SmallHinge  
+* MyObjectBuilder_MotorSuspension/OffroadShortSuspension1x1  
+* MyObjectBuilder_MotorSuspension/OffroadShortSuspension1x1mirrored  
+* MyObjectBuilder_MotorSuspension/OffroadShortSuspension2x2  
+* MyObjectBuilder_MotorSuspension/OffroadShortSuspension2x2Mirrored  
+* MyObjectBuilder_MotorSuspension/OffroadShortSuspension3x3  
+* MyObjectBuilder_MotorSuspension/OffroadShortSuspension3x3mirrored  
+* MyObjectBuilder_MotorSuspension/OffroadShortSuspension5x5  
+* MyObjectBuilder_MotorSuspension/OffroadShortSuspension5x5mirrored  
+* MyObjectBuilder_MotorSuspension/OffroadSmallShortSuspension1x1  
+* MyObjectBuilder_MotorSuspension/OffroadSmallShortSuspension1x1mirrored  
+* MyObjectBuilder_MotorSuspension/OffroadSmallShortSuspension2x2  
+* MyObjectBuilder_MotorSuspension/OffroadSmallShortSuspension2x2Mirrored  
+* MyObjectBuilder_MotorSuspension/OffroadSmallShortSuspension3x3  
+* MyObjectBuilder_MotorSuspension/OffroadSmallShortSuspension3x3mirrored  
+* MyObjectBuilder_MotorSuspension/OffroadSmallShortSuspension5x5  
+* MyObjectBuilder_MotorSuspension/OffroadSmallShortSuspension5x5mirrored  
 * MyObjectBuilder_MotorSuspension/OffroadSmallSuspension1x1  
 * MyObjectBuilder_MotorSuspension/OffroadSmallSuspension1x1mirrored  
 * MyObjectBuilder_MotorSuspension/OffroadSmallSuspension2x2  
@@ -46,6 +62,22 @@ Describes base class for motor, advanced rotor and motor suspension block (PB sc
 * MyObjectBuilder_MotorSuspension/OffroadSuspension3x3mirrored  
 * MyObjectBuilder_MotorSuspension/OffroadSuspension5x5  
 * MyObjectBuilder_MotorSuspension/OffroadSuspension5x5mirrored  
+* MyObjectBuilder_MotorSuspension/ShortSuspension1x1  
+* MyObjectBuilder_MotorSuspension/ShortSuspension1x1mirrored  
+* MyObjectBuilder_MotorSuspension/ShortSuspension2x2  
+* MyObjectBuilder_MotorSuspension/ShortSuspension2x2Mirrored  
+* MyObjectBuilder_MotorSuspension/ShortSuspension3x3  
+* MyObjectBuilder_MotorSuspension/ShortSuspension3x3mirrored  
+* MyObjectBuilder_MotorSuspension/ShortSuspension5x5  
+* MyObjectBuilder_MotorSuspension/ShortSuspension5x5mirrored  
+* MyObjectBuilder_MotorSuspension/SmallShortSuspension1x1  
+* MyObjectBuilder_MotorSuspension/SmallShortSuspension1x1mirrored  
+* MyObjectBuilder_MotorSuspension/SmallShortSuspension2x2  
+* MyObjectBuilder_MotorSuspension/SmallShortSuspension2x2Mirrored  
+* MyObjectBuilder_MotorSuspension/SmallShortSuspension3x3  
+* MyObjectBuilder_MotorSuspension/SmallShortSuspension3x3mirrored  
+* MyObjectBuilder_MotorSuspension/SmallShortSuspension5x5  
+* MyObjectBuilder_MotorSuspension/SmallShortSuspension5x5mirrored  
 * MyObjectBuilder_MotorSuspension/SmallSuspension1x1  
 * MyObjectBuilder_MotorSuspension/SmallSuspension1x1mirrored  
 * MyObjectBuilder_MotorSuspension/SmallSuspension2x2  
@@ -77,7 +109,7 @@ Describes base class for motor, advanced rotor and motor suspension block (PB sc
 >   
 > _Inherited from [IMyEntity](VRage.Game.ModAPI.Ingame.IMyEntity)_
 
-[MyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
+[IMyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
 
 > Gets blocks component logic container  
 >   

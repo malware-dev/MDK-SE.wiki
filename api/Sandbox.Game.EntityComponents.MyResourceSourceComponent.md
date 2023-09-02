@@ -3,13 +3,17 @@
 #### MyResourceSourceComponent Class
 
 ```csharp
-public class MyResourceSourceComponent: MyResourceSourceComponentBase
+public class MyResourceSourceComponent: MyResourceSourceComponentBase, IMyComponentBase, IMyEntityComponentBase
 ```
 
 **Namespace:** [Sandbox.Game.EntityComponents](Sandbox.Game.EntityComponents)  
 **Assembly:** Sandbox.Game.dll
 
 **Inheritance:**   MyEntityComponentBase <sub>prohibited</sub> ˃ [MyResourceSourceComponentBase](VRage.Game.Components.MyResourceSourceComponentBase)
+
+**Implements:**  
+* IMyComponentBase <sub>prohibited</sub>  
+* IMyEntityComponentBase <sub>prohibited</sub>
 
 #### Methods
 

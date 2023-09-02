@@ -17,7 +17,13 @@ public interface IMySolarPanel: IMyPowerProducer, IMyFunctionalBlock, IMyTermina
 * [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)
 
 **Type Definitions:**  
+* MyObjectBuilder_SolarPanel/LargeBlockColorableSolarPanel  
+* MyObjectBuilder_SolarPanel/LargeBlockColorableSolarPanelCorner  
+* MyObjectBuilder_SolarPanel/LargeBlockColorableSolarPanelCornerInverted  
 * MyObjectBuilder_SolarPanel/LargeBlockSolarPanel  
+* MyObjectBuilder_SolarPanel/SmallBlockColorableSolarPanel  
+* MyObjectBuilder_SolarPanel/SmallBlockColorableSolarPanelCorner  
+* MyObjectBuilder_SolarPanel/SmallBlockColorableSolarPanelCornerInverted  
 * MyObjectBuilder_SolarPanel/SmallBlockSolarPanel
 
 #### Properties
@@ -34,7 +40,7 @@ public interface IMySolarPanel: IMyPowerProducer, IMyFunctionalBlock, IMyTermina
 >   
 > _Inherited from [IMyEntity](VRage.Game.ModAPI.Ingame.IMyEntity)_
 
-[MyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
+[IMyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
 
 > Gets blocks component logic container  
 >   

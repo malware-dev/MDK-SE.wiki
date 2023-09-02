@@ -23,6 +23,8 @@ Describes lighting block (PB scripting interface)
 
 **Type Definitions:**  
 * MyObjectBuilder_InteriorLight/AirDuctLight  
+* MyObjectBuilder_InteriorLight/LargeBlockInsetAquarium  
+* MyObjectBuilder_InteriorLight/LargeBlockInsetKitchen  
 * MyObjectBuilder_InteriorLight/LargeBlockInsetLight  
 * MyObjectBuilder_InteriorLight/LargeBlockLight_1corner  
 * MyObjectBuilder_InteriorLight/LargeBlockLight_2corner  
@@ -83,7 +85,7 @@ Describes lighting block (PB scripting interface)
 >   
 > _Inherited from [IMyEntity](VRage.Game.ModAPI.Ingame.IMyEntity)_
 
-[MyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
+[IMyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
 
 > Gets blocks component logic container  
 >   

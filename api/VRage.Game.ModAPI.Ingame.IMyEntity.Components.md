@@ -3,12 +3,12 @@
 ### Summary
 
 ```csharp
-public MyEntityComponentContainer Components { get; }
+public IMyEntityComponentContainer Components { get; }
 ```
 
 Gets blocks component logic container
 
 ### Returns
 
-MyEntityComponentContainer <sub>prohibited</sub>
+IMyEntityComponentContainer <sub>prohibited</sub>
 

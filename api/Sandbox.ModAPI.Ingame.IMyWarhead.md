@@ -17,7 +17,9 @@ Describes Warhead block (PB scripting interface)
 * [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)
 
 **Type Definitions:**  
+* MyObjectBuilder_Warhead/LargeExplosiveBarrel  
 * MyObjectBuilder_Warhead/LargeWarhead  
+* MyObjectBuilder_Warhead/SmallExplosiveBarrel  
 * MyObjectBuilder_Warhead/SmallWarhead
 
 #### Properties
@@ -46,7 +48,7 @@ Describes Warhead block (PB scripting interface)
 >   
 > _Inherited from [IMyEntity](VRage.Game.ModAPI.Ingame.IMyEntity)_
 
-[MyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
+[IMyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
 
 > Gets blocks component logic container  
 >   

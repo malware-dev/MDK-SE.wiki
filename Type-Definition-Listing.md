@@ -153,6 +153,10 @@
 <a name="blocks-Barred%20Window%20Slope">**Barred Window Slope**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/BarredWindowSlope`  
   
+<a name="blocks-Barrel">**Barrel**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeBarrel`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallBarrel`  
+  
 <a name="blocks-Basic%20Assembler">**Basic Assembler**</a> ([IMyAssembler](Sandbox.ModAPI.Ingame.IMyAssembler))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Assembler/BasicAssembler`  
   
@@ -245,9 +249,19 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_ButtonPanel/ButtonPanelLarge`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_ButtonPanel/ButtonPanelSmall`  
   
+<a name="blocks-Button%20Panel%20Pedestal">**Button Panel Pedestal**</a> ([IMyButtonPanel](SpaceEngineers.Game.ModAPI.Ingame.IMyButtonPanel))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_ButtonPanel/LargeButtonPanelPedestal`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_ButtonPanel/SmallButtonPanelPedestal`  
+  
+<a name="blocks-Cab%20Cockpit">**Cab Cockpit**</a> ([IMyCockpit](Sandbox.ModAPI.Ingame.IMyCockpit))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_Cockpit/SmallBlockCapCockpit`  
+  
 <a name="blocks-Camera">**Camera**</a> ([IMyCameraBlock](Sandbox.ModAPI.Ingame.IMyCameraBlock))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CameraBlock/LargeCameraBlock`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CameraBlock/SmallCameraBlock`  
+  
+<a name="blocks-Cargo%20Crate">**Cargo Crate**</a> ([IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_TerminalBlock/LargeCrate`  
   
 <a name="blocks-Chairless%20Desk">**Chairless Desk**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeBlockDeskChairless`  
@@ -270,6 +284,18 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeSymbolColon`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallSymbolColon`  
   
+<a name="blocks-Colorable%20Solar%20Panel">**Colorable Solar Panel**</a> ([IMySolarPanel](SpaceEngineers.Game.ModAPI.Ingame.IMySolarPanel))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_SolarPanel/LargeBlockColorableSolarPanel`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_SolarPanel/SmallBlockColorableSolarPanel`  
+  
+<a name="blocks-Colorable%20Solar%20Panel%20Slope%20Left">**Colorable Solar Panel Slope Left**</a> ([IMySolarPanel](SpaceEngineers.Game.ModAPI.Ingame.IMySolarPanel))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_SolarPanel/LargeBlockColorableSolarPanelCorner`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_SolarPanel/SmallBlockColorableSolarPanelCorner`  
+  
+<a name="blocks-Colorable%20Solar%20Panel%20Slope%20Right">**Colorable Solar Panel Slope Right**</a> ([IMySolarPanel](SpaceEngineers.Game.ModAPI.Ingame.IMySolarPanel))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_SolarPanel/LargeBlockColorableSolarPanelCornerInverted`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_SolarPanel/SmallBlockColorableSolarPanelCornerInverted`  
+  
 <a name="blocks-Connector">**Connector**</a> ([IMyShipConnector](Sandbox.ModAPI.Ingame.IMyShipConnector))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_ShipConnector/Connector`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_ShipConnector/ConnectorMedium`  
@@ -283,6 +309,10 @@
 <a name="blocks-Control%20Panel">**Control Panel**</a> ([IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_TerminalBlock/ControlPanel`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_TerminalBlock/SmallControlPanel`  
+  
+<a name="blocks-Control%20Panel%20Pedestal">**Control Panel Pedestal**</a> ([IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_TerminalBlock/LargeControlPanelPedestal`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_TerminalBlock/SmallControlPanelPedestal`  
   
 <a name="blocks-Control%20Seat">**Control Seat**</a> ([IMyCockpit](Sandbox.ModAPI.Ingame.IMyCockpit))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Cockpit/OpenCockpitLarge`  
@@ -369,6 +399,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_InteriorLight/LargeBlockLight_2corner`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_InteriorLight/SmallBlockLight_2corner`  
   
+<a name="blocks-Corner%20Medical%20Room">**Corner Medical Room**</a> ([IMyMedicalRoom](SpaceEngineers.Game.ModAPI.Ingame.IMyMedicalRoom))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MedicalRoom/LargeMedicalRoomReskin`  
+  
 <a name="blocks-Couch">**Couch**</a> ([IMyCockpit](Sandbox.ModAPI.Ingame.IMyCockpit))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Cockpit/LargeBlockCouch`  
   
@@ -382,6 +415,10 @@
 <a name="blocks-Curved%20Conveyor%20Tube">**Curved Conveyor Tube**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_ConveyorConnector/ConveyorTubeCurved`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_ConveyorConnector/ConveyorTubeCurvedMedium`  
+  
+<a name="blocks-Curved%20LCD%20Panel">**Curved LCD Panel**</a> ([IMyTextPanel](Sandbox.ModAPI.Ingame.IMyTextPanel))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_TextPanel/LargeCurvedLCDPanel`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_TextPanel/SmallCurvedLCDPanel`  
   
 <a name="blocks-Custom%20Turret%20Controller">**Custom Turret Controller**</a> ([IMyTurretControlBlock](SpaceEngineers.Game.ModAPI.Ingame.IMyTurretControlBlock))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_TurretControlBlock/LargeTurretControlBlock`  
@@ -462,6 +499,10 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_ExhaustBlock/LargeExhaustPipe`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_ExhaustBlock/SmallExhaustPipe`  
   
+<a name="blocks-Explosive%20Barrel">**Explosive Barrel**</a> ([IMyWarhead](Sandbox.ModAPI.Ingame.IMyWarhead))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Warhead/LargeExplosiveBarrel`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_Warhead/SmallExplosiveBarrel`  
+  
 <a name="blocks-Fighter%20Cockpit">**Fighter Cockpit**</a> ([IMyCockpit](Sandbox.ModAPI.Ingame.IMyCockpit))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_Cockpit/DBSmallBlockFighterCockpit`  
   
@@ -470,6 +511,14 @@
   
 <a name="blocks-Fire%20Cover%20Corner">**Fire Cover Corner**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/FireCoverCorner`  
+  
+<a name="blocks-Flat%20Atmospheric%20Thruster">**Flat Atmospheric Thruster**</a> ([IMyThrust](Sandbox.ModAPI.Ingame.IMyThrust))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Thrust/LargeBlockSmallFlatAtmosphericThrust`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_Thrust/SmallBlockSmallFlatAtmosphericThrust`  
+  
+<a name="blocks-Flat%20Atmospheric%20Thruster%20D%20Shape">**Flat Atmospheric Thruster D Shape**</a> ([IMyThrust](Sandbox.ModAPI.Ingame.IMyThrust))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Thrust/LargeBlockSmallFlatAtmosphericThrustDShape`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_Thrust/SmallBlockSmallFlatAtmosphericThrustDShape`  
   
 <a name="blocks-Flight%20Seat">**Flight Seat**</a> ([IMyCockpit](Sandbox.ModAPI.Ingame.IMyCockpit))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Cockpit/CockpitOpen`  
@@ -534,6 +583,12 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Gyro/LargeBlockGyro`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_Gyro/SmallBlockGyro`  
   
+<a name="blocks-Half%20Bed">**Half Bed**</a> ([IMyCryoChamber](Sandbox.ModAPI.Ingame.IMyCryoChamber))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CryoChamber/LargeBlockHalfBed`  
+  
+<a name="blocks-Half%20Bed%20Open">**Half Bed Open**</a> ([IMyCryoChamber](Sandbox.ModAPI.Ingame.IMyCryoChamber))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CryoChamber/LargeBlockHalfBedOffset`  
+  
 <a name="blocks-Half%20Cover%20Wall">**Half Cover Wall**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeCoverWallHalf`  
   
@@ -559,6 +614,10 @@
 <a name="blocks-Half%20Light%20Armor%20Block">**Half Light Armor Block**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeHalfArmorBlock`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/HalfArmorBlock`  
+  
+<a name="blocks-Half%20Scaffold%20Block">**Half Scaffold Block**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/TrussHalf`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/TrussHalfSmall`  
   
 <a name="blocks-Half%20Sliding%20Hatch%20Door">**Half Sliding Hatch Door**</a> ([IMyDoor](Sandbox.ModAPI.Ingame.IMyDoor))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Door/SlidingHatchDoorHalf`  
@@ -725,6 +784,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeArmorHalfSlopedPanelHeavy`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallArmorHalfSlopedPanelHeavy`  
   
+<a name="blocks-Heavy%20Armor%20Panel%20Round">**Heavy Armor Panel Round**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeRoundArmorPanelHeavy`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallRoundArmorPanelHeavy`  
+  
+<a name="blocks-Heavy%20Armor%20Panel%20Round%20Corner">**Heavy Armor Panel Round Corner**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeRoundArmorPanelCornerHeavy`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallRoundArmorPanelCornerHeavy`  
+  
 <a name="blocks-Heavy%20Armor%20Panel%20Side">**Heavy Armor Panel Side**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeArmorSlopedSidePanelHeavy`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallArmorSlopedSidePanelHeavy`  
@@ -827,6 +894,10 @@
 <a name="blocks-Hinge%20Part%203x3">**Hinge Part 3x3**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorAdvancedRotor/MediumHingeHead`  
   
+<a name="blocks-Holo%20LCD">**Holo LCD**</a> ([IMyTextPanel](Sandbox.ModAPI.Ingame.IMyTextPanel))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_TextPanel/HoloLCDLarge`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_TextPanel/HoloLCDSmall`  
+  
 <a name="blocks-Hydrogen%20Engine">**Hydrogen Engine**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_HydrogenEngine/LargeHydrogenEngine`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_HydrogenEngine/SmallHydrogenEngine`  
@@ -866,6 +937,34 @@
   
 <a name="blocks-Industrial%20Refinery">**Industrial Refinery**</a> ([IMyRefinery](Sandbox.ModAPI.Ingame.IMyRefinery))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Refinery/LargeRefineryIndustrial`  
+  
+<a name="blocks-Inset%20Aquarium">**Inset Aquarium**</a> ([IMyInteriorLight](SpaceEngineers.Game.ModAPI.Ingame.IMyInteriorLight))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_InteriorLight/LargeBlockInsetAquarium`  
+  
+<a name="blocks-Inset%20Bed">**Inset Bed**</a> ([IMyCryoChamber](Sandbox.ModAPI.Ingame.IMyCryoChamber))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CryoChamber/LargeBlockInsetBed`  
+  
+<a name="blocks-Inset%20Bookshelf">**Inset Bookshelf**</a> ([IMyCargoContainer](Sandbox.ModAPI.Ingame.IMyCargoContainer))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CargoContainer/LargeBlockInsetBookshelf`  
+  
+<a name="blocks-Inset%20Button%20Panel">**Inset Button Panel**</a> ([IMyButtonPanel](SpaceEngineers.Game.ModAPI.Ingame.IMyButtonPanel))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_ButtonPanel/LargeBlockInsetButtonPanel`  
+  
+<a name="blocks-Inset%20Couch">**Inset Couch**</a> ([IMyCockpit](Sandbox.ModAPI.Ingame.IMyCockpit))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Cockpit/LargeBlockInsetPlantCouch`  
+  
+<a name="blocks-Inset%20Cryo%20Room">**Inset Cryo Room**</a> ([IMyCryoChamber](Sandbox.ModAPI.Ingame.IMyCryoChamber))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CryoChamber/LargeBlockCryoRoom`  
+  
+<a name="blocks-Inset%20Entertainment%20Corner">**Inset Entertainment Corner**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Jukebox/LargeBlockInsetEntertainmentCorner`  
+  
+<a name="blocks-Inset%20Kitchen">**Inset Kitchen**</a> ([IMyInteriorLight](SpaceEngineers.Game.ModAPI.Ingame.IMyInteriorLight))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_InteriorLight/LargeBlockInsetKitchen`  
+  
+<a name="blocks-Inset%20LCD%20Panel">**Inset LCD Panel**</a> ([IMyTextPanel](Sandbox.ModAPI.Ingame.IMyTextPanel))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_TextPanel/LargeFullBlockLCDPanel`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_TextPanel/SmallFullBlockLCDPanel`  
   
 <a name="blocks-Inset%20Light">**Inset Light**</a> ([IMyInteriorLight](SpaceEngineers.Game.ModAPI.Ingame.IMyInteriorLight))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_InteriorLight/LargeBlockInsetLight`  
@@ -918,6 +1017,14 @@
 <a name="blocks-Large%20Cargo%20Container">**Large Cargo Container**</a> ([IMyCargoContainer](Sandbox.ModAPI.Ingame.IMyCargoContainer))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CargoContainer/LargeBlockLargeContainer`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CargoContainer/SmallBlockLargeContainer`  
+  
+<a name="blocks-Large%20Flat%20Atmospheric%20Thruster">**Large Flat Atmospheric Thruster**</a> ([IMyThrust](Sandbox.ModAPI.Ingame.IMyThrust))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Thrust/LargeBlockLargeFlatAtmosphericThrust`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_Thrust/SmallBlockLargeFlatAtmosphericThrust`  
+  
+<a name="blocks-Large%20Flat%20Atmospheric%20Thruster%20D%20Shape">**Large Flat Atmospheric Thruster D Shape**</a> ([IMyThrust](Sandbox.ModAPI.Ingame.IMyThrust))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Thrust/LargeBlockLargeFlatAtmosphericThrustDShape`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_Thrust/SmallBlockLargeFlatAtmosphericThrustDShape`  
   
 <a name="blocks-Large%20Hydrogen%20Thruster">**Large Hydrogen Thruster**</a> ([IMyThrust](Sandbox.ModAPI.Ingame.IMyThrust))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Thrust/LargeBlockLargeHydrogenThrust`  
@@ -1166,6 +1273,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeArmorHalfSlopedPanelLight`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallArmorHalfSlopedPanelLight`  
   
+<a name="blocks-Light%20Armor%20Panel%20Round">**Light Armor Panel Round**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeRoundArmorPanelLight`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallRoundArmorPanelLight`  
+  
+<a name="blocks-Light%20Armor%20Panel%20Round%20Corner">**Light Armor Panel Round Corner**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeRoundArmorPanelCornerLight`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallRoundArmorPanelCornerLight`  
+  
 <a name="blocks-Light%20Armor%20Panel%20Side">**Light Armor Panel Side**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeArmorSlopedSidePanelLight`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallArmorSlopedSidePanelLight`  
@@ -1351,6 +1466,38 @@
 <a name="blocks-O2/H2%20Generator">**O2/H2 Generator**</a> ([IMyGasGenerator](Sandbox.ModAPI.Ingame.IMyGasGenerator))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_OxygenGenerator/`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_OxygenGenerator/OxygenGeneratorSmall`  
+  
+<a name="blocks-Offroad%20Short%20Wheel%20Suspension%201x1%20Left">**Offroad Short Wheel Suspension 1x1 Left**</a> ([IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MotorSuspension/OffroadShortSuspension1x1mirrored`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorSuspension/OffroadSmallShortSuspension1x1mirrored`  
+  
+<a name="blocks-Offroad%20Short%20Wheel%20Suspension%201x1%20Right">**Offroad Short Wheel Suspension 1x1 Right**</a> ([IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MotorSuspension/OffroadShortSuspension1x1`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorSuspension/OffroadSmallShortSuspension1x1`  
+  
+<a name="blocks-Offroad%20Short%20Wheel%20Suspension%202x2%20Left">**Offroad Short Wheel Suspension 2x2 Left**</a> ([IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MotorSuspension/OffroadShortSuspension2x2Mirrored`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorSuspension/OffroadSmallShortSuspension2x2Mirrored`  
+  
+<a name="blocks-Offroad%20Short%20Wheel%20Suspension%202x2%20Right">**Offroad Short Wheel Suspension 2x2 Right**</a> ([IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MotorSuspension/OffroadShortSuspension2x2`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorSuspension/OffroadSmallShortSuspension2x2`  
+  
+<a name="blocks-Offroad%20Short%20Wheel%20Suspension%203x3%20Left">**Offroad Short Wheel Suspension 3x3 Left**</a> ([IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MotorSuspension/OffroadShortSuspension3x3mirrored`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorSuspension/OffroadSmallShortSuspension3x3mirrored`  
+  
+<a name="blocks-Offroad%20Short%20Wheel%20Suspension%203x3%20Right">**Offroad Short Wheel Suspension 3x3 Right**</a> ([IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MotorSuspension/OffroadShortSuspension3x3`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorSuspension/OffroadSmallShortSuspension3x3`  
+  
+<a name="blocks-Offroad%20Short%20Wheel%20Suspension%205x5%20Left">**Offroad Short Wheel Suspension 5x5 Left**</a> ([IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MotorSuspension/OffroadShortSuspension5x5mirrored`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorSuspension/OffroadSmallShortSuspension5x5mirrored`  
+  
+<a name="blocks-Offroad%20Short%20Wheel%20Suspension%205x5%20Right">**Offroad Short Wheel Suspension 5x5 Right**</a> ([IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MotorSuspension/OffroadShortSuspension5x5`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorSuspension/OffroadSmallShortSuspension5x5`  
   
 <a name="blocks-Offroad%20Wheel%201x1">**Offroad Wheel 1x1**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Wheel/OffroadWheel1x1`  
@@ -1580,6 +1727,10 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeBlockArmorRoundSlope`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallBlockArmorRoundSlope`  
   
+<a name="blocks-Round%20Beacon">**Round Beacon**</a> ([IMyBeacon](Sandbox.ModAPI.Ingame.IMyBeacon))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Beacon/LargeBlockBeaconReskin`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_Beacon/SmallBlockBeaconReskin`  
+  
 <a name="blocks-Round%20Window">**Round Window**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/WindowRound`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallWindowRound`  
@@ -1626,6 +1777,21 @@
   
 <a name="blocks-Safe%20Zone">**Safe Zone**</a> ([IMySafeZoneBlock](SpaceEngineers.Game.ModAPI.Ingame.IMySafeZoneBlock))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_SafeZoneBlock/SafeZoneBlock`  
+  
+<a name="blocks-Scaffold%20Block">**Scaffold Block**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/Truss`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/TrussSmall`  
+  
+<a name="blocks-Scaffold%20Block%20Corner">**Scaffold Block Corner**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/TrussAngled`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/TrussAngledSmall`  
+  
+<a name="blocks-Scaffold%20Block%20Ladder">**Scaffold Block Ladder**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Ladder2/TrussLadder`  
+  
+<a name="blocks-Scaffold%20Block%20Slope">**Scaffold Block Slope**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/TrussSloped`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/TrussSlopedSmall`  
   
 <a name="blocks-Sci-Fi%20Atmospheric%20Thruster">**Sci-Fi Atmospheric Thruster**</a> ([IMyThrust](Sandbox.ModAPI.Ingame.IMyThrust))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_Thrust/LargeBlockSmallAtmosphericThrustSciFi`  
@@ -1681,6 +1847,38 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_SensorBlock/LargeBlockSensor`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_SensorBlock/SmallBlockSensor`  
   
+<a name="blocks-Short%20Wheel%20Suspension%201x1%20Left">**Short Wheel Suspension 1x1 Left**</a> ([IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MotorSuspension/ShortSuspension1x1mirrored`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorSuspension/SmallShortSuspension1x1mirrored`  
+  
+<a name="blocks-Short%20Wheel%20Suspension%201x1%20Right">**Short Wheel Suspension 1x1 Right**</a> ([IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MotorSuspension/ShortSuspension1x1`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorSuspension/SmallShortSuspension1x1`  
+  
+<a name="blocks-Short%20Wheel%20Suspension%202x2%20Left">**Short Wheel Suspension 2x2 Left**</a> ([IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MotorSuspension/ShortSuspension2x2Mirrored`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorSuspension/SmallShortSuspension2x2Mirrored`  
+  
+<a name="blocks-Short%20Wheel%20Suspension%202x2%20Right">**Short Wheel Suspension 2x2 Right**</a> ([IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MotorSuspension/ShortSuspension2x2`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorSuspension/SmallShortSuspension2x2`  
+  
+<a name="blocks-Short%20Wheel%20Suspension%203x3%20Left">**Short Wheel Suspension 3x3 Left**</a> ([IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MotorSuspension/ShortSuspension3x3mirrored`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorSuspension/SmallShortSuspension3x3mirrored`  
+  
+<a name="blocks-Short%20Wheel%20Suspension%203x3%20Right">**Short Wheel Suspension 3x3 Right**</a> ([IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MotorSuspension/ShortSuspension3x3`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorSuspension/SmallShortSuspension3x3`  
+  
+<a name="blocks-Short%20Wheel%20Suspension%205x5%20Left">**Short Wheel Suspension 5x5 Left**</a> ([IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MotorSuspension/ShortSuspension5x5mirrored`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorSuspension/SmallShortSuspension5x5mirrored`  
+  
+<a name="blocks-Short%20Wheel%20Suspension%205x5%20Right">**Short Wheel Suspension 5x5 Right**</a> ([IMyMotorSuspension](Sandbox.ModAPI.Ingame.IMyMotorSuspension))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_MotorSuspension/ShortSuspension5x5`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_MotorSuspension/SmallShortSuspension5x5`  
+  
 <a name="blocks-Shower">**Shower**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/Shower`  
   
@@ -1697,6 +1895,10 @@
 <a name="blocks-Sloped%20Corner%20Light%20Armor%20Tip">**Sloped Corner Light Armor Tip**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeBlockArmorSlopedCornerTip`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallBlockArmorSlopedCornerTip`  
+  
+<a name="blocks-Sloped%20LCD%20Panel">**Sloped LCD Panel**</a> ([IMyTextPanel](Sandbox.ModAPI.Ingame.IMyTextPanel))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_TextPanel/LargeDiagonalLCDPanel`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_TextPanel/SmallDiagonalLCDPanel`  
   
 <a name="blocks-Small%20Battery">**Small Battery**</a> ([IMyBatteryBlock](Sandbox.ModAPI.Ingame.IMyBatteryBlock))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_BatteryBlock/SmallBlockSmallBatteryBlock`  
@@ -1769,6 +1971,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_ReflectorLight/LargeBlockFrontLight`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_ReflectorLight/SmallBlockFrontLight`  
   
+<a name="blocks-Stacked%20Barrels">**Stacked Barrels**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeBarrelStack`  
+  
 <a name="blocks-Stairs">**Stairs**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeStairs`  
   
@@ -1807,6 +2012,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_TextPanel/LargeTextPanel`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_TextPanel/SmallTextPanel`  
   
+<a name="blocks-Three%20Barrels">**Three Barrels**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeBarrelThree`  
+  
 <a name="blocks-Timer%20Block">**Timer Block**</a> ([IMyTimerBlock](SpaceEngineers.Game.ModAPI.Ingame.IMyTimerBlock))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_TimerBlock/TimerBlockLarge`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_TimerBlock/TimerBlockSmall`  
@@ -1829,6 +2037,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_TextPanel/TransparentLCDLarge`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_TextPanel/TransparentLCDSmall`  
   
+<a name="blocks-Twin-blade%20Wind%20Turbine">**Twin-blade Wind Turbine**</a> ([IMyWindTurbine](Sandbox.ModAPI.Ingame.IMyWindTurbine))  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_WindTurbine/LargeBlockWindTurbineReskin`  
+  
 <a name="blocks-Underscore">**Underscore**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeSymbolUnderscore`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallSymbolUnderscore`  
@@ -1848,6 +2059,18 @@
   
 <a name="blocks-Viewport%202">**Viewport 2**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/Viewport2`  
+  
+<a name="blocks-Walkable%20Half%20Scaffold%20Block">**Walkable Half Scaffold Block**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/TrussFloorHalf`  
+  
+<a name="blocks-Walkable%20Scaffold%20Block">**Walkable Scaffold Block**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/TrussFloor`  
+  
+<a name="blocks-Walkable%20Scaffold%20Block%20Corner">**Walkable Scaffold Block Corner**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/TrussFloorAngled`  
+  
+<a name="blocks-Walkable%20Scaffold%20Block%20Corner%20Inv.">**Walkable Scaffold Block Corner Inv.**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/TrussFloorAngledInverted`  
   
 <a name="blocks-Warfare%20Battery">**Warfare Battery**</a> ([IMyBatteryBlock](Sandbox.ModAPI.Ingame.IMyBatteryBlock))  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_BatteryBlock/LargeBlockBatteryBlockWarfare2`  
@@ -1880,9 +2103,17 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeWarningSign2`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallWarningSign2`  
   
+<a name="blocks-Warning%20Sign%20AI%20Powered">**Warning Sign AI Powered**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeWarningSignEaster10`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallWarningSignEaster10`  
+  
 <a name="blocks-Warning%20Sign%20Airlock">**Warning Sign Airlock**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeWarningSign12`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallWarningSign12`  
+  
+<a name="blocks-Warning%20Sign%20Arrow">**Warning Sign Arrow**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeWarningSignEaster9`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallWarningSignEaster9`  
   
 <a name="blocks-Warning%20Sign%20Atmosphere">**Warning Sign Atmosphere**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeWarningSign9`  
@@ -1900,9 +2131,17 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeWarningSign5`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallWarningSign5`  
   
+<a name="blocks-Warning%20Sign%20GoodAI">**Warning Sign GoodAI**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeWarningSignEaster11`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallWarningSignEaster11`  
+  
 <a name="blocks-Warning%20Sign%20Gravity">**Warning Sign Gravity**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeWarningSign11`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallWarningSign11`  
+  
+<a name="blocks-Warning%20Sign%20Grid%20AI">**Warning Sign Grid AI**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeWarningSignEaster3`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallWarningSignEaster3`  
   
 <a name="blocks-Warning%20Sign%20Hazard">**Warning Sign Hazard**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeWarningSign13`  
@@ -1911,6 +2150,14 @@
 <a name="blocks-Warning%20Sign%20Medical">**Warning Sign Medical**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeWarningSign7`  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallWarningSign7`  
+  
+<a name="blocks-Warning%20Sign%20Memetic%20Badger%201">**Warning Sign Memetic Badger 1**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeWarningSignEaster13`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallWarningSignEaster13`  
+  
+<a name="blocks-Warning%20Sign%20Memetic%20Badger%202">**Warning Sign Memetic Badger 2**</a>  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeWarningSignEaster2`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small Grid: `MyObjectBuilder_CubeBlock/SmallWarningSignEaster2`  
   
 <a name="blocks-Warning%20Sign%20Notice">**Warning Sign Notice**</a>  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Large Grid: `MyObjectBuilder_CubeBlock/LargeWarningSign6`  
@@ -2156,19 +2403,19 @@
 
 ## Blueprints  
 **<a name="Blueprints-Artillery%20Shell">Artillery Shell</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/LargeCalibreAmmo`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0120_LargeCalibreAmmo`  
   
 **<a name="Blueprints-Assault%20Cannon%20Shell">Assault Cannon Shell</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/MediumCalibreAmmo`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0110_MediumCalibreAmmo`  
   
 **<a name="Blueprints-Autocannon%20Magazine">Autocannon Magazine</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/AutocannonClip`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0090_AutocannonClip`  
   
 **<a name="Blueprints-Bulletproof%20Glass">Bulletproof Glass</a>**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/BulletproofGlass`  
   
 **<a name="Blueprints-Canvas">Canvas</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Canvas`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0030_Canvas`  
   
 **<a name="Blueprints-Cobalt%20Ingot">Cobalt Ingot</a>**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/CobaltOreToIngot`  
@@ -2180,7 +2427,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/ConstructionComponent`  
   
 **<a name="Blueprints-Datapad">Datapad</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Datapad`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0040_Datapad`  
   
 **<a name="Blueprints-Detector%20Comp.">Detector Comp.</a>**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/DetectorComponent`  
@@ -2195,28 +2442,28 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/SabiroidPlushie`  
   
 **<a name="Blueprints-Elite%20Grinder">Elite Grinder</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/AngleGrinder4`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0040_AngleGrinder4`  
   
 **<a name="Blueprints-Elite%20Hand%20Drill">Elite Hand Drill</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/HandDrill4`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0080_HandDrill4`  
   
 **<a name="Blueprints-Elite%20Welder">Elite Welder</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Welder4`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0120_Welder4`  
   
 **<a name="Blueprints-Enhanced%20Grinder">Enhanced Grinder</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/AngleGrinder2`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0020_AngleGrinder2`  
   
 **<a name="Blueprints-Enhanced%20Hand%20Drill">Enhanced Hand Drill</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/HandDrill2`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0060_HandDrill2`  
   
 **<a name="Blueprints-Enhanced%20Welder">Enhanced Welder</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Welder2`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0100_Welder2`  
   
 **<a name="Blueprints-Explosives">Explosives</a>**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/ExplosivesComponent`  
   
 **<a name="Blueprints-Gatling%20Ammo%20Box">Gatling Ammo Box</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/NATO_25x184mmMagazine`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0080_NATO_25x184mmMagazine`  
   
 **<a name="Blueprints-Girder">Girder</a>**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/GirderComponent`  
@@ -2231,13 +2478,13 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/GravityGeneratorComponent`  
   
 **<a name="Blueprints-Grinder">Grinder</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/AngleGrinder`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0010_AngleGrinder`  
   
 **<a name="Blueprints-Hand%20Drill">Hand Drill</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/HandDrill`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0050_HandDrill`  
   
 **<a name="Blueprints-Hydrogen%20Bottle">Hydrogen Bottle</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/HydrogenBottle`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0020_HydrogenBottle`  
   
 **<a name="Blueprints-Hydrogen%20Bottles">Hydrogen Bottles</a>**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/HydrogenBottlesRefill`  
@@ -2246,7 +2493,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/StoneOreToIngot`  
   
 **<a name="Blueprints-Ingots">Ingots</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/StoneOreToIngotBasic`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0010_StoneOreToIngotBasic`  
   
 **<a name="Blueprints-Interior%20Plate">Interior Plate</a>**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/InteriorPlate`  
@@ -2261,7 +2508,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/ScrapToIronIngot`  
   
 **<a name="Blueprints-Large%20Railgun%20Sabot">Large Railgun Sabot</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/LargeRailgunAmmo`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0140_LargeRailgunAmmo`  
   
 **<a name="Blueprints-Large%20Steel%20Tube">Large Steel Tube</a>**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/LargeTube`  
@@ -2279,28 +2526,28 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/MotorComponent`  
   
 **<a name="Blueprints-MR-20%20Rifle">MR-20 Rifle</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/AutomaticRifle`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0040_AutomaticRifle`  
   
 **<a name="Blueprints-MR-20%20Rifle%20Magazine">MR-20 Rifle Magazine</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/AutomaticRifleGun_Mag_20rd`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0040_AutomaticRifleGun_Mag_20rd`  
   
 **<a name="Blueprints-MR-30E%20Rifle">MR-30E Rifle</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/UltimateAutomaticRifle`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0070_UltimateAutomaticRifle`  
   
 **<a name="Blueprints-MR-30E%20Rifle%20Magazine">MR-30E Rifle Magazine</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/UltimateAutomaticRifleGun_Mag_30rd`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0070_UltimateAutomaticRifleGun_Mag_30rd`  
   
 **<a name="Blueprints-MR-50A%20Rifle">MR-50A Rifle</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/RapidFireAutomaticRifle`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0050_RapidFireAutomaticRifle`  
   
 **<a name="Blueprints-MR-50A%20Rifle%20Magazine">MR-50A Rifle Magazine</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/RapidFireAutomaticRifleGun_Mag_50rd`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0050_RapidFireAutomaticRifleGun_Mag_50rd`  
   
 **<a name="Blueprints-MR-8P%20Rifle">MR-8P Rifle</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/PreciseAutomaticRifle`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0060_PreciseAutomaticRifle`  
   
 **<a name="Blueprints-MR-8P%20Rifle%20Magazine">MR-8P Rifle Magazine</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/PreciseAutomaticRifleGun_Mag_5rd`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0060_PreciseAutomaticRifleGun_Mag_5rd`  
   
 **<a name="Blueprints-Nickel%20Ingot">Nickel Ingot</a>**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/NickelOreToIngot`  
@@ -2309,7 +2556,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/IceToOxygen`  
   
 **<a name="Blueprints-Oxygen%20Bottle">Oxygen Bottle</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/OxygenBottle`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0010_OxygenBottle`  
   
 **<a name="Blueprints-Oxygen%20Bottles">Oxygen Bottles</a>**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/OxygenBottlesRefill`  
@@ -2321,16 +2568,16 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/PowerCell`  
   
 **<a name="Blueprints-PRO-1%20Rocket%20Launcher">PRO-1 Rocket Launcher</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/AdvancedHandHeldLauncher`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0090_AdvancedHandHeldLauncher`  
   
 **<a name="Blueprints-Proficient%20Grinder">Proficient Grinder</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/AngleGrinder3`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0030_AngleGrinder3`  
   
 **<a name="Blueprints-Proficient%20Hand%20Drill">Proficient Hand Drill</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/HandDrill3`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0070_HandDrill3`  
   
 **<a name="Blueprints-Proficient%20Welder">Proficient Welder</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Welder3`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0110_Welder3`  
   
 **<a name="Blueprints-Radio-comm%20Comp.">Radio-comm Comp.</a>**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/RadioCommunicationComponent`  
@@ -2339,28 +2586,28 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/ReactorComponent`  
   
 **<a name="Blueprints-RO-1%20Rocket%20Launcher">RO-1 Rocket Launcher</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/BasicHandHeldLauncher`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0080_BasicHandHeldLauncher`  
   
 **<a name="Blueprints-Rocket">Rocket</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Missile200mm`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0100_Missile200mm`  
   
 **<a name="Blueprints-S-10%20Pistol">S-10 Pistol</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/SemiAutoPistol`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0010_SemiAutoPistol`  
   
 **<a name="Blueprints-S-10%20Pistol%20Magazine">S-10 Pistol Magazine</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/SemiAutoPistolMagazine`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0010_SemiAutoPistolMagazine`  
   
 **<a name="Blueprints-S-10E%20Pistol">S-10E Pistol</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/EliteAutoPistol`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0030_EliteAutoPistol`  
   
 **<a name="Blueprints-S-10E%20Pistol%20Magazine">S-10E Pistol Magazine</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/ElitePistolMagazine`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0030_ElitePistolMagazine`  
   
 **<a name="Blueprints-S-20A%20Pistol">S-20A Pistol</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/FullAutoPistol`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0020_FullAutoPistol`  
   
 **<a name="Blueprints-S-20A%20Pistol%20Magazine">S-20A Pistol Magazine</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/FullAutoPistolMagazine`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0020_FullAutoPistolMagazine`  
   
 **<a name="Blueprints-Silicon%20Wafer">Silicon Wafer</a>**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/SiliconOreToIngot`  
@@ -2369,7 +2616,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/SilverOreToIngot`  
   
 **<a name="Blueprints-Small%20Railgun%20Sabot">Small Railgun Sabot</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/SmallRailgunAmmo`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0130_SmallRailgunAmmo`  
   
 **<a name="Blueprints-Small%20Steel%20Tube">Small Steel Tube</a>**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/SmallTube`  
@@ -2390,7 +2637,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/UraniumOreToIngot`  
   
 **<a name="Blueprints-Welder">Welder</a>**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Welder`  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/Position0090_Welder`  
   
 **<a name="Blueprints-Zone%20Chip">Zone Chip</a>**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`MyObjectBuilder_BlueprintDefinition/ZoneChip`  

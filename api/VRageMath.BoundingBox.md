@@ -126,6 +126,10 @@ Defines an axis-aligned box-shaped 3D volume.
 
 > Creates the smallest BoundingBox that contains the two specified BoundingBox instances.
 
+[static bool IsBetween(float number, float min, float max)](VRageMath.BoundingBox.IsBetween)
+
+> 
+
 [ContainmentType Contains(BoundingBox box)](VRageMath.BoundingBox.Contains)
 
 > Tests whether the BoundingBox contains another BoundingBox.

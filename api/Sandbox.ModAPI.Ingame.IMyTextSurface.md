@@ -15,10 +15,15 @@ Describes one of block LCDs where you can write text or draw things (PB scriptin
 * [IMyTextPanel](Sandbox.ModAPI.Ingame.IMyTextPanel)
 
 **Type Definitions:**  
+* MyObjectBuilder_TextPanel/HoloLCDLarge  
+* MyObjectBuilder_TextPanel/HoloLCDSmall  
 * MyObjectBuilder_TextPanel/LargeBlockCorner_LCD_1  
 * MyObjectBuilder_TextPanel/LargeBlockCorner_LCD_2  
 * MyObjectBuilder_TextPanel/LargeBlockCorner_LCD_Flat_1  
 * MyObjectBuilder_TextPanel/LargeBlockCorner_LCD_Flat_2  
+* MyObjectBuilder_TextPanel/LargeCurvedLCDPanel  
+* MyObjectBuilder_TextPanel/LargeDiagonalLCDPanel  
+* MyObjectBuilder_TextPanel/LargeFullBlockLCDPanel  
 * MyObjectBuilder_TextPanel/LargeLCDPanel  
 * MyObjectBuilder_TextPanel/LargeLCDPanel3x3  
 * MyObjectBuilder_TextPanel/LargeLCDPanel5x3  
@@ -29,6 +34,9 @@ Describes one of block LCDs where you can write text or draw things (PB scriptin
 * MyObjectBuilder_TextPanel/SmallBlockCorner_LCD_2  
 * MyObjectBuilder_TextPanel/SmallBlockCorner_LCD_Flat_1  
 * MyObjectBuilder_TextPanel/SmallBlockCorner_LCD_Flat_2  
+* MyObjectBuilder_TextPanel/SmallCurvedLCDPanel  
+* MyObjectBuilder_TextPanel/SmallDiagonalLCDPanel  
+* MyObjectBuilder_TextPanel/SmallFullBlockLCDPanel  
 * MyObjectBuilder_TextPanel/SmallLCDPanel  
 * MyObjectBuilder_TextPanel/SmallLCDPanelWide  
 * MyObjectBuilder_TextPanel/SmallTextPanel  

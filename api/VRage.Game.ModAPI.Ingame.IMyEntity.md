@@ -123,7 +123,7 @@ Interface for all entities. (PB scripting interface)
 
 > True if the block has been removed from the world.
 
-[MyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
+[IMyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
 
 > Gets blocks component logic container
 

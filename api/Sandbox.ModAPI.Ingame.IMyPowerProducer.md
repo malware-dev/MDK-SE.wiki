@@ -37,9 +37,16 @@ Describes power producer block (PB scripting interface)
 * MyObjectBuilder_Reactor/SmallBlockLargeGeneratorWarfare2  
 * MyObjectBuilder_Reactor/SmallBlockSmallGenerator  
 * MyObjectBuilder_Reactor/SmallBlockSmallGeneratorWarfare2  
+* MyObjectBuilder_SolarPanel/LargeBlockColorableSolarPanel  
+* MyObjectBuilder_SolarPanel/LargeBlockColorableSolarPanelCorner  
+* MyObjectBuilder_SolarPanel/LargeBlockColorableSolarPanelCornerInverted  
 * MyObjectBuilder_SolarPanel/LargeBlockSolarPanel  
+* MyObjectBuilder_SolarPanel/SmallBlockColorableSolarPanel  
+* MyObjectBuilder_SolarPanel/SmallBlockColorableSolarPanelCorner  
+* MyObjectBuilder_SolarPanel/SmallBlockColorableSolarPanelCornerInverted  
 * MyObjectBuilder_SolarPanel/SmallBlockSolarPanel  
-* MyObjectBuilder_WindTurbine/LargeBlockWindTurbine
+* MyObjectBuilder_WindTurbine/LargeBlockWindTurbine  
+* MyObjectBuilder_WindTurbine/LargeBlockWindTurbineReskin
 
 #### Properties
 
@@ -67,7 +74,7 @@ Describes power producer block (PB scripting interface)
 >   
 > _Inherited from [IMyEntity](VRage.Game.ModAPI.Ingame.IMyEntity)_
 
-[MyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
+[IMyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
 
 > Gets blocks component logic container  
 >   

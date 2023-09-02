@@ -18,8 +18,11 @@ public interface IMyButtonPanel: IMyTerminalBlock, IMyCubeBlock, IMyEntity
 * MyObjectBuilder_ButtonPanel/ButtonPanelLarge  
 * MyObjectBuilder_ButtonPanel/ButtonPanelSmall  
 * MyObjectBuilder_ButtonPanel/LargeBlockAccessPanel3  
+* MyObjectBuilder_ButtonPanel/LargeBlockInsetButtonPanel  
+* MyObjectBuilder_ButtonPanel/LargeButtonPanelPedestal  
 * MyObjectBuilder_ButtonPanel/LargeSciFiButtonPanel  
 * MyObjectBuilder_ButtonPanel/LargeSciFiButtonTerminal  
+* MyObjectBuilder_ButtonPanel/SmallButtonPanelPedestal  
 * MyObjectBuilder_ButtonPanel/VerticalButtonPanelLarge  
 * MyObjectBuilder_ButtonPanel/VerticalButtonPanelSmall
 
@@ -41,7 +44,7 @@ public interface IMyButtonPanel: IMyTerminalBlock, IMyCubeBlock, IMyEntity
 >   
 > _Inherited from [IMyEntity](VRage.Game.ModAPI.Ingame.IMyEntity)_
 
-[MyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
+[IMyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
 
 > Gets blocks component logic container  
 >   

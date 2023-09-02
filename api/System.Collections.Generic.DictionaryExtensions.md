@@ -35,6 +35,10 @@ public abstract sealed class DictionaryExtensions
 
 > 
 
+[static V GetValueOrNew&lt;K, V&gt;(this Dictionary&lt;K, V&gt; dictionary, K key)](System.Collections.Generic.DictionaryExtensions.GetValueOrNew)
+
+> 
+
 [static void Remove&lt;K, V&gt;(this ConcurrentDictionary&lt;K, V&gt; dictionary, K key)](System.Collections.Generic.DictionaryExtensions.Remove)
 
 > 

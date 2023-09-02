@@ -16,7 +16,8 @@ public interface IMyMedicalRoom: IMyFunctionalBlock, IMyTerminalBlock, IMyCubeBl
 * [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)
 
 **Type Definitions:**  
-* MyObjectBuilder_MedicalRoom/LargeMedicalRoom
+* MyObjectBuilder_MedicalRoom/LargeMedicalRoom  
+* MyObjectBuilder_MedicalRoom/LargeMedicalRoomReskin
 
 #### Properties
 
@@ -32,7 +33,7 @@ public interface IMyMedicalRoom: IMyFunctionalBlock, IMyTerminalBlock, IMyCubeBl
 >   
 > _Inherited from [IMyEntity](VRage.Game.ModAPI.Ingame.IMyEntity)_
 
-[MyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
+[IMyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
 
 > Gets blocks component logic container  
 >   

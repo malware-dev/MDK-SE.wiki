@@ -18,6 +18,8 @@ public interface IMyInteriorLight: IMyLightingBlock, IMyFunctionalBlock, IMyTerm
 
 **Type Definitions:**  
 * MyObjectBuilder_InteriorLight/AirDuctLight  
+* MyObjectBuilder_InteriorLight/LargeBlockInsetAquarium  
+* MyObjectBuilder_InteriorLight/LargeBlockInsetKitchen  
 * MyObjectBuilder_InteriorLight/LargeBlockInsetLight  
 * MyObjectBuilder_InteriorLight/LargeBlockLight_1corner  
 * MyObjectBuilder_InteriorLight/LargeBlockLight_2corner  
@@ -69,7 +71,7 @@ public interface IMyInteriorLight: IMyLightingBlock, IMyFunctionalBlock, IMyTerm
 >   
 > _Inherited from [IMyLightingBlock](Sandbox.ModAPI.Ingame.IMyLightingBlock)_
 
-[MyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
+[IMyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
 
 > Gets blocks component logic container  
 >   

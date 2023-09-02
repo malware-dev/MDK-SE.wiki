@@ -17,6 +17,7 @@ Describes cargo container block (PB scripting interface)
 * [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)
 
 **Type Definitions:**  
+* MyObjectBuilder_CargoContainer/LargeBlockInsetBookshelf  
 * MyObjectBuilder_CargoContainer/LargeBlockLargeContainer  
 * MyObjectBuilder_CargoContainer/LargeBlockLargeIndustrialContainer  
 * MyObjectBuilder_CargoContainer/LargeBlockLockerRoom  
@@ -43,7 +44,7 @@ Describes cargo container block (PB scripting interface)
 >   
 > _Inherited from [IMyEntity](VRage.Game.ModAPI.Ingame.IMyEntity)_
 
-[MyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
+[IMyEntityComponentContainer Components { get; }](VRage.Game.ModAPI.Ingame.IMyEntity.Components)
 
 > Gets blocks component logic container  
 >   

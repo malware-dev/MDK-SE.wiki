@@ -295,6 +295,7 @@ Currently ungrouped types
 [ContentType](VRage.Game.GUI.TextPanel.ContentType)  
 [DictionaryExtensions](System.Collections.Generic.DictionaryExtensions)  
 [DoorStatus](Sandbox.ModAPI.Ingame.DoorStatus)  
+[FleeMode](VRage.Game.ModAPI.Ingame.FleeMode)  
 [FleeTrigger](VRage.Game.ModAPI.Ingame.FleeTrigger)  
 [FlightMode](Sandbox.ModAPI.Ingame.FlightMode)  
 [GuidanceType](VRage.Game.ModAPI.Ingame.GuidanceType)  

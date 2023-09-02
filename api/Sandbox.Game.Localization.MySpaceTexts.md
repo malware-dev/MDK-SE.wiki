@@ -655,6 +655,10 @@ static MyStringId BlockIsNotPowered
 
 > Block is not powered
 
+static MyStringId BlockNotAvailableInSize
+
+> This block is not available in the selected size
+
 static MyStringId BlockOwner_Me
 
 > Me
@@ -1050,6 +1054,10 @@ static MyStringId BlockPropertyDescription_MultiplierElevation
 static MyStringId BlockPropertyDescription_OreDetectorRange
 
 > Maximum detection range
+
+static MyStringId BlockPropertyDescription_PowerDependency
+
+> Determines how much of the glow effect is dependent on power consumption percentage of the grid.
 
 static MyStringId BlockPropertyDescription_RegenerationDelay
 
@@ -2246,6 +2254,22 @@ static MyStringId BlueprintScreen_Help_Screen
 static MyStringId BlueprintScreen_Help_Screen_Local
 
 > {CONTROL:GUI:LEFT_STICK_BUTTON} Sort {CONTROL:GUI:RIGHT_STICK_BUTTON} Type {CONTROL:GUI:BUTTON_Y} Refresh {CONTROL:GUI:BUTTON_X} New from clipboard {CONTROL:GUI:CANCEL} Back {CONTROL:GUI:MAIN_MENU} Browse workshop
+
+static MyStringId Blueprintshare_Label
+
+> Blueprint share
+
+static MyStringId Blueprintshare_Tooltip
+
+> Enables/Disables recieving of blueprints
+
+static MyStringId BlueprintshareTimeOut
+
+> Blueprint-share TimeOut
+
+static MyStringId BlueprintshareTimeOutText
+
+> You cannot share blueprints so fast
 
 static MyStringId BlueprintsScreen
 
@@ -4573,7 +4597,7 @@ static MyStringId DefensiveBlock_SetupActions
 
 static MyStringId DefensiveBlock_SetupActions_Tooltip
 
-> The first slot triggers when fleeing, the second slot triggers when it stops fleeing.
+> The first slot triggers when an enemy is detected, the second slot triggers when an enemy is no longer detected.
 
 static MyStringId DefensiveCombatBlock_CharacterLocked
 
@@ -4586,6 +4610,46 @@ static MyStringId DefensiveCombatBlock_DefendAgainst
 static MyStringId DefensiveCombatBlock_DefendAgainst_Tooltip
 
 > Which other grids may be a threat?
+
+static MyStringId DefensiveCombatBlock_EvasiveManeuverIntervalRange_Title
+
+> Random Deviations Interval
+
+static MyStringId DefensiveCombatBlock_EvasiveManeuverIntervalRange_Tooltip
+
+> When fleeing, the grid will change directions at this interval.
+
+static MyStringId DefensiveCombatBlock_EvasiveManeuvers_Title
+
+> Evasive Maneuvers
+
+static MyStringId DefensiveCombatBlock_EvasiveManeuvers_Tooltip
+
+> The AI will take evasive maneuvers to attempt to avoid incoming projectiles.
+
+static MyStringId DefensiveCombatBlock_FleeDistance_Title
+
+> Flee distance
+
+static MyStringId DefensiveCombatBlock_FleeDistance_Tooltip
+
+> Flee up to this distance from the last known location of the threat.
+
+static MyStringId DefensiveCombatBlock_FleeMode_AwayFromTarget
+
+> Away from target
+
+static MyStringId DefensiveCombatBlock_FleeMode_Title
+
+> Flee Destination
+
+static MyStringId DefensiveCombatBlock_FleeMode_ToGPSOrBeacon
+
+> To GPS / Beacon
+
+static MyStringId DefensiveCombatBlock_FleeMode_Tooltip
+
+> Determines where the grid will flee to. Away from target - The grid will flee into the opposite direction of a threat. To GPS / Beacon - The grid will flee towards a selected GPS or Beacon
 
 static MyStringId DefensiveCombatBlock_FleeTo
 
@@ -4639,6 +4703,14 @@ static MyStringId DefensiveCombatBlock_NoFleeTo
 
 > [Color=#FFFF0000]ERROR: No "Flee to" waypoint selected! Please select a waypoint[/Color]
 
+static MyStringId DefensiveCombatBlock_RandomDeviations_Title
+
+> Random Deviations Angle
+
+static MyStringId DefensiveCombatBlock_RandomDeviations_Tooltip
+
+> To make it hard to predict where it will flee to, the AI will alter its course to this angle at the Random Deviations Interval. Note: Setting a high angle will reduce the effective speed.
+
 static MyStringId DefensiveCombatBlock_SavedGps
 
 > (Saved)
@@ -4646,6 +4718,10 @@ static MyStringId DefensiveCombatBlock_SavedGps
 static MyStringId DefensiveCombatBlock_StatusMessage_Fleeing
 
 > Status: Fleeing from {0}
+
+static MyStringId DefensiveCombatBlock_StatusMessage_ReadyToFlee
+
+> Status: Defending against {0}
 
 static MyStringId DefensiveCombatBlock_SubsystemsToDestroy
 
@@ -4843,6 +4919,10 @@ static MyStringId Department_Video
 
 > Video
 
+static MyStringId Department_XboxPort
+
+> Xbox Port
+
 static MyStringId Depower
 
 > Depower
@@ -4882,6 +4962,10 @@ static MyStringId Description_AngleGrinder
 static MyStringId Description_AntennaDish
 
 > Antennas can be used to broadcast positions, messages HUD markers and allows grids to be accessed or controlled from a distance. Antennas need to be able to send and receive, so make sure two antennas always overlap each other's position.
+
+static MyStringId Description_Aquarium
+
+> An Aquarium to observe aquatic lifeforms.
 
 static MyStringId Description_Assembler
 
@@ -5033,7 +5117,7 @@ static MyStringId Description_BlockGroup_UpgradeModuleGroup
 
 static MyStringId Description_BlueprintClass_Ammo
 
-> Ammo
+> Ammo - Bullets and ordinance used in combat situations.
 
 static MyStringId Description_BlueprintClass_BasicComponents
 
@@ -5053,11 +5137,15 @@ static MyStringId Description_BlueprintClass_CommonMetals
 
 static MyStringId Description_BlueprintClass_Components
 
-> Components - Click on any component to assemble it.
+> Components - Components are used in the construction of structural, mechanical, and electrical systems.
 
 static MyStringId Description_BlueprintClass_Consumables
 
 > Consumables - Click on any item to assemble it.
+
+static MyStringId Description_BlueprintClass_Equipment
+
+> Equipment - A variety of utility items and survival equipment.
 
 static MyStringId Description_BlueprintClass_HydrogenBottles
 
@@ -5083,9 +5171,17 @@ static MyStringId Description_BlueprintClass_SmallBlocks
 
 > Small Blocks - Click on any Small Block to assemble all components necessary for it's construction.
 
+static MyStringId Description_BlueprintClass_SurvivalKitIngots
+
+> Ingots - Retrieve materials from mined ore.
+
 static MyStringId Description_BlueprintClass_Tools
 
-> Tools
+> Tools - Handheld instruments that perform a variety of functions.
+
+static MyStringId Description_BlueprintClass_Weapons
+
+> Weapons - Weaponry suitable for combat situations, ranging from personal defense to anti-vehicle.
 
 static MyStringId Description_BuggyCockpit
 
@@ -5167,6 +5263,10 @@ static MyStringId Description_Couch
 
 > A couch for decorating interiors. Can be used as a seat.
 
+static MyStringId Description_CrateBlock
+
+> A large storage crate, reinforced to keep the items contained within it safe from harm.
+
 static MyStringId Description_CryoChamber
 
 > Cryo rooms can store players while they are disconnected from a server. Reduced oxygen consumption for player. Stores toolbar while offline. Connect the cryo room with Oxygen tanks, O2/H2 generators or oxygen farms with conveyors to supply oxygen.
@@ -5235,6 +5335,10 @@ static MyStringId Description_DLC_HeavyIndustry
 
 > Heavy Industry
 
+static MyStringId Description_DLC_Major203DLC
+
+> Decorative Blocks 3
+
 static MyStringId Description_DLC_PreorderPack
 
 > *** Description of pre-order pack DLC ***
@@ -5302,6 +5406,10 @@ static MyStringId Description_EventController
 static MyStringId Description_ExhaustPipe
 
 > The Exhaust Pipe emits particles like smoke and fire to decorate vehicles and structures.
+
+static MyStringId Description_ExplosiveBarrel
+
+> A barrel which has been converted into an improvised explosive. Safe when unarmed. It can be detonated manually, by taking damage or set to detonate after a configurable amount of time.
 
 static MyStringId Description_FAQ_Airlock
 
@@ -6109,7 +6217,7 @@ static MyStringId Description_HangarDoor
 
 static MyStringId Description_HeatVent
 
-> Heat Vents open and emit light when the ships power usage increases.
+> Heat Vents open and emit light when the grid's power usage increases.
 
 static MyStringId Description_HeavyArmor
 
@@ -6566,6 +6674,10 @@ static MyStringId Description_ToiletSeat
 static MyStringId Description_TransparentLCD
 
 > Transparent LCD panels display pictograms, scripts or customized text.
+
+static MyStringId Description_Truss
+
+> Scaffold Blocks can provide light weight structural support to ships and stations.
 
 static MyStringId Description_TurretControlBlock
 
@@ -7035,6 +7147,22 @@ static MyStringId DisplayName_Block_ArmorPanelLight
 
 > Light Armor Panel
 
+static MyStringId DisplayName_Block_ArmorPanelRoundCornerHeavy
+
+> Heavy Armor Panel Round Corner
+
+static MyStringId DisplayName_Block_ArmorPanelRoundCornerLight
+
+> Light Armor Panel Round Corner
+
+static MyStringId DisplayName_Block_ArmorPanelRoundHeavy
+
+> Heavy Armor Panel Round
+
+static MyStringId DisplayName_Block_ArmorPanelRoundLight
+
+> Light Armor Panel Round
+
 static MyStringId DisplayName_Block_ArmorQuarterPanelHeavy
 
 > Heavy Armor Quarter Panel
@@ -7107,6 +7235,18 @@ static MyStringId DisplayName_Block_BarredWindowSlope
 
 > Barred Window Slope
 
+static MyStringId DisplayName_Block_Barrel
+
+> Barrel
+
+static MyStringId DisplayName_Block_BarrelStack
+
+> Stacked Barrels
+
+static MyStringId DisplayName_Block_BarrelThree
+
+> Three Barrels
+
 static MyStringId DisplayName_Block_Base_Components_Assembler
 
 > Base Assembler Comp.
@@ -7138,6 +7278,10 @@ static MyStringId DisplayName_Block_BatteryWarfare2
 static MyStringId DisplayName_Block_Beacon
 
 > Beacon
+
+static MyStringId DisplayName_Block_BeaconReskin
+
+> Round Beacon
 
 static MyStringId DisplayName_Block_BeamBlock
 
@@ -7219,6 +7363,10 @@ static MyStringId DisplayName_Block_ButtonPanel
 
 > Button Panel
 
+static MyStringId DisplayName_Block_ButtonPanelPedestal
+
+> Button Panel Pedestal
+
 static MyStringId DisplayName_Block_Camera
 
 > Camera
@@ -7226,6 +7374,10 @@ static MyStringId DisplayName_Block_Camera
 static MyStringId DisplayName_Block_CameraReskin
 
 > Top Mounted Camera
+
+static MyStringId DisplayName_Block_CapCockpit
+
+> Cab Cockpit
 
 static MyStringId DisplayName_Block_Cockpit1
 
@@ -7251,6 +7403,18 @@ static MyStringId DisplayName_Block_Collector
 
 > Collector
 
+static MyStringId DisplayName_Block_ColorableSolarPanel
+
+> Colorable Solar Panel
+
+static MyStringId DisplayName_Block_ColorableSolarPanelCorner
+
+> Colorable Solar Panel Slope Left
+
+static MyStringId DisplayName_Block_ColorableSolarPanelCornerInverted
+
+> Colorable Solar Panel Slope Right
+
 static MyStringId DisplayName_Block_Connector
 
 > Connector
@@ -7274,6 +7438,10 @@ static MyStringId DisplayName_Block_Contract
 static MyStringId DisplayName_Block_ControlPanel
 
 > Control Panel
+
+static MyStringId DisplayName_Block_ControlPanelPedestal
+
+> Control Panel Pedestal
 
 static MyStringId DisplayName_Block_Conveyor
 
@@ -7423,9 +7591,21 @@ static MyStringId DisplayName_Block_CouchCorner
 
 > Corner Couch
 
+static MyStringId DisplayName_Block_Crate
+
+> Cargo Crate
+
 static MyStringId DisplayName_Block_CryoChamber
 
 > Cryo Chamber
+
+static MyStringId DisplayName_Block_CryoRoom
+
+> Inset Cryo Room
+
+static MyStringId DisplayName_Block_CurvedLCDPanel
+
+> Curved LCD Panel
 
 static MyStringId DisplayName_Block_CylindricalColumn
 
@@ -7499,6 +7679,10 @@ static MyStringId DisplayName_Block_DeskCornerInv
 
 > Desk Corner Inv.
 
+static MyStringId DisplayName_Block_DiagonalLCD
+
+> Sloped LCD Panel
+
 static MyStringId DisplayName_Block_DiagonalWindow
 
 > Diagonal Window
@@ -7535,6 +7719,10 @@ static MyStringId DisplayName_Block_ExhaustPipe
 
 > Exhaust Pipe
 
+static MyStringId DisplayName_Block_ExplosiveBarrel
+
+> Explosive Barrel
+
 static MyStringId DisplayName_Block_FighterCockpit
 
 > Fighter Cockpit
@@ -7566,6 +7754,10 @@ static MyStringId DisplayName_Block_Freight2
 static MyStringId DisplayName_Block_Freight3
 
 > Freight 3
+
+static MyStringId DisplayName_Block_FullBlockLCD
+
+> Inset LCD Panel
 
 static MyStringId DisplayName_Block_FullCoverWall
 
@@ -7645,7 +7837,7 @@ static MyStringId DisplayName_Block_HalfBed
 
 static MyStringId DisplayName_Block_HalfBedOffset
 
-> Half Bed Offset
+> Half Bed Open
 
 static MyStringId DisplayName_Block_HalfCoverWall
 
@@ -7927,6 +8119,10 @@ static MyStringId DisplayName_Block_HeavytArmorSquareSlopedCornerTip
 
 > Heavy Armor Square Sloped Corner Tip Inv.
 
+static MyStringId DisplayName_Block_HoloLCD
+
+> Holo LCD
+
 static MyStringId DisplayName_Block_Hydrogen_Engine
 
 > Hydrogen Engine
@@ -7951,9 +8147,37 @@ static MyStringId DisplayName_Block_IndustrialConveyorSorter
 
 > Industrial Conveyor Sorter
 
+static MyStringId DisplayName_Block_InsetAquarium
+
+> Inset Aquarium
+
+static MyStringId DisplayName_Block_InsetBed
+
+> Inset Bed
+
+static MyStringId DisplayName_Block_InsetBookshelf
+
+> Inset Bookshelf
+
+static MyStringId DisplayName_Block_InsetButtonPanel
+
+> Inset Button Panel
+
+static MyStringId DisplayName_Block_InsetEntertainmentCorner
+
+> Inset Entertainment Corner
+
+static MyStringId DisplayName_Block_InsetKitchen
+
+> Inset Kitchen
+
 static MyStringId DisplayName_Block_InsetLight
 
 > Inset Light
+
+static MyStringId DisplayName_Block_InsetPlantCouch
+
+> Inset Couch
 
 static MyStringId DisplayName_Block_InteriorLight
 
@@ -8002,6 +8226,14 @@ static MyStringId DisplayName_Block_LandingGear
 static MyStringId DisplayName_Block_LargeAtmoThrust
 
 > Large Atmospheric Thruster
+
+static MyStringId DisplayName_Block_LargeAtmoThrustFlat
+
+> Large Flat Atmospheric Thruster
+
+static MyStringId DisplayName_Block_LargeAtmoThrustFlatDShape
+
+> Large Flat Atmospheric Thruster D Shape
 
 static MyStringId DisplayName_Block_LargeAtmoThrustSciFi
 
@@ -8315,6 +8547,10 @@ static MyStringId DisplayName_Block_MedicalRoom
 
 > Medical Room
 
+static MyStringId DisplayName_Block_MedicalRoomReskin
+
+> Corner Medical Room
+
 static MyStringId DisplayName_Block_MedicalStation
 
 > Medical Station
@@ -8398,6 +8634,38 @@ static MyStringId DisplayName_Block_NeonTubesU
 static MyStringId DisplayName_Block_OffensiveCombatBlock
 
 > AI Offensive (Combat)
+
+static MyStringId DisplayName_Block_OffroadShortSuspension1x1
+
+> Offroad Short Wheel Suspension 1x1 Right
+
+static MyStringId DisplayName_Block_OffroadShortSuspension1x1Mirrored
+
+> Offroad Short Wheel Suspension 1x1 Left
+
+static MyStringId DisplayName_Block_OffroadShortSuspension2x2
+
+> Offroad Short Wheel Suspension 2x2 Right
+
+static MyStringId DisplayName_Block_OffroadShortSuspension2x2Mirrored
+
+> Offroad Short Wheel Suspension 2x2 Left
+
+static MyStringId DisplayName_Block_OffroadShortSuspension3x3
+
+> Offroad Short Wheel Suspension 3x3 Right
+
+static MyStringId DisplayName_Block_OffroadShortSuspension3x3mirrored
+
+> Offroad Short Wheel Suspension 3x3 Left
+
+static MyStringId DisplayName_Block_OffroadShortSuspension5x5
+
+> Offroad Short Wheel Suspension 5x5 Right
+
+static MyStringId DisplayName_Block_OffroadShortSuspension5x5mirrored
+
+> Offroad Short Wheel Suspension 5x5 Left
 
 static MyStringId DisplayName_Block_OffroadSuspension1x1
 
@@ -8715,6 +8983,38 @@ static MyStringId DisplayName_Block_ShipWelder
 
 > Welder
 
+static MyStringId DisplayName_Block_ShortSuspension1x1
+
+> Short Wheel Suspension 1x1 Right
+
+static MyStringId DisplayName_Block_ShortSuspension1x1Mirrored
+
+> Short Wheel Suspension 1x1 Left
+
+static MyStringId DisplayName_Block_ShortSuspension2x2
+
+> Short Wheel Suspension 2x2 Right
+
+static MyStringId DisplayName_Block_ShortSuspension2x2Mirrored
+
+> Short Wheel Suspension 2x2 Left
+
+static MyStringId DisplayName_Block_ShortSuspension3x3
+
+> Short Wheel Suspension 3x3 Right
+
+static MyStringId DisplayName_Block_ShortSuspension3x3mirrored
+
+> Short Wheel Suspension 3x3 Left
+
+static MyStringId DisplayName_Block_ShortSuspension5x5
+
+> Short Wheel Suspension 5x5 Right
+
+static MyStringId DisplayName_Block_ShortSuspension5x5mirrored
+
+> Short Wheel Suspension 5x5 Left
+
 static MyStringId DisplayName_Block_Shower
 
 > Shower
@@ -8734,6 +9034,14 @@ static MyStringId DisplayName_Block_SlidingHatchDoorHalf
 static MyStringId DisplayName_Block_SmallAtmoThrust
 
 > Atmospheric Thruster
+
+static MyStringId DisplayName_Block_SmallAtmoThrustFlat
+
+> Flat Atmospheric Thruster
+
+static MyStringId DisplayName_Block_SmallAtmoThrustFlatDShape
+
+> Flat Atmospheric Thruster D Shape
 
 static MyStringId DisplayName_Block_SmallAtmoThrustSciFi
 
@@ -9083,6 +9391,42 @@ static MyStringId DisplayName_Block_TransparentLCD
 
 > Transparent LCD
 
+static MyStringId DisplayName_Block_Truss
+
+> Scaffold Block
+
+static MyStringId DisplayName_Block_TrussAngled
+
+> Scaffold Block Corner
+
+static MyStringId DisplayName_Block_TrussFloor
+
+> Walkable Scaffold Block
+
+static MyStringId DisplayName_Block_TrussFloorAngled
+
+> Walkable Scaffold Block Corner
+
+static MyStringId DisplayName_Block_TrussFloorAngledInverted
+
+> Walkable Scaffold Block Corner Inv.
+
+static MyStringId DisplayName_Block_TrussFloorHalf
+
+> Walkable Half Scaffold Block
+
+static MyStringId DisplayName_Block_TrussHalf
+
+> Half Scaffold Block
+
+static MyStringId DisplayName_Block_TrussLadder
+
+> Scaffold Block Ladder
+
+static MyStringId DisplayName_Block_TrussSloped
+
+> Scaffold Block Slope
+
 static MyStringId DisplayName_Block_VendingMachine
 
 > Vending Machine
@@ -9166,6 +9510,30 @@ static MyStringId DisplayName_Block_WarningSign8
 static MyStringId DisplayName_Block_WarningSign9
 
 > Warning Sign Atmosphere
+
+static MyStringId DisplayName_Block_WarningSignEaster10
+
+> Warning Sign AI Powered
+
+static MyStringId DisplayName_Block_WarningSignEaster11
+
+> Warning Sign GoodAI
+
+static MyStringId DisplayName_Block_WarningSignEaster13
+
+> Warning Sign Memetic Badger 1
+
+static MyStringId DisplayName_Block_WarningSignEaster2
+
+> Warning Sign Memetic Badger 2
+
+static MyStringId DisplayName_Block_WarningSignEaster3
+
+> Warning Sign Grid AI
+
+static MyStringId DisplayName_Block_WarningSignEaster9
+
+> Warning Sign Arrow
 
 static MyStringId DisplayName_Block_WeaponRack
 
@@ -9326,6 +9694,10 @@ static MyStringId DisplayName_Block_WindowWallRight
 static MyStringId DisplayName_Block_WindTurbine
 
 > Wind Turbine
+
+static MyStringId DisplayName_Block_WindTurbineReskin
+
+> Twin-blade Wind Turbine
 
 static MyStringId DisplayName_BlockGroup_AntennaGroup
 
@@ -9551,6 +9923,10 @@ static MyStringId DisplayName_BlueprintClass_EnergeticIngots
 
 > Energetic Ingots
 
+static MyStringId DisplayName_BlueprintClass_Equipment
+
+> Equipment
+
 static MyStringId DisplayName_BlueprintClass_HydrogenBottles
 
 > Hydrogen Bottles
@@ -9583,9 +9959,17 @@ static MyStringId DisplayName_BlueprintClass_Solids
 
 > Solids
 
+static MyStringId DisplayName_BlueprintClass_SurvivalKitIngots
+
+> Ingots
+
 static MyStringId DisplayName_BlueprintClass_Tools
 
 > Tools
+
+static MyStringId DisplayName_BlueprintClass_Weapons
+
+> Weapons
 
 static MyStringId DisplayName_CargoFilledEntityComponent
 
@@ -9715,6 +10099,10 @@ static MyStringId DisplayName_Dead_Astronaut
 
 > Dead Astronaut
 
+static MyStringId DisplayName_DefensiveBasicMission_SavedBeacon
+
+> (Saved Beacon)
+
 static MyStringId DisplayName_DLC_AIUpdateDLC
 
 > Automatons
@@ -9730,6 +10118,10 @@ static MyStringId DisplayName_DLC_DecorativeBlocks
 static MyStringId DisplayName_DLC_DecorativeBlocks2
 
 > Decorative Blocks 2
+
+static MyStringId DisplayName_DLC_DecorativeBlocks3
+
+> Decorative Blocks 3
 
 static MyStringId DisplayName_DLC_DeluxeEdition
 
@@ -9750,6 +10142,10 @@ static MyStringId DisplayName_DLC_HeavyIndustry
 static MyStringId DisplayName_DLC_IndustrialPackDLC
 
 > Industrial Blocks
+
+static MyStringId DisplayName_DLC_Major203DLC
+
+> Decorative Blocks 3
 
 static MyStringId DisplayName_DLC_PreorderPack
 
@@ -10599,6 +10995,10 @@ static MyStringId DisplayName_Screen_BottomRight
 
 > Bottom Right Screen
 
+static MyStringId DisplayName_Screen_Center
+
+> Center Screen
+
 static MyStringId DisplayName_Screen_Keyboard
 
 > Keyboard
@@ -10970,6 +11370,10 @@ static MyStringId ElectricStorm
 static MyStringId EmotionBlock_Currently_Selected_Emotion
 
 > Currently selected emotion :
+
+static MyStringId EmotionControll_SelectedLCDs
+
+> Selected LCDs
 
 static MyStringId EmotionControll_UsableLCDs
 
@@ -14039,6 +14443,10 @@ static MyStringId MeasurementUnit_Rpm
 
 > rpm
 
+static MyStringId Medical_EnableAutorespawn_Tooltip
+
+> This is not the nearest medical room. The "Autorespawn" world setting prevents you from spawning here.
+
 static MyStringId MedicalRoom_factionAssignmentLabel
 
 > Assign player to faction
@@ -15014,6 +15422,10 @@ static MyStringId OffensiveCombatBlock_FacingPriority_Title
 static MyStringId OffensiveCombatBlock_Status_ErrorNotFacingForward
 
 > [Color=#FFFF0000]ERROR: {0} not facing in the forwards direction, this weapon will not be used![/Color]
+
+static MyStringId OffensiveCombatBlock_Status_HitAndRun_WarningNotFacingForward
+
+> Warning: One or more selected weapons are not facing the forwards direction and are not used.
 
 static MyStringId OffensiveCombatBlock_Status_Nominal
 
@@ -21529,7 +21941,7 @@ static MyStringId ToolTipTerminalInventory_ItemInfo
 
 static MyStringId ToolTipTerminalInventory_ItemInfoGamepad
 
-> {CONTROL:GUI:RIGHT_BUTTON} + {GAMEPAD:AXIS_DPAD} Move item Hold {CONTROL:GUI:LEFT_BUTTON} for transfer * 10 Hold {CONTROL:GUI:RIGHT_BUTTON} for transfer * 100 Hold {CONTROL:GUI:LEFT_BUTTON} + {CONTROL:GUI:RIGHT_BUTTON} for transfer * 1000
+> {CONTROL:GUI:RIGHT_BUTTON} + {GAMEPAD:AXIS_DPAD} Move item Hold {CONTROL:GUI:LEFT_BUTTON} for transfer * 10 Hold {CONTROL:GUI:RIGHT_BUTTON} for transfer * 100 Hold {CONTROL:GUI:LEFT_BUTTON} + {CONTROL:GUI:RIGHT_BUTTON} for transfer * 1000 Hold {CONTROL:GUI:BUTTON_A} to split stack
 
 static MyStringId ToolTipTerminalInventory_ShowCharacter
 

@@ -264,6 +264,7 @@ This index contains all types and members available to ingame scripting - with e
 
 ### VRage.Game.ModAPI.Ingame
 
+[FleeMode](VRage.Game.ModAPI.Ingame.FleeMode)  
 [FleeTrigger](VRage.Game.ModAPI.Ingame.FleeTrigger)  
 [GuidanceType](VRage.Game.ModAPI.Ingame.GuidanceType)  
 [IMyCubeBlock](VRage.Game.ModAPI.Ingame.IMyCubeBlock)  
