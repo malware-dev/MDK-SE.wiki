@@ -9,6 +9,7 @@
 
 * [**API Index**](Api-Index)
   * [By namespaces](Namespace-Index)
+  * [Whitelist Overview](Whitelist-Overview)
   * [Type Definition Listing](Type-Definition-Listing)
     * [Blocks](Type-Definition-Listing#blocks) | [Components](Type-Definition-Listing#components)
     * [Blueprints](Type-Definition-Listing#blueprints) | [Ingots](Type-Definition-Listing#ingots) | [Ores](Type-Definition-Listing#ores) | [Gas](Type-Definition-Listing#gas)
