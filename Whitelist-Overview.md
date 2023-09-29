@@ -1,3 +1,5 @@
+The full whitelist as it is defined in the game, with pretty formatting.
+
 ### Content
 * [mscorlib.dll](#mscorlibdll)
 * [Sandbox.Common.dll](#SandboxCommondll)
@@ -402,5 +404,8 @@
 * Full namespaces:
     * `VRageMath.*`
 
-
 > Generated from SE v203.024
+
+***
+
+_A big thank you goes to Digi for providing this page._
