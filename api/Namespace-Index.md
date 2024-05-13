@@ -32,6 +32,7 @@ This index contains all types and members available to ingame scripting - with e
 
 ### Sandbox.ModAPI.Ingame
 
+[BroadcastTarget](Sandbox.ModAPI.Ingame.BroadcastTarget)  
 [ChargeMode](Sandbox.ModAPI.Ingame.ChargeMode)  
 [DoorStatus](Sandbox.ModAPI.Ingame.DoorStatus)  
 [FlightMode](Sandbox.ModAPI.Ingame.FlightMode)  
@@ -50,9 +51,11 @@ This index contains all types and members available to ingame scripting - with e
 [IMyBatteryBlock](Sandbox.ModAPI.Ingame.IMyBatteryBlock)  
 [IMyBeacon](Sandbox.ModAPI.Ingame.IMyBeacon)  
 [IMyBlockGroup](Sandbox.ModAPI.Ingame.IMyBlockGroup)  
+[IMyBroadcastControllerBlock](Sandbox.ModAPI.Ingame.IMyBroadcastControllerBlock)  
 [IMyBroadcastListener](Sandbox.ModAPI.Ingame.IMyBroadcastListener)  
 [IMyCameraBlock](Sandbox.ModAPI.Ingame.IMyCameraBlock)  
 [IMyCargoContainer](Sandbox.ModAPI.Ingame.IMyCargoContainer)  
+[IMyChatBroadcastControllerComponent](Sandbox.ModAPI.Ingame.IMyChatBroadcastControllerComponent)  
 [IMyCockpit](Sandbox.ModAPI.Ingame.IMyCockpit)  
 [IMyCollector](Sandbox.ModAPI.Ingame.IMyCollector)  
 [IMyConveyor](Sandbox.ModAPI.Ingame.IMyConveyor)  
@@ -132,6 +135,7 @@ This index contains all types and members available to ingame scripting - with e
 [IMyWarhead](Sandbox.ModAPI.Ingame.IMyWarhead)  
 [IMyWheel](Sandbox.ModAPI.Ingame.IMyWheel)  
 [IMyWindTurbine](Sandbox.ModAPI.Ingame.IMyWindTurbine)  
+[IUserCustomizableTerminalAction](Sandbox.ModAPI.Ingame.IUserCustomizableTerminalAction)  
 [MyAssemblerMode](Sandbox.ModAPI.Ingame.MyAssemblerMode)  
 [MyConveyorSorterMode](Sandbox.ModAPI.Ingame.MyConveyorSorterMode)  
 [MyDetectedEntityInfo](Sandbox.ModAPI.Ingame.MyDetectedEntityInfo)  
@@ -170,6 +174,7 @@ This index contains all types and members available to ingame scripting - with e
 
 [IMyAirVent](SpaceEngineers.Game.ModAPI.Ingame.IMyAirVent)  
 [IMyArtificialMassBlock](SpaceEngineers.Game.ModAPI.Ingame.IMyArtificialMassBlock)  
+[IMyBroadcastController](SpaceEngineers.Game.ModAPI.Ingame.IMyBroadcastController)  
 [IMyButtonPanel](SpaceEngineers.Game.ModAPI.Ingame.IMyButtonPanel)  
 [IMyControlPanel](SpaceEngineers.Game.ModAPI.Ingame.IMyControlPanel)  
 [IMyGravityGenerator](SpaceEngineers.Game.ModAPI.Ingame.IMyGravityGenerator)  
@@ -191,6 +196,7 @@ This index contains all types and members available to ingame scripting - with e
 [IMySoundBlock](SpaceEngineers.Game.ModAPI.Ingame.IMySoundBlock)  
 [IMySpaceBall](SpaceEngineers.Game.ModAPI.Ingame.IMySpaceBall)  
 [IMyTimerBlock](SpaceEngineers.Game.ModAPI.Ingame.IMyTimerBlock)  
+[IMyTransponder](SpaceEngineers.Game.ModAPI.Ingame.IMyTransponder)  
 [IMyTurretControlBlock](SpaceEngineers.Game.ModAPI.Ingame.IMyTurretControlBlock)  
 [IMyVirtualMass](SpaceEngineers.Game.ModAPI.Ingame.IMyVirtualMass)  
 [LandingGearMode](SpaceEngineers.Game.ModAPI.Ingame.LandingGearMode)  
@@ -281,6 +287,7 @@ This index contains all types and members available to ingame scripting - with e
 [MyItemType](VRage.Game.ModAPI.Ingame.MyItemType)  
 [MyPhysicalInventoryItemExtensions_ModAPI](VRage.Game.ModAPI.Ingame.MyPhysicalInventoryItemExtensions_ModAPI)  
 [MyStoreItemDataSimple](VRage.Game.ModAPI.Ingame.MyStoreItemDataSimple)  
+[MyTransponderRelationFilter](VRage.Game.ModAPI.Ingame.MyTransponderRelationFilter)  
 [OffensiveCombatTargetPriority](VRage.Game.ModAPI.Ingame.OffensiveCombatTargetPriority)
 
 ### VRage.Game.ModAPI.Ingame.Utilities

@@ -30,6 +30,7 @@ Describes one of block LCDs where you can write text or draw things (PB scriptin
 * MyObjectBuilder_TextPanel/LargeLCDPanel5x5  
 * MyObjectBuilder_TextPanel/LargeLCDPanelWide  
 * MyObjectBuilder_TextPanel/LargeTextPanel  
+* MyObjectBuilder_TextPanel/SmallBlockConsoleModuleScreens  
 * MyObjectBuilder_TextPanel/SmallBlockCorner_LCD_1  
 * MyObjectBuilder_TextPanel/SmallBlockCorner_LCD_2  
 * MyObjectBuilder_TextPanel/SmallBlockCorner_LCD_Flat_1  

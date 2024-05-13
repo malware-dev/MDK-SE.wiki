@@ -717,7 +717,7 @@ static MyStringId BlockPropertiesText_DepletedIn
 
 static MyStringId BlockPropertiesText_Effectiveness
 
-> Effectiveness:
+> Yield Rate:
 
 static MyStringId BlockPropertiesText_Efficiency
 
@@ -801,7 +801,11 @@ static MyStringId BlockPropertiesText_PistonCurrentPosition
 
 static MyStringId BlockPropertiesText_Productivity
 
-> Productivity:
+> Refine Speed:
+
+static MyStringId BlockPropertiesText_Productivity_Assembler
+
+> Production Speed:
 
 static MyStringId BlockPropertiesText_RechargedIn
 
@@ -1146,6 +1150,10 @@ static MyStringId BlockPropertyItem_TargetOptions_Unknown
 static MyStringId BlockPropertyPopup_AutoPilotToolbarOpen
 
 > Set actions to be done when autopilot reaches this waypoint
+
+static MyStringId BlockPropertyProperties_ChargeEfficiency
+
+> Charge Efficiency:
 
 static MyStringId BlockPropertyProperties_CurrentInput
 
@@ -1939,6 +1947,10 @@ static MyStringId BlockPropertyTitle_ShowTextOnScreen
 
 > Show text on screen
 
+static MyStringId BlockPropertyTitle_SignalReceiverToolbarOpen
+
+> Setup actions
+
 static MyStringId BlockPropertyTitle_Silent
 
 > Silent
@@ -2314,6 +2326,158 @@ static MyStringId BriefingTutorial09ShipFlight
 static MyStringId BriefingTutorial10Grids
 
 > This tutorial aims to illuminate the nature of small, large and station grids, the rules that govern them and how you can join them with the merge block. There is also a brief section on floating objects.
+
+static MyStringId BroadcastController_BroadcastTarget_Everyone
+
+> Everyone
+
+static MyStringId BroadcastController_BroadcastTarget_Faction
+
+> Faction Only
+
+static MyStringId BroadcastController_BroadcastTarget_Owner
+
+> Owner Only
+
+static MyStringId BroadcastController_BroadcastTarget_Title
+
+> Broadcast Target
+
+static MyStringId BroadcastController_BroadcastTarget_Tooltip
+
+> Set who receives the message.
+
+static MyStringId BroadcastController_CustomName_Title
+
+> Custom Name
+
+static MyStringId BroadcastController_CustomName_Tooltip
+
+> Sets a custom name, displayed before each message.
+
+static MyStringId BroadcastController_DetailInfo_AntispamCooldown
+
+> Anti-spam cooldown: {0} s remaining.
+
+static MyStringId BroadcastController_DetailInfo_MessagesInBuffer
+
+> Messages in buffer: {0}.
+
+static MyStringId BroadcastController_DetailInfo_NoAntenna
+
+> Error: No antenna found.
+
+static MyStringId BroadcastController_DetailInfo_NoFunctionalAntenna
+
+> Error: Antennas inaccessible.
+
+static MyStringId BroadcastController_DetailInfo_NoMessages
+
+> Error: No messages stored.
+
+static MyStringId BroadcastController_DetailInfo_OwnerOffline
+
+> Owner offline, Range restricted: {0} m
+
+static MyStringId BroadcastController_Message1_Title
+
+> Message 1
+
+static MyStringId BroadcastController_Message2_Title
+
+> Message 2
+
+static MyStringId BroadcastController_Message3_Title
+
+> Message 3
+
+static MyStringId BroadcastController_Message4_Title
+
+> Message 4
+
+static MyStringId BroadcastController_Message5_Title
+
+> Message 5
+
+static MyStringId BroadcastController_Message6_Title
+
+> Message 6
+
+static MyStringId BroadcastController_Message7_Title
+
+> Message 7
+
+static MyStringId BroadcastController_Message8_Title
+
+> Message 8
+
+static MyStringId BroadcastController_SendGps_Title
+
+> Send GPS
+
+static MyStringId BroadcastController_SendGps_Tooltip
+
+> Send current position
+
+static MyStringId BroadcastController_SetBroadcastTarget_Everyone
+
+> Enable Everyone
+
+static MyStringId BroadcastController_SetBroadcastTarget_Faction
+
+> Enable Faction Only
+
+static MyStringId BroadcastController_SetBroadcastTarget_Owner
+
+> Enable Owner Only
+
+static MyStringId BroadcastController_TransmitMessage1_Title
+
+> Transmit Message 1
+
+static MyStringId BroadcastController_TransmitMessage2_Title
+
+> Transmit Message 2
+
+static MyStringId BroadcastController_TransmitMessage3_Title
+
+> Transmit Message 3
+
+static MyStringId BroadcastController_TransmitMessage4_Title
+
+> Transmit Message 4
+
+static MyStringId BroadcastController_TransmitMessage5_Title
+
+> Transmit Message 5
+
+static MyStringId BroadcastController_TransmitMessage6_Title
+
+> Transmit Message 6
+
+static MyStringId BroadcastController_TransmitMessage7_Title
+
+> Transmit Message 7
+
+static MyStringId BroadcastController_TransmitMessage8_Title
+
+> Transmit Message 8
+
+static MyStringId BroadcastController_TransmitRandomMessage_Title
+
+> Send Random Message
+
+static MyStringId BroadcastController_TransmitRandomMessage_Tooltip
+
+> Selects random message and transmits that message.
+
+static MyStringId BroadcastController_UseAntenna_Title
+
+> Use Antenna
+
+static MyStringId BroadcastController_UseAntenna_Tooltip
+
+> Enable broadcasting using antennas. If left unchecked, only players inside cockpits on this grid will see the message(s).
 
 static MyStringId BroadcastScreen_Antenna
 
@@ -2762,6 +2926,26 @@ static MyStringId ChatScreen_TerminalSendMessageDisabled
 static MyStringId ChatScreen_TerminaMessageBox
 
 > Insert your message
+
+static MyStringId ClaimAuthorship_BlockDespawnNotification
+
+> Unclaimed blocks will despawn in {0}
+
+static MyStringId ClaimAuthorship_Text
+
+> Claiming this grid will transfer all of its PCU to you and prevent it from despawning. Blocks will still need to be hacked to gain ownership PCU Needed to Claim: {0} Available PCU {1}
+
+static MyStringId ClaimAuthorship_Title
+
+> Claim NPC Grid
+
+static MyStringId ClaimAuthorship_Tooltip_Limit
+
+> Claim the PCU of this grid. You reached your {0} limit.
+
+static MyStringId ClaimAuthorship_Tooltip_PCU
+
+> Claim the PCU of this grid. You must have {0} PCU available.
 
 static MyStringId ClaimSkin_Help_Screen
 
@@ -4399,6 +4583,10 @@ static MyStringId Crossplay_Disabled_Warning
 
 > Crossplay servers are disabled. Go to the Game Options menu to enable.
 
+static MyStringId CryopodDeathNotification_OkButtonTooltip
+
+> Respawn at the nearest Medical Room or transition to the respawn screen, based on the configured world settings
+
 static MyStringId CubeBuilder_CubeSizeModeChange
 
 > Press {0} again{1}to change block size.
@@ -4486,6 +4674,10 @@ static MyStringId CustomWorld_NeverSurrender
 static MyStringId CustomWorld_PetramOrbiter
 
 > Pertam Orbiter
+
+static MyStringId CustomWorld_RedShip2
+
+> Red Ship v2
 
 static MyStringId CustomWorld_RivalPlatforms
 
@@ -4649,7 +4841,7 @@ static MyStringId DefensiveCombatBlock_FleeMode_ToGPSOrBeacon
 
 static MyStringId DefensiveCombatBlock_FleeMode_Tooltip
 
-> Determines where the grid will flee to. Away from target - The grid will flee into the opposite direction of a threat. To GPS / Beacon - The grid will flee towards a selected GPS or Beacon
+> Determines where the grid will flee to. Away from target - The grid will flee into the opposite direction of a threat. To GPS / Beacon - The grid will flee towards a selected GPS or Beacon.
 
 static MyStringId DefensiveCombatBlock_FleeTo
 
@@ -5183,6 +5375,10 @@ static MyStringId Description_BlueprintClass_Weapons
 
 > Weapons - Weaponry suitable for combat situations, ranging from personal defense to anti-vehicle.
 
+static MyStringId Description_BroadcastController
+
+> The Broadcast Controller transmits custom messages to players using the chat window. Use antennas to increase the range.
+
 static MyStringId Description_BuggyCockpit
 
 > The Buggy Cockpit is similar to the rover cockpit but with a roll cage to keep you safe. Please keep hands and feet inside.
@@ -5222,6 +5418,10 @@ static MyStringId Description_Connector
 static MyStringId Description_Console
 
 > A console table for decorating interiors, projecting ships and stations in custom scale, as well as displaying pictograms or customized text on its displays.
+
+static MyStringId Description_ConsoleModule
+
+> Console module blocks can be used to make a working station appear productive and important.
 
 static MyStringId Description_ContractBlock
 
@@ -5306,6 +5506,10 @@ static MyStringId Description_DeskCorner
 static MyStringId Description_DiagonalWindow
 
 > Diagonal window shutters can be used as stairs.
+
+static MyStringId Description_DLC_Anniversary
+
+> Anniversary
 
 static MyStringId Description_DLC_Automatons
 
@@ -6135,6 +6339,10 @@ static MyStringId Description_FireCover
 
 > Fire Covers provide cover in interiors or can be used to prevent players from walking off ledges.
 
+static MyStringId Description_FlareGun
+
+> Flare Guns can be used to signal your position to others or to temporarily illuminate your surroundings.
+
 static MyStringId Description_FlightMovementBlock
 
 > Type: Move This controls the movement of an AI grid, using available thrusters and gyros. Used in conjunction with other AI type blocks, it will attempt to move the grid to waypoints provided by other AI blocks. An active Move type block is required to make an AI grid move.
@@ -6294,6 +6502,10 @@ static MyStringId Description_LargeCalibreTurret
 static MyStringId Description_LargeCargoContainer
 
 > Large containers can be used to store many items.
+
+static MyStringId Description_LargeFlareLauncher
+
+> A launcher for signalling or putting up a spectacle.
 
 static MyStringId Description_LargeRocketLauncher
 
@@ -6623,6 +6835,10 @@ static MyStringId Description_Stairs
 
 > Stairs can be used to traverse heights.
 
+static MyStringId Description_StatueEngineer
+
+> A statue to celebrate the 10th anniversary of Space Engineers.
+
 static MyStringId Description_SteelCatwalk
 
 > Catwalks can be used to build walkways or function as thin walls.
@@ -6674,6 +6890,10 @@ static MyStringId Description_ToiletSeat
 static MyStringId Description_TransparentLCD
 
 > Transparent LCD panels display pictograms, scripts or customized text.
+
+static MyStringId Description_Transponder
+
+> Action Relay blocks, in conjunction with Antennas, can trigger actions on other Action Relay blocks on other grids using the corresponding channel.
 
 static MyStringId Description_Truss
 
@@ -7155,9 +7375,25 @@ static MyStringId DisplayName_Block_ArmorPanelRoundCornerLight
 
 > Light Armor Panel Round Corner
 
+static MyStringId DisplayName_Block_ArmorPanelRoundFaceHeavy
+
+> Heavy Armor Panel Round Face
+
+static MyStringId DisplayName_Block_ArmorPanelRoundFaceLight
+
+> Light Armor Panel Round Face
+
 static MyStringId DisplayName_Block_ArmorPanelRoundHeavy
 
 > Heavy Armor Panel Round
+
+static MyStringId DisplayName_Block_ArmorPanelRoundInvertedCornerHeavy
+
+> Heavy Armor Panel Round Inverted Corner
+
+static MyStringId DisplayName_Block_ArmorPanelRoundInvertedCornerLight
+
+> Light Armor Panel Round Inverted Corner
 
 static MyStringId DisplayName_Block_ArmorPanelRoundLight
 
@@ -7355,6 +7591,10 @@ static MyStringId DisplayName_Block_BridgeWindow1x1Slope
 
 > Bridge Window Slope
 
+static MyStringId DisplayName_Block_BroadcastController
+
+> Broadcast Controller
+
 static MyStringId DisplayName_Block_BuggyCockpit
 
 > Buggy Cockpit
@@ -7415,6 +7655,10 @@ static MyStringId DisplayName_Block_ColorableSolarPanelCornerInverted
 
 > Colorable Solar Panel Slope Right
 
+static MyStringId DisplayName_Block_CompactAntenna
+
+> Compact Antenna
+
 static MyStringId DisplayName_Block_Connector
 
 > Connector
@@ -7426,6 +7670,26 @@ static MyStringId DisplayName_Block_ConnectorSmall
 static MyStringId DisplayName_Block_Console
 
 > Console Block
+
+static MyStringId DisplayName_Block_ConsoleModule
+
+> Console Module
+
+static MyStringId DisplayName_Block_ConsoleModuleButtons
+
+> Console Module Buttons
+
+static MyStringId DisplayName_Block_ConsoleModuleCorner
+
+> Console Module Corner
+
+static MyStringId DisplayName_Block_ConsoleModuleInvertedCorner
+
+> Console Module Corner Inv.
+
+static MyStringId DisplayName_Block_ConsoleModuleScreens
+
+> Console Module LCD
 
 static MyStringId DisplayName_Block_Construction_Components_Assembler
 
@@ -7583,6 +7847,46 @@ static MyStringId DisplayName_Block_CornerLightDouble
 
 > Corner Light - Double
 
+static MyStringId DisplayName_Block_Corridor
+
+> Corridor
+
+static MyStringId DisplayName_Block_CorridorCorner
+
+> Corridor Corner
+
+static MyStringId DisplayName_Block_CorridorDoubleWindow
+
+> Corridor Double Windowed Sides
+
+static MyStringId DisplayName_Block_CorridorLight
+
+> Corridor Light
+
+static MyStringId DisplayName_Block_CorridorNarrow
+
+> Corridor Narrow
+
+static MyStringId DisplayName_Block_CorridorNarrowStowage
+
+> Corridor Narrow Stowage
+
+static MyStringId DisplayName_Block_CorridorT
+
+> Corridor T Intersection
+
+static MyStringId DisplayName_Block_CorridorWindow
+
+> Corridor Windowed Side
+
+static MyStringId DisplayName_Block_CorridorWindowRoof
+
+> Corridor Windowed Roof
+
+static MyStringId DisplayName_Block_CorridorX
+
+> Corridor X Intersection
+
 static MyStringId DisplayName_Block_Couch
 
 > Couch
@@ -7723,6 +8027,26 @@ static MyStringId DisplayName_Block_ExplosiveBarrel
 
 > Explosive Barrel
 
+static MyStringId DisplayName_Block_ExtendedWindow
+
+> Bay Window
+
+static MyStringId DisplayName_Block_ExtendedWindowCorner
+
+> Bay Window Corner
+
+static MyStringId DisplayName_Block_ExtendedWindowDome
+
+> Bay Window Dome
+
+static MyStringId DisplayName_Block_ExtendedWindowEnd
+
+> Bay Window End
+
+static MyStringId DisplayName_Block_ExtendedWindowRailing
+
+> Bay Window Railing
+
 static MyStringId DisplayName_Block_FighterCockpit
 
 > Fighter Cockpit
@@ -7734,6 +8058,10 @@ static MyStringId DisplayName_Block_FireCover
 static MyStringId DisplayName_Block_FireCoverCorner
 
 > Fire Cover Corner
+
+static MyStringId DisplayName_Block_FlareLauncher
+
+> Firework Launcher
 
 static MyStringId DisplayName_Block_FlightMovementBlock
 
@@ -8179,6 +8507,30 @@ static MyStringId DisplayName_Block_InsetPlantCouch
 
 > Inset Couch
 
+static MyStringId DisplayName_Block_InsetWall
+
+> Inset Wall
+
+static MyStringId DisplayName_Block_InsetWallCorner
+
+> Inset Wall Corner
+
+static MyStringId DisplayName_Block_InsetWallCornerInverted
+
+> Inset Wall Corner Inv.
+
+static MyStringId DisplayName_Block_InsetWallLight
+
+> Inset Wall Light
+
+static MyStringId DisplayName_Block_InsetWallPillar
+
+> Inset Wall Pillar
+
+static MyStringId DisplayName_Block_InsetWallSlope
+
+> Inset Wall Diagonal
+
 static MyStringId DisplayName_Block_InteriorLight
 
 > Interior Light
@@ -8586,6 +8938,14 @@ static MyStringId DisplayName_Block_MergeBlockSmall
 static MyStringId DisplayName_Block_MissileTurret
 
 > Rocket Turret
+
+static MyStringId DisplayName_Block_NarrowDoor
+
+> Narrow Door
+
+static MyStringId DisplayName_Block_NarrowDoorHalf
+
+> Narrow Door Half
 
 static MyStringId DisplayName_Block_NeonTubesBendDown
 
@@ -9119,6 +9479,10 @@ static MyStringId DisplayName_Block_Stairs
 
 > Stairs
 
+static MyStringId DisplayName_Block_StatueEngineer
+
+> Anniversary Statue
+
 static MyStringId DisplayName_Block_SteelCatwalk
 
 > Steel Catwalk
@@ -9391,6 +9755,10 @@ static MyStringId DisplayName_Block_TransparentLCD
 
 > Transparent LCD
 
+static MyStringId DisplayName_Block_Transponder
+
+> Action Relay
+
 static MyStringId DisplayName_Block_Truss
 
 > Scaffold Block
@@ -9415,6 +9783,18 @@ static MyStringId DisplayName_Block_TrussFloorHalf
 
 > Walkable Half Scaffold Block
 
+static MyStringId DisplayName_Block_TrussFloorT
+
+> Walkable Scaffold Block T
+
+static MyStringId DisplayName_Block_TrussFloorX
+
+> Walkable Scaffold Block X
+
+static MyStringId DisplayName_Block_TrussFrame
+
+> Scaffold Frame
+
 static MyStringId DisplayName_Block_TrussHalf
 
 > Half Scaffold Block
@@ -9423,9 +9803,41 @@ static MyStringId DisplayName_Block_TrussLadder
 
 > Scaffold Block Ladder
 
+static MyStringId DisplayName_Block_TrussPillar
+
+> Truss Pillar
+
+static MyStringId DisplayName_Block_TrussPillarDecoy
+
+> Truss Decoy
+
+static MyStringId DisplayName_Block_TrussPillarDiagonal
+
+> Truss Pillar Diagonal
+
+static MyStringId DisplayName_Block_TrussPillarLight
+
+> Truss Light
+
+static MyStringId DisplayName_Block_TrussPillarOffset
+
+> Truss Pillar Offset
+
+static MyStringId DisplayName_Block_TrussPillarT
+
+> Truss Pillar T
+
+static MyStringId DisplayName_Block_TrussPillarX
+
+> Truss Pillar X
+
 static MyStringId DisplayName_Block_TrussSloped
 
 > Scaffold Block Slope
+
+static MyStringId DisplayName_Block_TrussSlopedFrame
+
+> Scaffold Sloped Frame
 
 static MyStringId DisplayName_Block_VendingMachine
 
@@ -9971,6 +10383,10 @@ static MyStringId DisplayName_BlueprintClass_Weapons
 
 > Weapons
 
+static MyStringId DisplayName_CargoBag
+
+> Cargo Bag ({0})
+
 static MyStringId DisplayName_CargoFilledEntityComponent
 
 > Cargo Filled %
@@ -10067,6 +10483,10 @@ static MyStringId DisplayName_CloseHelmet
 
 > Close Helmet
 
+static MyStringId DisplayName_Community
+
+> Community
+
 static MyStringId DisplayName_ConvSorterTypes_Ammo
 
 > *ammo*
@@ -10107,6 +10527,10 @@ static MyStringId DisplayName_DLC_AIUpdateDLC
 
 > Automatons
 
+static MyStringId DisplayName_DLC_Anniversary
+
+> Anniversary
+
 static MyStringId DisplayName_DLC_Automatons
 
 > Automatons
@@ -10122,6 +10546,10 @@ static MyStringId DisplayName_DLC_DecorativeBlocks2
 static MyStringId DisplayName_DLC_DecorativeBlocks3
 
 > Decorative Blocks 3
+
+static MyStringId DisplayName_DLC_DecorativeBlocks4
+
+> Signal Blocks
 
 static MyStringId DisplayName_DLC_DeluxeEdition
 
@@ -10519,6 +10947,38 @@ static MyStringId DisplayName_Item_Explosives
 
 > Explosives
 
+static MyStringId DisplayName_Item_FireworksBoxBlue
+
+> Fireworks Blue
+
+static MyStringId DisplayName_Item_FireworksBoxGreen
+
+> Fireworks Green
+
+static MyStringId DisplayName_Item_FireworksBoxPink
+
+> Fireworks Pink
+
+static MyStringId DisplayName_Item_FireworksBoxRainbow
+
+> Fireworks Rainbow
+
+static MyStringId DisplayName_Item_FireworksBoxRed
+
+> Fireworks Red
+
+static MyStringId DisplayName_Item_FireworksBoxYellow
+
+> Fireworks Yellow
+
+static MyStringId DisplayName_Item_FlareClip
+
+> Flare Gun Clip
+
+static MyStringId DisplayName_Item_FlareGun
+
+> Flare Gun
+
 static MyStringId DisplayName_Item_FullAutoPistol
 
 > S-20A Pistol
@@ -10855,6 +11315,10 @@ static MyStringId DisplayName_OpenHelmet
 
 > Open Helmet
 
+static MyStringId DisplayName_OpenInCommunity
+
+> Open in Community
+
 static MyStringId DisplayName_PathRecorderBlock
 
 > AI Recorder (Task)
@@ -11055,6 +11519,26 @@ static MyStringId DisplayName_Screen_TopRight
 
 > Top Right Screen
 
+static MyStringId DisplayName_Space_spider
+
+> Sabiroid
+
+static MyStringId DisplayName_Space_spider_black
+
+> Black Sabiroid
+
+static MyStringId DisplayName_Space_spider_brown
+
+> Brown Sabiroid
+
+static MyStringId DisplayName_Space_spider_green
+
+> Green Sabiroid
+
+static MyStringId DisplayName_Space_Wolf
+
+> Wolf
+
 static MyStringId DisplayName_Stretching
 
 > Stretching
@@ -11070,6 +11554,10 @@ static MyStringId DisplayName_TargetOptions_Propulsion
 static MyStringId DisplayName_TargetOptions_Weapons
 
 > Weapons
+
+static MyStringId DisplayName_TemporaryContainer
+
+> Temporary Container
 
 static MyStringId DisplayName_TSS_ArtificialHorizon
 
@@ -11671,6 +12159,10 @@ static MyStringId Fastest
 
 > Fastest
 
+static MyStringId FeatureNotSupported
+
+> This feature is not supported
+
 static MyStringId FirstApril2014
 
 > 1st April! Don't tell anyone!
@@ -11725,7 +12217,7 @@ static MyStringId FlightMovementBlock_MaxPitchAngle
 
 static MyStringId FlightMovementBlock_MaxPitchAngle_Tooltip
 
-> When moving to a waypoint in P-Gravity, the grid may pitch up or down by this angle
+> When moving to a waypoint in P-Gravity, the grid may pitch up or down by this angle. Note: A low value may prevent the grid from being able to target things close to the ground.
 
 static MyStringId FlightMovementBlock_MaxRollAngle
 
@@ -11854,6 +12346,14 @@ static MyStringId GameOptions_Help_Screen_TabCrosshair
 static MyStringId GameOptions_Help_Screen_TabGeneral
 
 > {CONTROL:GUI:BUTTON_Y} Reset Good.bot hints {CONTROL:GUI:BUTTON_X} OK {CONTROL:GUI:CANCEL} Back
+
+static MyStringId GameOptions_MuteBroadcastControllers
+
+> Mute Broadcast Controllers
+
+static MyStringId GameOptionsTooltip_MuteBroadcastControllers
+
+> Mutes every Broadcast Controller in the game.
 
 static MyStringId Gamepad_Help_Back
 
@@ -12121,7 +12621,7 @@ static MyStringId GuiTriggerWwwLink
 
 static MyStringId HelpScreen_Chat
 
-> Open chat
+> Chat
 
 static MyStringId HelpScreen_Contracts
 
@@ -13871,6 +14371,10 @@ static MyStringId JoinScreen_GTXGamingBanner
 
 > Rent your server here.
 
+static MyStringId Jukebox_Script_DlcUnavailable
+
+> Missing {0} DLC
+
 static MyStringId Jukebox_Script_NoTracksAvailable
 
 > No tracks available
@@ -14495,6 +14999,10 @@ static MyStringId MedicalsScreen_Help_RespawnList
 
 > {CONTROL:GUI:ACCEPT} Respawn
 
+static MyStringId MergeBlock_UnclaimedError
+
+> [Color=#FFFF0000]ERROR: Cannot merge while the grid is unclaimed![/Color]
+
 static MyStringId MessageBoxCaptionDoYouWishToPublishScenario
 
 > PUBLISH SCENARIO
@@ -14742,6 +15250,10 @@ static MyStringId Notification_BlueprintScriptRemoved
 static MyStringId Notification_ControllableBlockIsDamaged
 
 > {0} is damaged!
+
+static MyStringId Notification_DeconstructionLoss
+
+> Some components will be lost if removed.
 
 static MyStringId Notification_NoControl
 
@@ -15119,6 +15631,10 @@ static MyStringId NotificationHintPreviewsItem
 
 > Press {0} for Previous item
 
+static MyStringId NotificationHintSoundBlockDlcUnavailable
+
+> This item won't play as the {0} DLC is missing
+
 static MyStringId NotificationHintSwitchWeaponMode
 
 > Press {0} to switch between single/all weapon mode.
@@ -15493,7 +16009,7 @@ static MyStringId OffensiveCombatHitAndRun_BreakOffDistance_Title
 
 static MyStringId OffensiveCombatHitAndRun_BreakOffDistance_Tooltip
 
-> At this distance to the target, this grid should retreat
+> At this distance to the target, this grid should retreat. Note: A value lower than the min. altitude in the active Move block can cause the grid to never reach this distance.
 
 static MyStringId OffensiveCombatHitAndRun_PassOverTarget_Title
 
@@ -15537,7 +16053,7 @@ static MyStringId OffensiveCombatHitAndRun_RetreatTimeout_Title
 
 static MyStringId OffensiveCombatHitAndRun_RetreatTimeout_Tooltip
 
-> The time this grid should take to attempt to reach its retreat distance. If it runs out of time, a new attack run will start regardless of distance from the target.
+> The time this grid should take to attempt to reach its retreat distance. If it runs out of time, a new attack run will start regardless of distance from the target. Note: A low value can cause the grid to never reach the retreat distance, and repeatedly attempt to restart the attack run.
 
 static MyStringId OffensiveCombatHitAndRun_SelectedWeapons_Title
 
@@ -15809,7 +16325,7 @@ static MyStringId PathRecorderComponent_StatusMessage_NoWaypoints
 
 static MyStringId PathRecorderComponent_StatusMessage_PlayingPathNextWaypoint
 
-> Status: Moving to Recorder index: {0}
+> Status: Moving to Recorder waypoint: {0}
 
 static MyStringId PathRecorderComponent_StatusMessage_Recording
 
@@ -16194,6 +16710,14 @@ static MyStringId QuickstartNoDx9SelectDifferent
 static MyStringId QuickstartNoPlanets
 
 > Game will load scenario with no planets
+
+static MyStringId QuickStartNotification_Title
+
+> Would you like to try Quick Start instead?
+
+static MyStringId QuickStartNotification_Yes
+
+> Play Quick Start
 
 static MyStringId QuickstartSelectDifferent
 
@@ -17119,6 +17643,10 @@ static MyStringId RadialMenuGroupTitle_Decoration5
 
 > Decoration #5
 
+static MyStringId RadialMenuGroupTitle_Decoration6
+
+> Decoration #6
+
 static MyStringId RadialMenuGroupTitle_GasLogistics
 
 > Gas & Logistics
@@ -17490,6 +18018,26 @@ static MyStringId ScenarioProgressTimeLimit
 static MyStringId ScenarioProgressWinConditions
 
 > Win conditions
+
+static MyStringId ScenarioSelectionScreen_BrowseCommunity
+
+> Browse Community
+
+static MyStringId ScenarioSelectionScreen_Filter
+
+> Filter:
+
+static MyStringId ScenarioSelectionScreen_FilterAlphabetical
+
+> Alphabetical
+
+static MyStringId ScenarioSelectionScreen_LocalScenario
+
+> Local scenario
+
+static MyStringId ScenarioSelectionScreen_Sort
+
+> Sort:
 
 static MyStringId ScenarioSettings_CanJoinRunning
 
@@ -18094,6 +18642,10 @@ static MyStringId ScreenDebugAdminMenu_Powered
 static MyStringId ScreenDebugAdminMenu_Refresh
 
 > Refresh
+
+static MyStringId ScreenDebugAdminMenu_RemoveCargoBags
+
+> Remove cargo bags
 
 static MyStringId ScreenDebugAdminMenu_RemoveCharacterNotification
 
@@ -18727,6 +19279,10 @@ static MyStringId ScreenMedicals_RequiresAcceptance
 
 > Requires acceptance from a leader.
 
+static MyStringId ScreenMedicals_RespawnOutsideWorld
+
+> The spawn points in this world are outside of the world size limit and/or the spawn points are obstructed. Please increase the world size limit.
+
 static MyStringId ScreenMedicals_RespawnShipNotReady
 
 > Not ready
@@ -19255,6 +19811,10 @@ static MyStringId SetTriggerSizeDialog
 
 > Set trigger size dialog
 
+static MyStringId SetValue_Action_SetLabel
+
+> Set label
+
 static MyStringId SharedBlueprint
 
 > Shared Blueprint
@@ -19299,6 +19859,90 @@ static MyStringId Signal_Own
 
 > Own Signals
 
+static MyStringId SignalChannel_SetChannel_Action
+
+> Set Channel
+
+static MyStringId SignalChannel_SetChannel_Title
+
+> Channel
+
+static MyStringId SignalChannel_SetChannel_Tooltip
+
+> Actions will trigger when a signal is received from an Action Relay block with corresponding channel
+
+static MyStringId SignalChannel_SetChannelAndSend_Action
+
+> Set Channel and Send Signal
+
+static MyStringId SignalConnectivity_State_Inaccessible
+
+> {0}: Ownership/sharing does not match
+
+static MyStringId SignalConnectivity_State_LaserConnected
+
+> {0}: Connected
+
+static MyStringId SignalConnectivity_State_NoAntennas
+
+> Error: No antenna found
+
+static MyStringId SignalConnectivity_State_NoLaserLink
+
+> {0}: No connection
+
+static MyStringId SignalConnectivity_State_NotOperational
+
+> {0}: Not operational
+
+static MyStringId SignalReceiver_RelationFilter_Everyone
+
+> Everyone
+
+static MyStringId SignalReceiver_RelationFilter_Faction
+
+> Faction
+
+static MyStringId SignalReceiver_RelationFilter_Owner
+
+> Owner
+
+static MyStringId SignalReceiver_RelationFilter_Title
+
+> Accept Signal from:
+
+static MyStringId SignalReceiver_RelationFilterTooltip_Everyone
+
+> Action Relay will respond to any signal
+
+static MyStringId SignalReceiver_RelationFilterTooltip_Faction
+
+> Action Relay will only respond to signals from the owning faction
+
+static MyStringId SignalReceiver_RelationFilterTooltip_Owner
+
+> Action Relay will only respond to signals from the owner
+
+static MyStringId SignalReceiver_SetRelationFilterAction_Everyone
+
+> Enable Everyone
+
+static MyStringId SignalReceiver_SetRelationFilterAction_Faction
+
+> Enable Faction Only
+
+static MyStringId SignalReceiver_SetRelationFilterAction_Owner
+
+> Enable Owner Only
+
+static MyStringId SignalSender_SendSignalButton_Title
+
+> Send Signal
+
+static MyStringId SignalSender_SendSignalButton_Tooltip
+
+> Triggers Action Relay blocks using the same channel inside the antenna network
+
 static MyStringId Silicon
 
 > Silicon
@@ -19307,9 +19951,89 @@ static MyStringId Silver
 
 > Silver
 
+static MyStringId SimpleNewGame_AsteroidArmory_Description
+
+> An expansive military research facility has been carved into an asteroid in deep space. Rivals threaten the security of the base. Take control of the outpost and ensure its success.
+
+static MyStringId SimpleNewGame_CrashedRedShip_Description
+
+> A navigational accident has left your cruiser severely damaged. Use your skills to salvage, rebuild, and survive the harsh environment of space.
+
+static MyStringId SimpleNewGame_DeadDropArena_Description
+
+> A PvP scenario that allows pilots to test their skills against one another. Fighters are deployed from a central station high in the Martian atmosphere. Play 1v1 or in teams.
+
+static MyStringId SimpleNewGame_EasyStart_Description
+
+> Start on a planet with a large outpost and plenty of supplies. Features multiple planetary locations ready for exploration and expansion.
+
+static MyStringId SimpleNewGame_EasyStartConsole_Description
+
+> Start your journey on a planet or in deep space.
+
+static MyStringId SimpleNewGame_EasyStartGreen_Description
+
+> Begin your journey on a sprawling asteroid base. Use the base’s infrastructure as a launching point. Gather resources, refit existing craft or build your own, and explore the asteroid belt.
+
+static MyStringId SimpleNewGame_EasyStartSpace_Description
+
+> This world can serve as a jumping-off point for both survival and creative gameplay sessions, providing you with a station and a large cruiser. Where you go from there is up to you!
+
+static MyStringId SimpleNewGame_EmptyWorld_Description
+
+> This world is a blank slate, unleash your creativity and populate it with your creations.
+
 static MyStringId SimpleNewGame_Frostbite_Description
 
 > You are a member of a salvage crew, which has been tasked by a mysterious client to acquire something extremely valuable (yet unknown) on Triton. Play solo or with up to four players; explore this moon’s frigid landscape and remarkable architecture, and overcome numerous engineering challenges as you uncover this world’s secrets.
+
+static MyStringId SimpleNewGame_LearningToSurvive_Description
+
+> This is a nonlinear tutorial mission. Restore an old outpost to act as your base of operations and explore the remains of a once-thriving industrial outpost. Each location you discover will teach you the skills needed to survive in the universe of Space Engineers.
+
+static MyStringId SimpleNewGame_LoneSurvivor_Description
+
+> Alone in the void. Choose your destiny.
+
+static MyStringId SimpleNewGame_LostColony_Description
+
+> Contact has been lost with a remote colony and it's your job to find out what happened. With up to four players, embark on an exciting journey through caves and mysterious underground bunkers while exploring the valley and its history via data pads left behind by the colonists.
+
+static MyStringId SimpleNewGame_NeverSurrender_Description
+
+> Start your journey on a planet or in deep space. Build at your own pace, and when you’ve gathered your forces challenge yourself by defending a small outpost from waves of relentless drones. Play alone or together. How you do it is up to you!
+
+static MyStringId SimpleNewGame_PetramOrbiter_Description
+
+> High above the harsh deserts of the planet Pertam, a team of engineers has created an orbital station serving as a launching point for planetary exploration. Gather your supplies and drop to the planet's surface. Do you have what it takes to survive this wasteland?
+
+static MyStringId SimpleNewGame_RedShip2_Description
+
+> A modernized version of the classic Red Ship world. This world can serve as a jumping-off point for both survival and creative gameplay sessions. It is friendly to new players and has various examples and opportunities for you to engage and explore the features of Space Engineers.
+
+static MyStringId SimpleNewGame_RivalPlatforms_Description
+
+> Two rival teams have gathered their forces in an asteroid field, each with a cruiser and a squad of fighters ready to deploy. Choose a side, build up your base, and prepare for battle.
+
+static MyStringId SimpleNewGame_ScrapRace_Description
+
+> Scrap Race is a fast-paced racing scenario designed for multiplayer. Pick your vehicle of choice, customize it to your liking, and compete against other lowlifes, thrillseekers, and speed freaks from across the system. Will your vehicle survive the wasteland, or will you be left in the dust?
+
+static MyStringId SimpleNewGame_SpaceStandoff_Description
+
+> Space Standoff is a multiplayer scenario where two teams have acquired a valuable Data Container and the race to decrypt these devices has ignited tensions between them. Each team must defend their base while mobilizing their resources to destroy the enemy's container. The clock is ticking, and only the most skilled and coordinated team will emerge victorious.
+
+static MyStringId SimpleNewGame_SparksOfTheFuture_Description
+
+> Welcome to Sparks of the Future! Enjoy some competition at the shooting range or on the dance floor. Explore the many shops available at Sparks of the Future Central. Looking for a distraction from your daily activities or do you seek vibrant city life? You can find it all here at Sparks of the Future!
+
+static MyStringId SimpleNewGame_StarSystem_Description
+
+> One of the most popular worlds in Space Engineers, featuring several planets for you to build, explore, and survive on. Customize the settings and play to your heart’s content!
+
+static MyStringId SimpleNewGame_UraniumHeist_Description
+
+> Gather resources and expand your arsenal as you defend your territory, construct defenses, and protect your uranium carrier. Carrying uranium will slow your speed considerably, work together when escorting this precious cargo back to base. Multiple paths to victory means no two games are ever the same. Is your team up to the challenge? Lock and load!
 
 static MyStringId SkinNotOwned
 
@@ -19531,6 +20255,70 @@ static MyStringId SoundBlock_SoundName_MusCompetition_16
 
 > Timeless Space
 
+static MyStringId SoundBlock_SoundName_MusCompetition2_01
+
+> Aye
+
+static MyStringId SoundBlock_SoundName_MusCompetition2_02
+
+> Clang The Conqueror
+
+static MyStringId SoundBlock_SoundName_MusCompetition2_03
+
+> ClangDrive
+
+static MyStringId SoundBlock_SoundName_MusCompetition2_04
+
+> Memory
+
+static MyStringId SoundBlock_SoundName_MusCompetition2_05
+
+> New Order
+
+static MyStringId SoundBlock_SoundName_MusCompetition2_06
+
+> Outnumbered
+
+static MyStringId SoundBlock_SoundName_MusCompetition2_07
+
+> Oxygen
+
+static MyStringId SoundBlock_SoundName_MusCompetition2_08
+
+> Quasar
+
+static MyStringId SoundBlock_SoundName_MusCompetition2_09
+
+> SE MT Remix
+
+static MyStringId SoundBlock_SoundName_MusCompetition2_10
+
+> Space Funk
+
+static MyStringId SoundBlock_SoundName_MusCompetition2_11
+
+> Space Guardians
+
+static MyStringId SoundBlock_SoundName_MusCompetition2_12
+
+> The Day Of Battle
+
+static MyStringId SoundBlock_SoundName_MusCompetition2_13
+
+> The Hunt
+
+static MyStringId SoundBlock_SoundName_MusCompetition2_14
+
+> The Motherload
+
+static MyStringId SoundBlock_SoundName_MusCompetition2_15
+
+> To The Moon
+
+static MyStringId SoundBlock_SoundName_MusCompetition2_16
+
+> Voyage To Andromeda
+
 static MyStringId SoundBlock_SoundName_MusDanger_01
 
 > Danger Music 01
@@ -19646,6 +20434,42 @@ static MyStringId SoundBlock_SoundName_Music1
 static MyStringId SoundBlock_SoundName_Music2
 
 > Music 2
+
+static MyStringId SoundBlock_SoundName_MusicConcert1
+
+> Approaching the Start [concert version]
+
+static MyStringId SoundBlock_SoundName_MusicConcert2
+
+> The Dust
+
+static MyStringId SoundBlock_SoundName_MusicConcert3
+
+> A New Dawn
+
+static MyStringId SoundBlock_SoundName_MusicConcert4
+
+> Liftoff [concert version]
+
+static MyStringId SoundBlock_SoundName_MusicConcert5
+
+> Uncharted Territory [concert version]
+
+static MyStringId SoundBlock_SoundName_MusicConcert6
+
+> Fight Like One [concert version]
+
+static MyStringId SoundBlock_SoundName_MusicConcert7
+
+> Warfare Trailer [live]
+
+static MyStringId SoundBlock_SoundName_MusicConcert8
+
+> Out of Early Access [live]
+
+static MyStringId SoundBlock_SoundName_MusicConcert9
+
+> We Are Engineers
 
 static MyStringId SoundBlock_SoundName_MusLightFight_01
 
@@ -20438,6 +21262,10 @@ static MyStringId Terminal_BlockAccessDenied
 static MyStringId Terminal_BlockIncomplete
 
 > (incomplete)
+
+static MyStringId Terminal_ClaimAuthorship_Button
+
+> Claim NPC Grid
 
 static MyStringId Terminal_CollectAll
 
@@ -22055,6 +22883,10 @@ static MyStringId ToolTipWorldSettings_DayDuration
 
 > Adjusts the length of the day cycle.
 
+static MyStringId ToolTipWorldSettings_Drones
+
+> Enables NPC antennas to spawn potentially hostile drones
+
 static MyStringId ToolTipWorldSettings_Enable3rdPersonCamera
 
 > Enables the camera to be switchable to 3rd person view.
@@ -22126,6 +22958,10 @@ static MyStringId TooltipWorldSettings_EnableSubGridDamage
 static MyStringId ToolTipWorldSettings_EnableSunRotation
 
 > Enables sun movement to create a day night cycle.
+
+static MyStringId ToolTipWorldSettings_EnableTemporaryContainers
+
+> Enable Temporary Containers to spawn after destroying block with inventory.
 
 static MyStringId TooltipWorldSettings_EnableTurrerFriendlyDamage
 
@@ -22223,6 +23059,10 @@ static MyStringId ToolTipWorldSettings_VoxelHand
 
 > Enables voxel hand.
 
+static MyStringId ToolTipWorldSettings_Voxels
+
+> Enables voxel manipulation tools in creative mode.
+
 static MyStringId ToolTipWorldSettings_Welder_half
 
 > Decrease welding speed by 50%
@@ -22283,6 +23123,14 @@ static MyStringId ToolTipWorldSettingsEnableGamepadAimAssist
 
 > Enables aim assist for controllers.
 
+static MyStringId ToolTipWorldSettingsEnableLightningDamage
+
+> Lightning strikes from weather can damage grids.
+
+static MyStringId ToolTipWorldSettingsEnableScrapDrops
+
+> Allow scrap to be dropped from destroyed blocks
+
 static MyStringId ToolTipWorldSettingsEnableSpaceSuitRespawn
 
 > Enables Space Suit Respawn.
@@ -22330,6 +23178,10 @@ static MyStringId ToolTipWorldSettingsMaxFloatingObjects
 static MyStringId ToolTipWorldSettingsMaxGridSize
 
 > Sets the maximum size (in blocks) of ships and stations.
+
+static MyStringId ToolTipWorldSettingsMaxOfflineBroadcastDistance
+
+> The maximum distance Broadcast Controller will transmit messages when its owner is offline.
 
 static MyStringId ToolTipWorldSettingsMaxPlayer
 
@@ -22843,6 +23695,14 @@ static MyStringId WorkshopBrowser_OpenItem
 
 > Open item in workshop
 
+static MyStringId WorkshopBrowser_OutOfStorage_Caption
+
+> Out of Storage
+
+static MyStringId WorkshopBrowser_OutOfStorage_Text
+
+> You are out of storage so you can't subscribe.
+
 static MyStringId WorkshopBrowser_PreviousPage
 
 > Previous page
@@ -22862,6 +23722,10 @@ static MyStringId WorkshopBrowser_Service0
 static MyStringId WorkshopBrowser_Service1
 
 > Mod.io
+
+static MyStringId WorkshopBrowser_Storage
+
+> Storage:
 
 static MyStringId WorkshopBrowser_Subscribe
 
@@ -23111,6 +23975,10 @@ static MyStringId WorldSettings_EnableJetpack
 
 > Enable jetpack
 
+static MyStringId WorldSettings_EnableLightningDamage
+
+> Enable lightning damage
+
 static MyStringId WorldSettings_EnablePlanets
 
 > Enable planets
@@ -23130,6 +23998,10 @@ static MyStringId WorldSettings_EnableResearch
 static MyStringId WorldSettings_EnableRespawnShips
 
 > Enable respawn ships
+
+static MyStringId WorldSettings_EnableScrapDrops
+
+> Enable Scrap Drops
 
 static MyStringId WorldSettings_EnableSpaceSuitRespawn
 
@@ -23154,6 +24026,10 @@ static MyStringId WorldSettings_EnableSunRotation
 static MyStringId WorldSettings_EnableSupergridding
 
 > Enable supergridding
+
+static MyStringId WorldSettings_EnableTemporaryContainers
+
+> Enable Temporary Containers
 
 static MyStringId WorldSettings_EnableToolShake
 
@@ -23302,6 +24178,10 @@ static MyStringId WorldSettings_MaxBlocksPerPlayer
 static MyStringId WorldSettings_MaxGridSize
 
 > Max ship size
+
+static MyStringId WorldSettings_MaxOfflineBroadcastDistance
+
+> Max offline broadcast distance
 
 static MyStringId WorldSettings_MoonSizeMax
 

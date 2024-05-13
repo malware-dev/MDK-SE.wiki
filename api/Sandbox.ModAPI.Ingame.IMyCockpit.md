@@ -30,6 +30,8 @@ Describes cockpit block (PB scripting interface)
 * MyObjectBuilder_Cockpit/LargeBlockCockpit  
 * MyObjectBuilder_Cockpit/LargeBlockCockpitIndustrial  
 * MyObjectBuilder_Cockpit/LargeBlockCockpitSeat  
+* MyObjectBuilder_Cockpit/LargeBlockConsoleModuleInvertedCorner  
+* MyObjectBuilder_Cockpit/LargeBlockConsoleModuleScreens  
 * MyObjectBuilder_Cockpit/LargeBlockCouch  
 * MyObjectBuilder_Cockpit/LargeBlockCouchCorner  
 * MyObjectBuilder_Cockpit/LargeBlockDesk  
@@ -479,9 +481,21 @@ Describes cockpit block (PB scripting interface)
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 
+[bool HasNobodyPlayerAccessToBlock()](Sandbox.ModAPI.Ingame.IMyTerminalBlock.HasNobodyPlayerAccessToBlock)
+
+> Returns if Nobody has access to block.  
+>   
+> _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
+
 [bool HasPlayerAccess(long playerId, MyRelationsBetweenPlayerAndBlock defaultNoUser = MyRelationsBetweenPlayerAndBlock.NoOwnership)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.HasPlayerAccess)
 
 > Returns if local player can use block. It is also checking for admin access.  
+>   
+> _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
+
+[bool HasPlayerAccessWithNobodyCheck(long playerId, bool isForPB = default)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.HasPlayerAccessWithNobodyCheck)
+
+> Returns if player can use block. If playerId is 0 (Nobody), calls HasNobodyPlayerAccessToBlock instead It is also checking for admin access.  
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 

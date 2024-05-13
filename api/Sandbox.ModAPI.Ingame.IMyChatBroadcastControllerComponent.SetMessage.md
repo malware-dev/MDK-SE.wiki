@@ -1,0 +1,14 @@
+← [Index](Api-Index) ← [Namespace Index](Namespace-Index) ← [IMyChatBroadcastControllerComponent](Sandbox.ModAPI.Ingame.IMyChatBroadcastControllerComponent)
+
+### Summary
+
+```csharp
+public void SetMessage(int messageIndex, string message)
+```
+
+Sets message at given index
+
+### Parameters
+
+* [int](https://docs.microsoft.com/en-us/dotnet/api/System.Int32?view=netframework-4.6) messageIndex
+* [string](https://docs.microsoft.com/en-us/dotnet/api/System.String?view=netframework-4.6) message

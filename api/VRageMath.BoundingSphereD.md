@@ -72,6 +72,14 @@ Defines a sphere.
 
 > Checks whether the current BoundingSphereD contains the specified BoundingBoxD.
 
+[ContainmentType Contains(MyOrientedBoundingBoxD obox)](VRageMath.BoundingSphereD.Contains)
+
+> Checks whether the current BoundingSphereD contains the specified MyOrientedBoundingBoxD.
+
+[void Contains(ref MyOrientedBoundingBoxD obox, out ContainmentType result)](VRageMath.BoundingSphereD.Contains)
+
+> Checks whether the current BoundingSphereD contains the specified MyOrientedBoundingBoxD.
+
 [ContainmentType Contains(BoundingFrustumD frustum)](VRageMath.BoundingSphereD.Contains)
 
 > Checks whether the current BoundingSphereD contains the specified BoundingFrustum.

@@ -26,6 +26,8 @@ Describes block, that has at least 1 text surface (PB scripting interface)
 * MyObjectBuilder_Cockpit/LargeBlockCockpit  
 * MyObjectBuilder_Cockpit/LargeBlockCockpitIndustrial  
 * MyObjectBuilder_Cockpit/LargeBlockCockpitSeat  
+* MyObjectBuilder_Cockpit/LargeBlockConsoleModuleInvertedCorner  
+* MyObjectBuilder_Cockpit/LargeBlockConsoleModuleScreens  
 * MyObjectBuilder_Cockpit/LargeBlockCouch  
 * MyObjectBuilder_Cockpit/LargeBlockCouchCorner  
 * MyObjectBuilder_Cockpit/LargeBlockDesk  

@@ -19,5 +19,6 @@
 **[MyItemType](VRage.Game.ModAPI.Ingame.MyItemType)**  
 **[MyPhysicalInventoryItemExtensions_ModAPI](VRage.Game.ModAPI.Ingame.MyPhysicalInventoryItemExtensions_ModAPI)**  
 **[MyStoreItemDataSimple](VRage.Game.ModAPI.Ingame.MyStoreItemDataSimple)**  
+**[MyTransponderRelationFilter](VRage.Game.ModAPI.Ingame.MyTransponderRelationFilter)**  
 **[OffensiveCombatTargetPriority](VRage.Game.ModAPI.Ingame.OffensiveCombatTargetPriority)**
 

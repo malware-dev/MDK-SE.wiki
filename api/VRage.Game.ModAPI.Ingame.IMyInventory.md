@@ -13,6 +13,10 @@ Describes inventory interface (PB scripting interface)
 
 #### Properties
 
+[bool CanPutItems { get; }](VRage.Game.ModAPI.Ingame.IMyInventory.CanPutItems)
+
+> Gets if inventory can receive items or not.
+
 [MyFixedPoint CurrentMass { get; }](VRage.Game.ModAPI.Ingame.IMyInventory.CurrentMass)
 
 > Returns total mass of items inside this inventory in Kg.
@@ -29,9 +33,9 @@ Describes inventory interface (PB scripting interface)
 
 > Returns number of occupied inventory slots.
 
-[MyFixedPoint MaxVolume { get; }](VRage.Game.ModAPI.Ingame.IMyInventory.MaxVolume)
+[MyFixedPoint MaxVolume { get; set; }](VRage.Game.ModAPI.Ingame.IMyInventory.MaxVolume)
 
-> Returns maximum volume of items this inventory can contain in m^3.
+> Gets or sets maximum volume of items this inventory can contain in m^3.
 
 [IMyEntity Owner { get; }](VRage.Game.ModAPI.Ingame.IMyInventory.Owner)
 

@@ -2,6 +2,7 @@
 
 # Sandbox.ModAPI.Ingame
 
+**[BroadcastTarget](Sandbox.ModAPI.Ingame.BroadcastTarget)**  
 **[ChargeMode](Sandbox.ModAPI.Ingame.ChargeMode)**  
 **[DoorStatus](Sandbox.ModAPI.Ingame.DoorStatus)**  
 **[FlightMode](Sandbox.ModAPI.Ingame.FlightMode)**  
@@ -20,9 +21,11 @@
 **[IMyBatteryBlock](Sandbox.ModAPI.Ingame.IMyBatteryBlock)**  
 **[IMyBeacon](Sandbox.ModAPI.Ingame.IMyBeacon)**  
 **[IMyBlockGroup](Sandbox.ModAPI.Ingame.IMyBlockGroup)**  
+**[IMyBroadcastControllerBlock](Sandbox.ModAPI.Ingame.IMyBroadcastControllerBlock)**  
 **[IMyBroadcastListener](Sandbox.ModAPI.Ingame.IMyBroadcastListener)**  
 **[IMyCameraBlock](Sandbox.ModAPI.Ingame.IMyCameraBlock)**  
 **[IMyCargoContainer](Sandbox.ModAPI.Ingame.IMyCargoContainer)**  
+**[IMyChatBroadcastControllerComponent](Sandbox.ModAPI.Ingame.IMyChatBroadcastControllerComponent)**  
 **[IMyCockpit](Sandbox.ModAPI.Ingame.IMyCockpit)**  
 **[IMyCollector](Sandbox.ModAPI.Ingame.IMyCollector)**  
 **[IMyConveyor](Sandbox.ModAPI.Ingame.IMyConveyor)**  
@@ -102,6 +105,7 @@
 **[IMyWarhead](Sandbox.ModAPI.Ingame.IMyWarhead)**  
 **[IMyWheel](Sandbox.ModAPI.Ingame.IMyWheel)**  
 **[IMyWindTurbine](Sandbox.ModAPI.Ingame.IMyWindTurbine)**  
+**[IUserCustomizableTerminalAction](Sandbox.ModAPI.Ingame.IUserCustomizableTerminalAction)**  
 **[MyAssemblerMode](Sandbox.ModAPI.Ingame.MyAssemblerMode)**  
 **[MyConveyorSorterMode](Sandbox.ModAPI.Ingame.MyConveyorSorterMode)**  
 **[MyDetectedEntityInfo](Sandbox.ModAPI.Ingame.MyDetectedEntityInfo)**  

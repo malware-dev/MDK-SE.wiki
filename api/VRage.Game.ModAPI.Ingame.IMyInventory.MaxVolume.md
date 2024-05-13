@@ -3,10 +3,10 @@
 ### Summary
 
 ```csharp
-public MyFixedPoint MaxVolume { get; }
+public MyFixedPoint MaxVolume { get; set; }
 ```
 
-Returns maximum volume of items this inventory can contain in m^3.
+Gets or sets maximum volume of items this inventory can contain in m^3.
 
 ### Returns
 

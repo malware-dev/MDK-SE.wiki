@@ -4,6 +4,7 @@
 
 **[IMyAirVent](SpaceEngineers.Game.ModAPI.Ingame.IMyAirVent)**  
 **[IMyArtificialMassBlock](SpaceEngineers.Game.ModAPI.Ingame.IMyArtificialMassBlock)**  
+**[IMyBroadcastController](SpaceEngineers.Game.ModAPI.Ingame.IMyBroadcastController)**  
 **[IMyButtonPanel](SpaceEngineers.Game.ModAPI.Ingame.IMyButtonPanel)**  
 **[IMyControlPanel](SpaceEngineers.Game.ModAPI.Ingame.IMyControlPanel)**  
 **[IMyGravityGenerator](SpaceEngineers.Game.ModAPI.Ingame.IMyGravityGenerator)**  
@@ -25,6 +26,7 @@
 **[IMySoundBlock](SpaceEngineers.Game.ModAPI.Ingame.IMySoundBlock)**  
 **[IMySpaceBall](SpaceEngineers.Game.ModAPI.Ingame.IMySpaceBall)**  
 **[IMyTimerBlock](SpaceEngineers.Game.ModAPI.Ingame.IMyTimerBlock)**  
+**[IMyTransponder](SpaceEngineers.Game.ModAPI.Ingame.IMyTransponder)**  
 **[IMyTurretControlBlock](SpaceEngineers.Game.ModAPI.Ingame.IMyTurretControlBlock)**  
 **[IMyVirtualMass](SpaceEngineers.Game.ModAPI.Ingame.IMyVirtualMass)**  
 **[LandingGearMode](SpaceEngineers.Game.ModAPI.Ingame.LandingGearMode)**  

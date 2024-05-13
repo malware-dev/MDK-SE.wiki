@@ -30,6 +30,33 @@ Checks whether the current BoundingSphereD contains the specified BoundingBoxD.
 ### Summary
 
 ```csharp
+public ContainmentType Contains(MyOrientedBoundingBoxD obox)
+```
+
+Checks whether the current BoundingSphereD contains the specified MyOrientedBoundingBoxD.
+
+### Returns
+
+[ContainmentType](VRageMath.ContainmentType)
+
+### Parameters
+
+* [MyOrientedBoundingBoxD](VRageMath.MyOrientedBoundingBoxD) obox
+### Summary
+
+```csharp
+public void Contains(ref MyOrientedBoundingBoxD obox, out ContainmentType result)
+```
+
+Checks whether the current BoundingSphereD contains the specified MyOrientedBoundingBoxD.
+
+### Parameters
+
+* [MyOrientedBoundingBoxD](VRageMath.MyOrientedBoundingBoxD) obox
+* [ContainmentType](VRageMath.ContainmentType) result
+### Summary
+
+```csharp
 public ContainmentType Contains(BoundingFrustumD frustum)
 ```
 

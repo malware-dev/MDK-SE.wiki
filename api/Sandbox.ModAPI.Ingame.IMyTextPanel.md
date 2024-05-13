@@ -34,6 +34,7 @@ Describes LCD block (mods interface)
 * MyObjectBuilder_TextPanel/LargeLCDPanel5x5  
 * MyObjectBuilder_TextPanel/LargeLCDPanelWide  
 * MyObjectBuilder_TextPanel/LargeTextPanel  
+* MyObjectBuilder_TextPanel/SmallBlockConsoleModuleScreens  
 * MyObjectBuilder_TextPanel/SmallBlockCorner_LCD_1  
 * MyObjectBuilder_TextPanel/SmallBlockCorner_LCD_2  
 * MyObjectBuilder_TextPanel/SmallBlockCorner_LCD_Flat_1  
@@ -503,9 +504,21 @@ Describes LCD block (mods interface)
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 
+[bool HasNobodyPlayerAccessToBlock()](Sandbox.ModAPI.Ingame.IMyTerminalBlock.HasNobodyPlayerAccessToBlock)
+
+> Returns if Nobody has access to block.  
+>   
+> _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
+
 [bool HasPlayerAccess(long playerId, MyRelationsBetweenPlayerAndBlock defaultNoUser = MyRelationsBetweenPlayerAndBlock.NoOwnership)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.HasPlayerAccess)
 
 > Returns if local player can use block. It is also checking for admin access.  
+>   
+> _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
+
+[bool HasPlayerAccessWithNobodyCheck(long playerId, bool isForPB = default)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.HasPlayerAccessWithNobodyCheck)
+
+> Returns if player can use block. If playerId is 0 (Nobody), calls HasNobodyPlayerAccessToBlock instead It is also checking for admin access.  
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 

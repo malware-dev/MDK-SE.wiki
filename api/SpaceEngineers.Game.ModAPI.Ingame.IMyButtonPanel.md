@@ -18,10 +18,12 @@ public interface IMyButtonPanel: IMyTerminalBlock, IMyCubeBlock, IMyEntity
 * MyObjectBuilder_ButtonPanel/ButtonPanelLarge  
 * MyObjectBuilder_ButtonPanel/ButtonPanelSmall  
 * MyObjectBuilder_ButtonPanel/LargeBlockAccessPanel3  
+* MyObjectBuilder_ButtonPanel/LargeBlockConsoleModuleButtons  
 * MyObjectBuilder_ButtonPanel/LargeBlockInsetButtonPanel  
 * MyObjectBuilder_ButtonPanel/LargeButtonPanelPedestal  
 * MyObjectBuilder_ButtonPanel/LargeSciFiButtonPanel  
 * MyObjectBuilder_ButtonPanel/LargeSciFiButtonTerminal  
+* MyObjectBuilder_ButtonPanel/SmallBlockConsoleModuleButtons  
 * MyObjectBuilder_ButtonPanel/SmallButtonPanelPedestal  
 * MyObjectBuilder_ButtonPanel/VerticalButtonPanelLarge  
 * MyObjectBuilder_ButtonPanel/VerticalButtonPanelSmall
@@ -330,9 +332,21 @@ public interface IMyButtonPanel: IMyTerminalBlock, IMyCubeBlock, IMyEntity
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 
+[bool HasNobodyPlayerAccessToBlock()](Sandbox.ModAPI.Ingame.IMyTerminalBlock.HasNobodyPlayerAccessToBlock)
+
+> Returns if Nobody has access to block.  
+>   
+> _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
+
 [bool HasPlayerAccess(long playerId, MyRelationsBetweenPlayerAndBlock defaultNoUser = MyRelationsBetweenPlayerAndBlock.NoOwnership)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.HasPlayerAccess)
 
 > Returns if local player can use block. It is also checking for admin access.  
+>   
+> _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
+
+[bool HasPlayerAccessWithNobodyCheck(long playerId, bool isForPB = default)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.HasPlayerAccessWithNobodyCheck)
+
+> Returns if player can use block. If playerId is 0 (Nobody), calls HasNobodyPlayerAccessToBlock instead It is also checking for admin access.  
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 

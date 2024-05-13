@@ -26,6 +26,8 @@ Describes terminal block (PB scripting interface)
 * [IMyBasicMissionBlock](Sandbox.ModAPI.Ingame.IMyBasicMissionBlock)  
 * [IMyBatteryBlock](Sandbox.ModAPI.Ingame.IMyBatteryBlock)  
 * [IMyBeacon](Sandbox.ModAPI.Ingame.IMyBeacon)  
+* [IMyBroadcastController](SpaceEngineers.Game.ModAPI.Ingame.IMyBroadcastController)  
+* [IMyBroadcastControllerBlock](Sandbox.ModAPI.Ingame.IMyBroadcastControllerBlock)  
 * [IMyButtonPanel](SpaceEngineers.Game.ModAPI.Ingame.IMyButtonPanel)  
 * [IMyCameraBlock](Sandbox.ModAPI.Ingame.IMyCameraBlock)  
 * [IMyCargoContainer](Sandbox.ModAPI.Ingame.IMyCargoContainer)  
@@ -102,6 +104,7 @@ Describes terminal block (PB scripting interface)
 * [IMyTextPanel](Sandbox.ModAPI.Ingame.IMyTextPanel)  
 * [IMyThrust](Sandbox.ModAPI.Ingame.IMyThrust)  
 * [IMyTimerBlock](SpaceEngineers.Game.ModAPI.Ingame.IMyTimerBlock)  
+* [IMyTransponder](SpaceEngineers.Game.ModAPI.Ingame.IMyTransponder)  
 * [IMyTurretControlBlock](SpaceEngineers.Game.ModAPI.Ingame.IMyTurretControlBlock)  
 * [IMyUpgradeModule](Sandbox.ModAPI.Ingame.IMyUpgradeModule)  
 * [IMyUserControllableGun](Sandbox.ModAPI.Ingame.IMyUserControllableGun)  
@@ -331,9 +334,17 @@ Describes terminal block (PB scripting interface)
 
 > Returns if local player can use block. Executes [HasPlayerAccess(long, MyRelationsBetweenPlayerAndBlock = MyRelationsBetweenPlayerAndBlock.NoOwnership)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.HasPlayerAccess) with local player identityId. On Dedicated Server as identityId it is using 0 as playerId
 
+[bool HasNobodyPlayerAccessToBlock()](Sandbox.ModAPI.Ingame.IMyTerminalBlock.HasNobodyPlayerAccessToBlock)
+
+> Returns if Nobody has access to block.
+
 [bool HasPlayerAccess(long playerId, MyRelationsBetweenPlayerAndBlock defaultNoUser = MyRelationsBetweenPlayerAndBlock.NoOwnership)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.HasPlayerAccess)
 
 > Returns if local player can use block. It is also checking for admin access.
+
+[bool HasPlayerAccessWithNobodyCheck(long playerId, bool isForPB = default)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.HasPlayerAccessWithNobodyCheck)
+
+> Returns if player can use block. If playerId is 0 (Nobody), calls HasNobodyPlayerAccessToBlock instead It is also checking for admin access.
 
 [bool IsSameConstructAs(IMyTerminalBlock other)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.IsSameConstructAs)
 
