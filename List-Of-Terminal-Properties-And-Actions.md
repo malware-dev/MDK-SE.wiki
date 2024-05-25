@@ -9,6 +9,7 @@
 [IMyBasicMissionBlock](#imybasicmissionblock)  
 [IMyBatteryBlock](#imybatteryblock)  
 [IMyBeacon](#imybeacon)  
+[IMyBroadcastController](#imybroadcastcontroller)  
 [IMyButtonPanel](#imybuttonpanel)  
 [IMyCameraBlock](#imycamerablock)  
 [IMyCargoContainer](#imycargocontainer)  
@@ -71,6 +72,7 @@
 [IMyTextPanel](#imytextpanel)  
 [IMyThrust](#imythrust)  
 [IMyTimerBlock](#imytimerblock)  
+[IMyTransponder](#imytransponder)  
 [IMyTurretControlBlock](#imyturretcontrolblock)  
 [IMyUpgradeModule](#imyupgrademodule)  
 [IMyWarhead](#imywarhead)  
@@ -460,6 +462,73 @@
 |ShowOnHUD|bool|
 |TextPaddingSlider|float|
 
+## IMyBroadcastController
+
+### Actions
+
+|Name|Description|
+|-|-|
+|BroadcastTargetEveryone|Enable Everyone|
+|BroadcastTargetFaction|Enable Faction Only|
+|BroadcastTargetOwner|Enable Owner Only|
+|DecreaseChangeIntervalSlider|Decrease Image change interval|
+|DecreaseFontSize|Decrease Font Size|
+|DecreaseTextPaddingSlider|Decrease Text Padding|
+|IncreaseChangeIntervalSlider|Increase Image change interval|
+|IncreaseFontSize|Increase Font Size|
+|IncreaseTextPaddingSlider|Increase Text Padding|
+|OnOff|Toggle block On/Off|
+|OnOff_Off|Toggle block Off|
+|OnOff_On|Toggle block On|
+|PreserveAspectRatio|Preserve aspect ratio On/Off|
+|SendGps|Send GPS|
+|ShowOnHUD|Show on HUD On/Off|
+|ShowOnHUD_Off|Show on HUD Off|
+|ShowOnHUD_On|Show on HUD On|
+|Transmit Message 1|Transmit Message 1|
+|Transmit Message 2|Transmit Message 2|
+|Transmit Message 3|Transmit Message 3|
+|Transmit Message 4|Transmit Message 4|
+|Transmit Message 5|Transmit Message 5|
+|Transmit Message 6|Transmit Message 6|
+|Transmit Message 7|Transmit Message 7|
+|Transmit Message 8|Transmit Message 8|
+|TransmitRandomMessage|Send Random Message|
+|UseAntenna|Use Antenna On/Off|
+
+### Properties
+
+|Name|Type|
+|-|-|
+|alignment|long|
+|BackgroundColor|Color|
+|BroadcastTarget|long|
+|ChangeIntervalSlider|float|
+|Content|long|
+|CustomName|StringBuilder|
+|Font|long|
+|FontColor|Color|
+|FontSize|float|
+|Message0|StringBuilder|
+|Message1|StringBuilder|
+|Message2|StringBuilder|
+|Message3|StringBuilder|
+|Message4|StringBuilder|
+|Message5|StringBuilder|
+|Message6|StringBuilder|
+|Message7|StringBuilder|
+|Name|StringBuilder|
+|OnOff|bool|
+|PreserveAspectRatio|bool|
+|ScriptBackgroundColor|Color|
+|ScriptForegroundColor|Color|
+|ShowInInventory|bool|
+|ShowInTerminal|bool|
+|ShowInToolbarConfig|bool|
+|ShowOnHUD|bool|
+|TextPaddingSlider|float|
+|UseAntenna|bool|
+
 ## IMyButtonPanel
 
 ### Actions
@@ -821,10 +890,17 @@
 |ActivateBehavior_On|AI Behavior On|
 |CanTargetCharacters|Target Characters On/Off|
 |DecreaseChangeIntervalSlider|Decrease Image change interval|
+|DecreaseEvasiveManeuverAngle|Decrease Random Deviations Angle|
+|DecreaseEvasiveManeuverIntervalRange|Decrease Random Deviations Interval|
+|DecreaseFleeDistance|Decrease Flee distance|
 |DecreaseFontSize|Decrease Font Size|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
 |DecreaseWaypointZoneSize|Decrease Flee waypoint size|
+|EvasiveManeuvers|Evasive Maneuvers On/Off|
 |IncreaseChangeIntervalSlider|Increase Image change interval|
+|IncreaseEvasiveManeuverAngle|Increase Random Deviations Angle|
+|IncreaseEvasiveManeuverIntervalRange|Increase Random Deviations Interval|
+|IncreaseFleeDistance|Increase Flee distance|
 |IncreaseFontSize|Increase Font Size|
 |IncreaseTextPaddingSlider|Increase Text Padding|
 |IncreaseWaypointZoneSize|Increase Flee waypoint size|
@@ -852,7 +928,12 @@
 |CanTargetCharacters|bool|
 |ChangeIntervalSlider|float|
 |Content|long|
+|EvasiveManeuverAngle|float|
+|EvasiveManeuverIntervalRange|float|
+|EvasiveManeuvers|bool|
 |Flee|long|
+|FleeDistance|float|
+|FleeMode|long|
 |Font|long|
 |FontColor|Color|
 |FontSize|float|
@@ -3979,6 +4060,58 @@
 |TextPaddingSlider|float|
 |TriggerDelay|float|
 
+## IMyTransponder
+
+### Actions
+
+|Name|Description|
+|-|-|
+|DecreaseChangeIntervalSlider|Decrease Image change interval|
+|DecreaseChannel|Decrease Channel|
+|DecreaseFontSize|Decrease Font Size|
+|DecreaseTextPaddingSlider|Decrease Text Padding|
+|IncreaseChangeIntervalSlider|Increase Image change interval|
+|IncreaseChannel|Increase Channel|
+|IncreaseFontSize|Increase Font Size|
+|IncreaseTextPaddingSlider|Increase Text Padding|
+|OnOff|Toggle block On/Off|
+|OnOff_Off|Toggle block Off|
+|OnOff_On|Toggle block On|
+|PreserveAspectRatio|Preserve aspect ratio On/Off|
+|SendSignal|Send Signal|
+|SetChannelValue|Set Channel|
+|SetChannelValue_SendSignal|Set Channel and Send Signal|
+|SetFilter_Everyone|Enable Everyone|
+|SetFilter_Faction|Enable Faction Only|
+|SetFilter_Owner|Enable Owner Only|
+|ShowOnHUD|Show on HUD On/Off|
+|ShowOnHUD_Off|Show on HUD Off|
+|ShowOnHUD_On|Show on HUD On|
+
+### Properties
+
+|Name|Type|
+|-|-|
+|alignment|long|
+|BackgroundColor|Color|
+|ChangeIntervalSlider|float|
+|Channel|float|
+|Content|long|
+|Font|long|
+|FontColor|Color|
+|FontSize|float|
+|Name|StringBuilder|
+|OnOff|bool|
+|PreserveAspectRatio|bool|
+|ReceiveFrom|long|
+|ScriptBackgroundColor|Color|
+|ScriptForegroundColor|Color|
+|ShowInInventory|bool|
+|ShowInTerminal|bool|
+|ShowInToolbarConfig|bool|
+|ShowOnHUD|bool|
+|TextPaddingSlider|float|
+
 ## IMyTurretControlBlock
 
 ### Actions
@@ -3995,6 +4128,9 @@
 |DecreaseMultiplierEl|Decrease Elevation velocity multiplier|
 |DecreaseRange|Decrease AI aiming radius|
 |DecreaseTextPaddingSlider|Decrease Text Padding|
+|EnableIdleMovement|Enable idle movement On/Off|
+|EnableIdleMovement_Off|Enable idle movement Off|
+|EnableIdleMovement_On|Enable idle movement On|
 |EnableTargetLocking|Enable target locking On/Off|
 |FocusLockedTarget|Focus Locked Target|
 |IncreaseAngleDeviation|Increase Angle deviation|
@@ -4057,6 +4193,7 @@
 |CameraList|long|
 |ChangeIntervalSlider|float|
 |Content|long|
+|EnableIdleMovement|bool|
 |EnableTargetLocking|bool|
 |Font|long|
 |FontColor|Color|
