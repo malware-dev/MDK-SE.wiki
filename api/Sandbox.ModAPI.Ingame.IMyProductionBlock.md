@@ -25,9 +25,12 @@ Describes production block (assembler/refinery/survival kit) (PB scripting inter
 * MyObjectBuilder_Assembler/BasicAssembler  
 * MyObjectBuilder_Assembler/LargeAssembler  
 * MyObjectBuilder_Assembler/LargeAssemblerIndustrial  
+* MyObjectBuilder_Assembler/LargePrototechAssembler  
 * MyObjectBuilder_Refinery/Blast Furnace  
+* MyObjectBuilder_Refinery/LargePrototechRefinery  
 * MyObjectBuilder_Refinery/LargeRefinery  
-* MyObjectBuilder_Refinery/LargeRefineryIndustrial
+* MyObjectBuilder_Refinery/LargeRefineryIndustrial  
+* MyObjectBuilder_Refinery/SmallPrototechRefinery
 
 #### Properties
 

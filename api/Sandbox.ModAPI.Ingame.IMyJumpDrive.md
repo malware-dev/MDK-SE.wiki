@@ -18,7 +18,9 @@ Describes jump drive block (PB scripting interface)
 * [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)
 
 **Type Definitions:**  
-* MyObjectBuilder_JumpDrive/LargeJumpDrive
+* MyObjectBuilder_JumpDrive/LargeJumpDrive  
+* MyObjectBuilder_JumpDrive/LargePrototechJumpDrive  
+* MyObjectBuilder_JumpDrive/SmallPrototechJumpDrive
 
 #### Properties
 

@@ -24,6 +24,7 @@ Describes ship tool block (drill/grinder/welder) (PB scripting interface)
 
 **Type Definitions:**  
 * MyObjectBuilder_Drill/LargeBlockDrill  
+* MyObjectBuilder_Drill/LargeBlockPrototechDrill  
 * MyObjectBuilder_Drill/SmallBlockDrill  
 * MyObjectBuilder_ShipGrinder/LargeShipGrinder  
 * MyObjectBuilder_ShipGrinder/SmallShipGrinder  

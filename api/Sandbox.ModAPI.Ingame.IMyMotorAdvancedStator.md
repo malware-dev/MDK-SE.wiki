@@ -466,6 +466,12 @@ Describes advanced motor stator (PB scripting interface)
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
 
+[void RotateToAngle(MyRotationDirection dir, float desiredAng, float velAbsRpm)](Sandbox.ModAPI.Ingame.IMyMotorStator.RotateToAngle)
+
+> Sets velocity and limits to rotate the rotor to the specified angle value  
+>   
+> _Inherited from [IMyMotorStator](Sandbox.ModAPI.Ingame.IMyMotorStator)_
+
 [void SearchActionsOfName(string name, List&lt;ITerminalAction&gt; resultList, Func&lt;ITerminalAction, bool&gt; collect = null)](Sandbox.ModAPI.Ingame.IMyTerminalBlock.SearchActionsOfName)
 
 > Get all terminal actions available for block. NOTE: First called `    

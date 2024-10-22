@@ -28,7 +28,9 @@ Describes turret block (PB scripting interface)
 * MyObjectBuilder_InteriorTurret/LargeInteriorTurret  
 * MyObjectBuilder_LargeGatlingTurret/  
 * MyObjectBuilder_LargeGatlingTurret/AutoCannonTurret  
-* MyObjectBuilder_LargeGatlingTurret/SmallGatlingTurret
+* MyObjectBuilder_LargeGatlingTurret/LargeGatlingTurretReskin  
+* MyObjectBuilder_LargeGatlingTurret/SmallGatlingTurret  
+* MyObjectBuilder_LargeGatlingTurret/SmallGatlingTurretReskin
 
 #### Properties
 

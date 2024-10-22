@@ -27,7 +27,9 @@ Describes blocks linked with [VRage.Game.ModAPI.GridLinkTypeEnum.Mechanical](htt
 
 **Type Definitions:**  
 * MyObjectBuilder_ExtendedPistonBase/LargePistonBase  
+* MyObjectBuilder_ExtendedPistonBase/LargePistonBaseReskin  
 * MyObjectBuilder_ExtendedPistonBase/SmallPistonBase  
+* MyObjectBuilder_ExtendedPistonBase/SmallPistonBaseReskin  
 * MyObjectBuilder_MotorAdvancedStator/LargeAdvancedStator  
 * MyObjectBuilder_MotorAdvancedStator/LargeHinge  
 * MyObjectBuilder_MotorAdvancedStator/MediumHinge  

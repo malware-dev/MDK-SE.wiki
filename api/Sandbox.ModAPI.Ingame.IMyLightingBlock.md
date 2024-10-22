@@ -42,10 +42,20 @@ Describes lighting block (PB scripting interface)
 * MyObjectBuilder_InteriorLight/SmallLightPanel  
 * MyObjectBuilder_InteriorLight/TrussPillarLight  
 * MyObjectBuilder_InteriorLight/TrussPillarLightSmall  
+* MyObjectBuilder_ReflectorLight/LargeBlockFloodlight  
+* MyObjectBuilder_ReflectorLight/LargeBlockFloodlightAngled  
+* MyObjectBuilder_ReflectorLight/LargeBlockFloodlightCornerL  
+* MyObjectBuilder_ReflectorLight/LargeBlockFloodlightCornerR  
 * MyObjectBuilder_ReflectorLight/LargeBlockFrontLight  
 * MyObjectBuilder_ReflectorLight/OffsetSpotlight  
 * MyObjectBuilder_ReflectorLight/RotatingLightLarge  
 * MyObjectBuilder_ReflectorLight/RotatingLightSmall  
+* MyObjectBuilder_ReflectorLight/SmallBlockFloodlight  
+* MyObjectBuilder_ReflectorLight/SmallBlockFloodlightAngled  
+* MyObjectBuilder_ReflectorLight/SmallBlockFloodlightAngledRotated  
+* MyObjectBuilder_ReflectorLight/SmallBlockFloodlightCornerL  
+* MyObjectBuilder_ReflectorLight/SmallBlockFloodlightCornerR  
+* MyObjectBuilder_ReflectorLight/SmallBlockFloodlightDown  
 * MyObjectBuilder_ReflectorLight/SmallBlockFrontLight
 
 #### Properties

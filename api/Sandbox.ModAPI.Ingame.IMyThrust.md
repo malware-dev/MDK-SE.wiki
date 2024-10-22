@@ -27,6 +27,7 @@ Describes assembler block (PB scripting interface)
 * MyObjectBuilder_Thrust/LargeBlockLargeModularThruster  
 * MyObjectBuilder_Thrust/LargeBlockLargeThrust  
 * MyObjectBuilder_Thrust/LargeBlockLargeThrustSciFi  
+* MyObjectBuilder_Thrust/LargeBlockPrototechThruster  
 * MyObjectBuilder_Thrust/LargeBlockSmallAtmosphericThrust  
 * MyObjectBuilder_Thrust/LargeBlockSmallAtmosphericThrustSciFi  
 * MyObjectBuilder_Thrust/LargeBlockSmallFlatAtmosphericThrust  
@@ -45,6 +46,7 @@ Describes assembler block (PB scripting interface)
 * MyObjectBuilder_Thrust/SmallBlockLargeModularThruster  
 * MyObjectBuilder_Thrust/SmallBlockLargeThrust  
 * MyObjectBuilder_Thrust/SmallBlockLargeThrustSciFi  
+* MyObjectBuilder_Thrust/SmallBlockPrototechThruster  
 * MyObjectBuilder_Thrust/SmallBlockSmallAtmosphericThrust  
 * MyObjectBuilder_Thrust/SmallBlockSmallAtmosphericThrustSciFi  
 * MyObjectBuilder_Thrust/SmallBlockSmallFlatAtmosphericThrust  

@@ -17,6 +17,10 @@ Describes Broadcast controller block (PB scripting interface)
 * [IMyFunctionalBlock](Sandbox.ModAPI.Ingame.IMyFunctionalBlock)  
 * [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)
 
+**Type Definitions:**  
+* MyObjectBuilder_BroadcastController/LargeBlockBroadcastController  
+* MyObjectBuilder_BroadcastController/SmallBlockBroadcastController
+
 #### Properties
 
 [SerializableDefinitionId BlockDefinition { get; }](VRage.Game.ModAPI.Ingame.IMyCubeBlock.BlockDefinition)

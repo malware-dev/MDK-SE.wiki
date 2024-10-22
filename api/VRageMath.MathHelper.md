@@ -127,6 +127,10 @@ Contains commonly used precalculated values.
 
 > Restricts a value to be within a specified range. Reference page contains links to related code samples.
 
+[static byte Clamp(byte value, byte min, byte max)](VRageMath.MathHelper.Clamp)
+
+> Restricts a value to be within a specified range.
+
 [static int ComputeHashFromBytes(Byte&#91&#93; bytes)](VRageMath.MathHelper.ComputeHashFromBytes)
 
 > 

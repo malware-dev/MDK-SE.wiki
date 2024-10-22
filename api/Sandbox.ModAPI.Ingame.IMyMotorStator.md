@@ -348,6 +348,10 @@ Describes motor stator block (PB scripting interface)
 
 #### Methods
 
+[void RotateToAngle(MyRotationDirection dir, float desiredAng, float velAbsRpm)](Sandbox.ModAPI.Ingame.IMyMotorStator.RotateToAngle)
+
+> Sets velocity and limits to rotate the rotor to the specified angle value
+
 [void Attach()](Sandbox.ModAPI.Ingame.IMyMechanicalConnectionBlock.Attach)
 
 > Attaches a nearby top part to the block  

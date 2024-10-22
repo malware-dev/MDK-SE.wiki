@@ -21,7 +21,9 @@ Describes piston block (PB scripting interface)
 
 **Type Definitions:**  
 * MyObjectBuilder_ExtendedPistonBase/LargePistonBase  
-* MyObjectBuilder_ExtendedPistonBase/SmallPistonBase
+* MyObjectBuilder_ExtendedPistonBase/LargePistonBaseReskin  
+* MyObjectBuilder_ExtendedPistonBase/SmallPistonBase  
+* MyObjectBuilder_ExtendedPistonBase/SmallPistonBaseReskin
 
 #### Properties
 
@@ -454,6 +456,12 @@ Describes piston block (PB scripting interface)
 > Be aware that using merge blocks combines grids into one, so this function will not filter out grids connected that way. Also be aware that detaching the heads of pistons and rotors will cause this connection to change.  
 >   
 > _Inherited from [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)_
+
+[void MoveToPosition(float extent, float speed)](Sandbox.ModAPI.Ingame.IMyPistonBase.MoveToPosition)
+
+> Sets velocity and limits to move the piston to the specified extent value  
+>   
+> _Inherited from [IMyPistonBase](Sandbox.ModAPI.Ingame.IMyPistonBase)_
 
 [void Retract()](Sandbox.ModAPI.Ingame.IMyPistonBase.Retract)
 

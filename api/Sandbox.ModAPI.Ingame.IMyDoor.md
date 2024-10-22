@@ -30,10 +30,12 @@ Describes door block (PB scripting interface)
 * MyObjectBuilder_AirtightHangarDoor/AirtightHangarDoorWarfare2C  
 * MyObjectBuilder_AirtightSlideDoor/LargeBlockSlideDoor  
 * MyObjectBuilder_Door/  
+* MyObjectBuilder_Door/LargeBlockEvenWideDoor  
 * MyObjectBuilder_Door/LargeBlockGate  
 * MyObjectBuilder_Door/LargeBlockNarrowDoor  
 * MyObjectBuilder_Door/LargeBlockNarrowDoorHalf  
 * MyObjectBuilder_Door/LargeBlockOffsetDoor  
+* MyObjectBuilder_Door/LargeBlockSmallGate  
 * MyObjectBuilder_Door/SlidingHatchDoor  
 * MyObjectBuilder_Door/SlidingHatchDoorHalf  
 * MyObjectBuilder_Door/SmallDoor  

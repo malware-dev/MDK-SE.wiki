@@ -64,7 +64,6 @@
 **[IMyOffensiveCombatIntercept](Sandbox.ModAPI.Ingame.IMyOffensiveCombatIntercept)**  
 **[IMyOffensiveCombatStayAtRange](Sandbox.ModAPI.Ingame.IMyOffensiveCombatStayAtRange)**  
 **[IMyOreDetector](Sandbox.ModAPI.Ingame.IMyOreDetector)**  
-**[IMyOxygenGenerator](Sandbox.ModAPI.Ingame.IMyOxygenGenerator)**  
 **[IMyPassage](Sandbox.ModAPI.Ingame.IMyPassage)**  
 **[IMyPathRecorderBlock](Sandbox.ModAPI.Ingame.IMyPathRecorderBlock)**  
 **[IMyPathRecorderComponent](Sandbox.ModAPI.Ingame.IMyPathRecorderComponent)**  
@@ -117,6 +116,7 @@
 **[MyLaserAntennaStatus](Sandbox.ModAPI.Ingame.MyLaserAntennaStatus)**  
 **[MyPlanetElevation](Sandbox.ModAPI.Ingame.MyPlanetElevation)**  
 **[MyProductionItem](Sandbox.ModAPI.Ingame.MyProductionItem)**  
+**[MyRotationDirection](Sandbox.ModAPI.Ingame.MyRotationDirection)**  
 **[MyShipConnectorStatus](Sandbox.ModAPI.Ingame.MyShipConnectorStatus)**  
 **[MyShipMass](Sandbox.ModAPI.Ingame.MyShipMass)**  
 **[MyShipVelocities](Sandbox.ModAPI.Ingame.MyShipVelocities)**  

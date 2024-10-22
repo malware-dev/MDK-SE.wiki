@@ -19,8 +19,10 @@ Describes antenna block interface (PB scripting interface)
 
 **Type Definitions:**  
 * MyObjectBuilder_RadioAntenna/LargeBlockCompactRadioAntenna  
+* MyObjectBuilder_RadioAntenna/LargeBlockCompactRadioAntennaReskin  
 * MyObjectBuilder_RadioAntenna/LargeBlockRadioAntenna  
 * MyObjectBuilder_RadioAntenna/LargeBlockRadioAntennaDish  
+* MyObjectBuilder_RadioAntenna/SmallBlockCompactRadioAntennaReskin  
 * MyObjectBuilder_RadioAntenna/SmallBlockRadioAntenna
 
 #### Properties

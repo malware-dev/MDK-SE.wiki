@@ -65,7 +65,6 @@ Describes functional block (block with Enabled/Disabled toggle) (PB scripting in
 * [IMyOffensiveCombatBlock](Sandbox.ModAPI.Ingame.IMyOffensiveCombatBlock)  
 * [IMyOreDetector](Sandbox.ModAPI.Ingame.IMyOreDetector)  
 * [IMyOxygenFarm](SpaceEngineers.Game.ModAPI.Ingame.IMyOxygenFarm)  
-* [IMyOxygenGenerator](Sandbox.ModAPI.Ingame.IMyOxygenGenerator)  
 * [IMyParachute](SpaceEngineers.Game.ModAPI.Ingame.IMyParachute)  
 * [IMyPathRecorderBlock](Sandbox.ModAPI.Ingame.IMyPathRecorderBlock)  
 * [IMyPistonBase](Sandbox.ModAPI.Ingame.IMyPistonBase)  

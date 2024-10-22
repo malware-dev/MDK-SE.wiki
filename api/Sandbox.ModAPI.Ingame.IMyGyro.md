@@ -19,7 +19,9 @@ Describes gyroscope block (PB scripting interface)
 
 **Type Definitions:**  
 * MyObjectBuilder_Gyro/LargeBlockGyro  
-* MyObjectBuilder_Gyro/SmallBlockGyro
+* MyObjectBuilder_Gyro/LargeBlockPrototechGyro  
+* MyObjectBuilder_Gyro/SmallBlockGyro  
+* MyObjectBuilder_Gyro/SmallBlockPrototechGyro
 
 #### Properties
 

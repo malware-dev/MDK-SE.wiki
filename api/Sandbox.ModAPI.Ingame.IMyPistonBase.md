@@ -23,7 +23,9 @@ Describes piston block (PB scripting interface)
 
 **Type Definitions:**  
 * MyObjectBuilder_ExtendedPistonBase/LargePistonBase  
-* MyObjectBuilder_ExtendedPistonBase/SmallPistonBase
+* MyObjectBuilder_ExtendedPistonBase/LargePistonBaseReskin  
+* MyObjectBuilder_ExtendedPistonBase/SmallPistonBase  
+* MyObjectBuilder_ExtendedPistonBase/SmallPistonBaseReskin
 
 #### Properties
 
@@ -338,6 +340,10 @@ Describes piston block (PB scripting interface)
 [void Extend()](Sandbox.ModAPI.Ingame.IMyPistonBase.Extend)
 
 > Extends the piston.
+
+[void MoveToPosition(float extent, float speed)](Sandbox.ModAPI.Ingame.IMyPistonBase.MoveToPosition)
+
+> Sets velocity and limits to move the piston to the specified extent value
 
 [void Retract()](Sandbox.ModAPI.Ingame.IMyPistonBase.Retract)
 

@@ -43,6 +43,10 @@ static MyStringId AdminScreen_Safezone_Collision
 
 > Safe zone collision. Reduce radius until no safezones are overlapping.
 
+static MyStringId AdvancedWorldSettings_GlobalEncounterCap
+
+> Global Encounter Cap
+
 static MyStringId AdvancedWorldSettings_Help_Screen
 
 > {CONTROL:GUI:BUTTON_X} OK {CONTROL:GUI:CANCEL} Back
@@ -451,9 +455,41 @@ static MyStringId BlockAction_Toggle
 
 > Toggle block
 
+static MyStringId BlockActionDropDownValue_RotationAuto
+
+> Auto
+
+static MyStringId BlockActionDropDownValue_RotationCCW
+
+> Counter-Clockwise
+
+static MyStringId BlockActionDropDownValue_RotationCW
+
+> Clockwise
+
+static MyStringId BlockActionDropDownValueTip_RotationAuto
+
+> Automatically chooses the shortest rotation to the set angle
+
+static MyStringId BlockActionDropDownValueTip_RotationCCW
+
+> Rotate counter-clockwise to the set angle
+
+static MyStringId BlockActionDropDownValueTip_RotationCW
+
+> Rotate clockwise to the set angle
+
 static MyStringId BlockActionTitle_AddHingeHead
 
 > Add Hinge Head
+
+static MyStringId BlockActionTitle_AddMediumHingeHead
+
+> Add Medium Head
+
+static MyStringId BlockActionTitle_AddMediumRotorHead
+
+> Add Medium Head
 
 static MyStringId BlockActionTitle_AddPistonHead
 
@@ -491,9 +527,9 @@ static MyStringId BlockActionTitle_Detach
 
 > Detach
 
-static MyStringId BlockActionTitle_DischargeToggle
+static MyStringId BlockActionTitle_Discharge
 
-> Discharge On/Off
+> Discharge
 
 static MyStringId BlockActionTitle_Extend
 
@@ -531,9 +567,9 @@ static MyStringId BlockActionTitle_Park
 
 > Park
 
-static MyStringId BlockActionTitle_RechargeToggle
+static MyStringId BlockActionTitle_Recharge
 
-> Recharge On/Off
+> Recharge
 
 static MyStringId BlockActionTitle_RemoteCopy
 
@@ -555,6 +591,38 @@ static MyStringId BlockActionTitle_Reverse
 
 > Reverse
 
+static MyStringId BlockActionTitle_RotateToAngle
+
+> Rotate To Angle
+
+static MyStringId BlockActionTitle_SetAndMove
+
+> Set And Move
+
+static MyStringId BlockActionTitle_SetAngle
+
+> Set Angle
+
+static MyStringId BlockActionTitle_SetDistance
+
+> Set Distance
+
+static MyStringId BlockActionTitle_SetLowerLimit
+
+> Set Lower Limit
+
+static MyStringId BlockActionTitle_SetRotationDirection
+
+> Set Rotation Direction
+
+static MyStringId BlockActionTitle_SetUpperLimit
+
+> Set Upper Limit
+
+static MyStringId BlockActionTitle_SetVelocity
+
+> Set Velocity
+
 static MyStringId BlockActionTitle_SwitchLock
 
 > Switch lock
@@ -574,6 +642,14 @@ static MyStringId BlockActionTitle_WaypointReset
 static MyStringId BlockActionTooltip_AddHingeHead
 
 > Tries to add a Hinge head if no head is present
+
+static MyStringId BlockActionTooltip_AddMediumHingeHead
+
+> Tries to add a Medium Hinge head on Large Hinge if no head is present
+
+static MyStringId BlockActionTooltip_AddMediumRotorHead
+
+> Tries to add a Medium Rotor head on Large Rotor if no head is present
 
 static MyStringId BlockActionTooltip_AddPistonHead
 
@@ -1733,7 +1809,7 @@ static MyStringId BlockPropertyTitle_PanelContent
 
 static MyStringId BlockPropertyTitle_PanelScript
 
-> Script
+> App
 
 static MyStringId BlockPropertyTitle_Parking_EnableParking
 
@@ -1926,6 +2002,10 @@ static MyStringId BlockPropertyTitle_SensorToolbarOpen
 static MyStringId BlockPropertyTitle_SetAttackModeFormat
 
 > Set Attack Mode: {0}
+
+static MyStringId BlockPropertyTitle_SetFlightModeFormat
+
+> Set Flight Mode: {0}
 
 static MyStringId BlockPropertyTitle_SetTargetPriorityFormat
 
@@ -2209,7 +2289,7 @@ static MyStringId BlockPropertyValue_ReadyToLock
 
 static MyStringId BlockPropertyValue_ScriptContent
 
-> Script
+> Apps
 
 static MyStringId BlockPropertyValue_TextAndImageContent
 
@@ -2222,6 +2302,78 @@ static MyStringId BlockPropertyValue_Unlocked
 static MyStringId BlockSize_NotAvailable
 
 > This block is for {0} only
+
+static MyStringId BlockTransfers_AcceptTooltip
+
+> Accept this transfer and take ownership of these blocks.
+
+static MyStringId BlockTransfers_Amount
+
+> Amount:
+
+static MyStringId BlockTransfers_AmountValue
+
+> Amount: {0} Block(s)
+
+static MyStringId BlockTransfers_Blocks
+
+> Block(s)
+
+static MyStringId BlockTransfers_CancelTooltip
+
+> Cancels this transfer
+
+static MyStringId BlockTransfers_Caption
+
+> Manage Block Transfers
+
+static MyStringId BlockTransfers_Close
+
+> Close
+
+static MyStringId BlockTransfers_Decline
+
+> Decline
+
+static MyStringId BlockTransfers_DeclineTooltip
+
+> Decline this transfer.
+
+static MyStringId BlockTransfers_From
+
+> From:
+
+static MyStringId BlockTransfers_Incoming
+
+> Good.bot: Incoming Block Transfer
+
+static MyStringId BlockTransfers_IncomingTransferInfo
+
+> {0} wants to transfer ownership of blocks to you.
+
+static MyStringId BlockTransfers_ManageInTerminal
+
+> Manage this transfer in terminal.
+
+static MyStringId BlockTransfers_OnGrid
+
+> On grid:
+
+static MyStringId BlockTransfers_OnGridValue
+
+> On grid: {0}
+
+static MyStringId BlockTransfers_To
+
+> To:
+
+static MyStringId BlockTransfers_UnknownGrid
+
+> Unknown Grid
+
+static MyStringId BlockTransfers_UnknownPlayer
+
+> Unknown Player
 
 static MyStringId Blueprint_GridType_Large
 
@@ -3017,11 +3169,11 @@ static MyStringId ContainerDropSystemBeaconText
 
 static MyStringId ContainerDropSystemContainerLarge
 
-> Strong unknown signal
+> Strong Unknown Signal
 
 static MyStringId ContainerDropSystemContainerSmall
 
-> Unknown signal
+> Unknown Signal
 
 static MyStringId ContainerDropSystemContainerWasDetected
 
@@ -5043,9 +5195,25 @@ static MyStringId Department_Licenses
 
 > 3rd Party Software
 
+static MyStringId Department_LiveOpsArtists
+
+> LiveOps Artists
+
 static MyStringId Department_LiveOpsDesigners
 
 > LiveOps Designers
+
+static MyStringId Department_LiveOpsLeadArtist
+
+> LiveOps Deputy Lead Artist
+
+static MyStringId Department_LiveOpsLeadDesigner
+
+> LiveOps Lead Designer
+
+static MyStringId Department_LiveOpsLeadTester
+
+> LiveOps Deputy Lead QA
 
 static MyStringId Department_LiveOpsProducer
 
@@ -5058,6 +5226,14 @@ static MyStringId Department_LiveOpsProgrammers
 static MyStringId Department_LiveOpsTechLead
 
 > LiveOps Technical Leader
+
+static MyStringId Department_LiveOpsTesters
+
+> LiveOps QA
+
+static MyStringId Department_LiveOpsWriter
+
+> LiveOps Writer
 
 static MyStringId Department_ModContributors
 
@@ -5355,13 +5531,25 @@ static MyStringId Description_BlueprintClass_LargeBlocks
 
 > Large Blocks - Click on any Large Block to assemble all components necessary for it's construction.
 
+static MyStringId Description_BlueprintClass_LargePrototechBlocks
+
+> Large Prototech Blocks - Click on any Large Prototech Block to assemble all components necessary for it's construction except for the Prototech Frame.
+
 static MyStringId Description_BlueprintClass_OxygenBottles
 
 > Oxygen Bottles
 
+static MyStringId Description_BlueprintClass_PrototechComponents
+
+> Prototech Components - Components are used in the construction of structural, mechanical, and electrical systems.
+
 static MyStringId Description_BlueprintClass_SmallBlocks
 
 > Small Blocks - Click on any Small Block to assemble all components necessary for it's construction.
+
+static MyStringId Description_BlueprintClass_SmallPrototechBlocks
+
+> Small Prototech Blocks - Click on any Small Prototech Block to assemble all components necessary for it's construction except for the Prototech Frame.
 
 static MyStringId Description_BlueprintClass_SurvivalKitIngots
 
@@ -5398,6 +5586,10 @@ static MyStringId Description_ClangKola
 static MyStringId Description_Cockpit
 
 > Cockpits are used to control your ship. Connect a cockpit with oxygen tanks and O2/H2 generators to supply the cockpit with oxygen.
+
+static MyStringId Description_CockpitFlush
+
+> flush cockpit placeholder
 
 static MyStringId Description_CockpitIndustrial
 
@@ -5614,6 +5806,18 @@ static MyStringId Description_ExhaustPipe
 static MyStringId Description_ExplosiveBarrel
 
 > A barrel which has been converted into an improvised explosive. Safe when unarmed. It can be detonated manually, by taking damage or set to detonate after a configurable amount of time.
+
+static MyStringId Description_Faction_Factorum
+
+> The creators of Prototech. They’ve returned from the edge of known space to seek revenge.
+
+static MyStringId Description_Faction_Pirate
+
+> Fearless pirate raiders scour the stars, seeking vast fortunes as they attack and salvage without mercy.
+
+static MyStringId Description_Faction_Unknown
+
+> Space is vast. As humans push into the void of space, sometimes the void pushes back. Danger, mystery, or reward may lie ahead.
 
 static MyStringId Description_FAQ_Airlock
 
@@ -6339,6 +6543,10 @@ static MyStringId Description_FireCover
 
 > Fire Covers provide cover in interiors or can be used to prevent players from walking off ledges.
 
+static MyStringId Description_FirstAidCabinet
+
+> The First Aid Cabinet stores medical kits for quick access.
+
 static MyStringId Description_FlareGun
 
 > Flare Guns can be used to signal your position to others or to temporarily illuminate your surroundings.
@@ -6483,6 +6691,10 @@ static MyStringId Description_Kitchen
 
 > A kitchen for decorating interiors.
 
+static MyStringId Description_KitchenSet
+
+> Kitchen appliance for decorating interiors.
+
 static MyStringId Description_LabEquipment
 
 > Whether you’re conducting experiments or you simply want to look smart, lab equipment is perfect for decorating interiors.
@@ -6574,6 +6786,10 @@ static MyStringId Description_MergeBlock
 static MyStringId Description_MissileTurret
 
 > Slow-shooting, explosive damage dealing, rocket launcher that can be loaded through conveyors. Uses Rockets. Maximum range: 800 m
+
+static MyStringId Description_ModularBridgeCockpit
+
+> A set of modular blocks to design elaborate bridges to helm your ship from.
 
 static MyStringId Description_NeonTubes
 
@@ -6682,6 +6898,34 @@ static MyStringId Description_ProgrammableBlock
 static MyStringId Description_Projector
 
 > The projector block projects saved blueprints of ships so that they can be built easily. Projection requires a connection with a grid from a projector in order to start construction.
+
+static MyStringId Description_Prototech_Battery
+
+> Prototech Batteries are powerful energy storage devices. They are able to output high volumes of power with increased efficiency. Prototech blocks contain advanced components that will be lost if extraction is attempted.
+
+static MyStringId Description_Prototech_Drill
+
+> Prototech Drills are a powerful tools capable of collecting raw ores at higher efficiency than standard drill types. Prototech blocks contain advanced components that will be lost if extraction is attempted.
+
+static MyStringId Description_Prototech_Gyroscope
+
+> Prototech Gyroscopes are more powerful, reinforced versions of standard Gyroscopes. They allow grids to stabilize and rotate. Prototech blocks contain advanced components that will be lost if extraction is attempted.
+
+static MyStringId Description_Prototech_JumpDrive
+
+> Prototech Jump Drives allow grids to teleport over incredibly large distances. They have a higher range and better efficiency than standard Jump Drives. Prototech blocks contain advanced components that will be lost if extraction is attempted.
+
+static MyStringId Description_Prototech_Refinery
+
+> Prototech Refineries refine ores into ingots at higher yield and speed rates than other refineries. Prototech blocks contain advanced components that will be lost if extraction is attempted.
+
+static MyStringId Description_Prototech_Thrust
+
+> Prototech Thrusters are advanced thrusters that provide a significant amount of force. They function best in zero gravity environments. Prototech blocks contain advanced components that will be lost if extraction is attempted.
+
+static MyStringId Description_PrototechAssembler
+
+> Prototech Assemblers are capable of manufacturing most Prototech components. Possessing one allows the owner to repair and maintain other Prototech blocks. Prototech blocks contain advanced components that will be lost if extraction is attempted.
 
 static MyStringId Description_RadioAntenna
 
@@ -7579,6 +7823,46 @@ static MyStringId DisplayName_Block_Big_Solids_Refinery
 
 > Big Solids Refinery
 
+static MyStringId DisplayName_Block_BridgeCockpitButtonPanel
+
+> Bridge Button Panel
+
+static MyStringId DisplayName_Block_BridgeCockpitCorner
+
+> Bridge Sloped Corner
+
+static MyStringId DisplayName_Block_BridgeCockpitCorner2x1Base
+
+> Bridge Corner 2x1 Base L
+
+static MyStringId DisplayName_Block_BridgeCockpitCorner2x1BaseR
+
+> Bridge Corner 2x1 Base R
+
+static MyStringId DisplayName_Block_BridgeCockpitEmpty
+
+> Bridge Floorless
+
+static MyStringId DisplayName_Block_BridgeCockpitFloor
+
+> Bridge Floor
+
+static MyStringId DisplayName_Block_BridgeCockpitHalfSlopedCorner
+
+> Bridge Half Sloped Corner
+
+static MyStringId DisplayName_Block_BridgeCockpitRaisedSlopedCorner
+
+> Bridge Raised Sloped Corner
+
+static MyStringId DisplayName_Block_BridgeCockpitSideL
+
+> Bridge Side L
+
+static MyStringId DisplayName_Block_BridgeCockpitSideR
+
+> Bridge Side R
+
 static MyStringId DisplayName_Block_BridgeWindow1x1Face
 
 > Bridge Window Face
@@ -7598,6 +7882,10 @@ static MyStringId DisplayName_Block_BroadcastController
 static MyStringId DisplayName_Block_BuggyCockpit
 
 > Buggy Cockpit
+
+static MyStringId DisplayName_Block_BunkBed
+
+> Bunk
 
 static MyStringId DisplayName_Block_ButtonPanel
 
@@ -7619,6 +7907,10 @@ static MyStringId DisplayName_Block_CapCockpit
 
 > Cab Cockpit
 
+static MyStringId DisplayName_Block_CaptainDesk
+
+> Captain's Desk
+
 static MyStringId DisplayName_Block_Cockpit1
 
 > Cockpit
@@ -7630,6 +7922,10 @@ static MyStringId DisplayName_Block_Cockpit2
 static MyStringId DisplayName_Block_Cockpit3
 
 > Flight Seat
+
+static MyStringId DisplayName_Block_CockpitFlush
+
+> Flush Cockpit
 
 static MyStringId DisplayName_Block_CockpitIndustrial
 
@@ -7658,6 +7954,10 @@ static MyStringId DisplayName_Block_ColorableSolarPanelCornerInverted
 static MyStringId DisplayName_Block_CompactAntenna
 
 > Compact Antenna
+
+static MyStringId DisplayName_Block_CompactAntennaReskin
+
+> Parabolic Antenna
 
 static MyStringId DisplayName_Block_Connector
 
@@ -8019,6 +8319,10 @@ static MyStringId DisplayName_Block_EventController
 
 > Event Controller
 
+static MyStringId DisplayName_Block_EvenWideDoor
+
+> Small Gate Wide
+
 static MyStringId DisplayName_Block_ExhaustPipe
 
 > Exhaust Pipe
@@ -8034,6 +8338,22 @@ static MyStringId DisplayName_Block_ExtendedWindow
 static MyStringId DisplayName_Block_ExtendedWindowCorner
 
 > Bay Window Corner
+
+static MyStringId DisplayName_Block_ExtendedWindowCornerInverted
+
+> Bay Window Corner Inverted
+
+static MyStringId DisplayName_Block_ExtendedWindowCornerInvertedRailing
+
+> Bay Window Corner Inverted Railing
+
+static MyStringId DisplayName_Block_ExtendedWindowDiagonal
+
+> Bay Window Diagonal
+
+static MyStringId DisplayName_Block_ExtendedWindowDiagonalRailing
+
+> Bay Window Diagonal Railing
 
 static MyStringId DisplayName_Block_ExtendedWindowDome
 
@@ -8059,6 +8379,10 @@ static MyStringId DisplayName_Block_FireCoverCorner
 
 > Fire Cover Corner
 
+static MyStringId DisplayName_Block_FirstAidCabinet
+
+> First Aid Cabinet
+
 static MyStringId DisplayName_Block_FlareLauncher
 
 > Firework Launcher
@@ -8066,6 +8390,30 @@ static MyStringId DisplayName_Block_FlareLauncher
 static MyStringId DisplayName_Block_FlightMovementBlock
 
 > AI Flight (Move)
+
+static MyStringId DisplayName_Block_Floodlight
+
+> Floodlight
+
+static MyStringId DisplayName_Block_FloodlightAngled
+
+> Floodlight Angled
+
+static MyStringId DisplayName_Block_FloodlightAngledRotated
+
+> Floodlight Diagonal
+
+static MyStringId DisplayName_Block_FloodlightCornerL
+
+> Floodlight Corner L
+
+static MyStringId DisplayName_Block_FloodlightCornerR
+
+> Floodlight Corner R
+
+static MyStringId DisplayName_Block_FloodlightDown
+
+> Floodlight Down
 
 static MyStringId DisplayName_Block_FoodDispenser
 
@@ -8106,6 +8454,10 @@ static MyStringId DisplayName_Block_GatlingGunWarfare2
 static MyStringId DisplayName_Block_GatlingTurret
 
 > Gatling Turret
+
+static MyStringId DisplayName_Block_GatlingTurretReskin
+
+> Gatling Turret Type II
 
 static MyStringId DisplayName_Block_GratedCatwalk
 
@@ -8491,6 +8843,14 @@ static MyStringId DisplayName_Block_InsetButtonPanel
 
 > Inset Button Panel
 
+static MyStringId DisplayName_Block_InsetConnector
+
+> Inset Connector
+
+static MyStringId DisplayName_Block_InsetConnectorSmall
+
+> Small Inset Connector
+
 static MyStringId DisplayName_Block_InsetEntertainmentCorner
 
 > Inset Entertainment Corner
@@ -8558,6 +8918,26 @@ static MyStringId DisplayName_Block_JumpDrive
 static MyStringId DisplayName_Block_Kitchen
 
 > Kitchen
+
+static MyStringId DisplayName_Block_KitchenCoffeeMachine
+
+> Coffee Machine
+
+static MyStringId DisplayName_Block_KitchenFridge
+
+> Fridge
+
+static MyStringId DisplayName_Block_KitchenMicrowave
+
+> Microwave
+
+static MyStringId DisplayName_Block_KitchenOven
+
+> Oven
+
+static MyStringId DisplayName_Block_KitchenSink
+
+> Sink
 
 static MyStringId DisplayName_Block_LabEquipment
 
@@ -8939,6 +9319,18 @@ static MyStringId DisplayName_Block_MissileTurret
 
 > Rocket Turret
 
+static MyStringId DisplayName_Block_MissileTurretReskin
+
+> Rocket Turret Type II
+
+static MyStringId DisplayName_Block_ModularBridgeCockpit
+
+> Bridge Helm
+
+static MyStringId DisplayName_Block_ModularCargoContainer
+
+> Modular Cargo Container
+
 static MyStringId DisplayName_Block_NarrowDoor
 
 > Narrow Door
@@ -9203,9 +9595,17 @@ static MyStringId DisplayName_Block_PistonBase
 
 > Piston
 
+static MyStringId DisplayName_Block_PistonBaseReskin
+
+> Square Piston
+
 static MyStringId DisplayName_Block_PistonTop
 
 > Top Piston Part
+
+static MyStringId DisplayName_Block_PistonTopReskin
+
+> Top Square Piston Part
 
 static MyStringId DisplayName_Block_Planters
 
@@ -9222,6 +9622,34 @@ static MyStringId DisplayName_Block_ProductivityModule
 static MyStringId DisplayName_Block_Projector
 
 > Projector
+
+static MyStringId DisplayName_Block_PrototechAssembler
+
+> Prototech Assembler
+
+static MyStringId DisplayName_Block_PrototechBattery
+
+> Prototech Battery
+
+static MyStringId DisplayName_Block_PrototechDrill
+
+> Prototech Drill
+
+static MyStringId DisplayName_Block_PrototechGyroscope
+
+> Prototech Gyroscope
+
+static MyStringId DisplayName_Block_PrototechJumpDrive
+
+> Prototech Jump Drive
+
+static MyStringId DisplayName_Block_PrototechRefinery
+
+> Prototech Refinery
+
+static MyStringId DisplayName_Block_PrototechThruster
+
+> Prototech Thruster
 
 static MyStringId DisplayName_Block_Railgun
 
@@ -9411,6 +9839,10 @@ static MyStringId DisplayName_Block_SmallBattery
 
 > Small Battery
 
+static MyStringId DisplayName_Block_SmallBlockJukeboxReskin
+
+> Media Player
+
 static MyStringId DisplayName_Block_SmallCargoContainer
 
 > Small Cargo Container
@@ -9418,6 +9850,10 @@ static MyStringId DisplayName_Block_SmallCargoContainer
 static MyStringId DisplayName_Block_SmallConveyorSorter
 
 > Small Conveyor Sorter
+
+static MyStringId DisplayName_Block_SmallGate
+
+> Small Gate Tall
 
 static MyStringId DisplayName_Block_SmallHinge
 
@@ -9807,13 +10243,17 @@ static MyStringId DisplayName_Block_TrussPillar
 
 > Truss Pillar
 
+static MyStringId DisplayName_Block_TrussPillarCorner
+
+> Truss Pillar Corner
+
 static MyStringId DisplayName_Block_TrussPillarDecoy
 
 > Truss Decoy
 
 static MyStringId DisplayName_Block_TrussPillarDiagonal
 
-> Truss Pillar Diagonal
+> Truss Pillar Offset Corner
 
 static MyStringId DisplayName_Block_TrussPillarLight
 
@@ -9822,6 +10262,10 @@ static MyStringId DisplayName_Block_TrussPillarLight
 static MyStringId DisplayName_Block_TrussPillarOffset
 
 > Truss Pillar Offset
+
+static MyStringId DisplayName_Block_TrussPillarSlanted
+
+> Truss Pillar Slanted
 
 static MyStringId DisplayName_Block_TrussPillarT
 
@@ -10111,6 +10555,18 @@ static MyStringId DisplayName_Block_WindTurbineReskin
 
 > Twin-blade Wind Turbine
 
+static MyStringId DisplayName_BlockGroup_ActionRelays
+
+> Action Relays
+
+static MyStringId DisplayName_BlockGroup_AIBlocks
+
+> AI Blocks
+
+static MyStringId DisplayName_BlockGroup_AirVents
+
+> Air Vents
+
 static MyStringId DisplayName_BlockGroup_AntennaGroup
 
 > Communication Blocks
@@ -10131,6 +10587,14 @@ static MyStringId DisplayName_BlockGroup_ArmorLightRampGroup
 
 > Light Armor Ramps
 
+static MyStringId DisplayName_BlockGroup_Assemblers
+
+> Assemblers
+
+static MyStringId DisplayName_BlockGroup_AtmosphericThrusters
+
+> Atmospheric Thrusters
+
 static MyStringId DisplayName_BlockGroup_AutomationGroup
 
 > Automation Blocks
@@ -10139,13 +10603,73 @@ static MyStringId DisplayName_BlockGroup_BarredWindows
 
 > Barred Windows
 
+static MyStringId DisplayName_BlockGroup_Batteries
+
+> Batteries
+
+static MyStringId DisplayName_BlockGroup_Beacons
+
+> Beacons
+
 static MyStringId DisplayName_BlockGroup_BridgeWindowsGroup
 
 > Bridge Windows
 
+static MyStringId DisplayName_BlockGroup_BroadcastControllers
+
+> Broadcast Controllers
+
+static MyStringId DisplayName_BlockGroup_ButtonPanels
+
+> Button Panels
+
+static MyStringId DisplayName_BlockGroup_Cameras
+
+> Cameras
+
+static MyStringId DisplayName_BlockGroup_CargoContainers
+
+> Cargo Containers
+
+static MyStringId DisplayName_BlockGroup_Cockpits
+
+> Cockpits
+
+static MyStringId DisplayName_BlockGroup_Collectors
+
+> Collectors
+
+static MyStringId DisplayName_BlockGroup_Connectors
+
+> Connectors
+
 static MyStringId DisplayName_BlockGroup_ContainerGroup
 
 > Cargo Containers
+
+static MyStringId DisplayName_BlockGroup_ControlPanels
+
+> Control Panels
+
+static MyStringId DisplayName_BlockGroup_ConveyorBlocks
+
+> Conveyor Blocks
+
+static MyStringId DisplayName_BlockGroup_ConveyorSorters
+
+> Conveyor Sorters
+
+static MyStringId DisplayName_BlockGroup_CryoChambers
+
+> Cryo Chambers
+
+static MyStringId DisplayName_BlockGroup_CubeBlocks
+
+> Cube Blocks
+
+static MyStringId DisplayName_BlockGroup_CustomTurretControllers
+
+> Custom Turret Controllers
 
 static MyStringId DisplayName_BlockGroup_DeadBodies
 
@@ -10155,6 +10679,18 @@ static MyStringId DisplayName_BlockGroup_DecorativeUtilityGroup
 
 > Decorative Utility
 
+static MyStringId DisplayName_BlockGroup_Decoys
+
+> Decoys
+
+static MyStringId DisplayName_BlockGroup_Drills
+
+> Drills
+
+static MyStringId DisplayName_BlockGroup_EconomyBlocks
+
+> Economy Blocks
+
 static MyStringId DisplayName_BlockGroup_EnergyFueledGroup
 
 > Fueled Energy Sources
@@ -10163,9 +10699,37 @@ static MyStringId DisplayName_BlockGroup_EnergyRenewableGroup
 
 > Renewable Energy Sources
 
+static MyStringId DisplayName_BlockGroup_EventControllers
+
+> Event Controllers
+
+static MyStringId DisplayName_BlockGroup_ExhaustBlocks
+
+> Exhaust Blocks
+
+static MyStringId DisplayName_BlockGroup_Freight
+
+> Freight Blocks
+
+static MyStringId DisplayName_BlockGroup_GasGenerators
+
+> Gas Generators
+
+static MyStringId DisplayName_BlockGroup_GravityGenerators
+
+> Gravity Generators
+
 static MyStringId DisplayName_BlockGroup_GravityGroup
 
 > Gravity Blocks
+
+static MyStringId DisplayName_BlockGroup_Grinders
+
+> Grinders
+
+static MyStringId DisplayName_BlockGroup_Gyroscopes
+
+> Gyroscopes
 
 static MyStringId DisplayName_BlockGroup_HalfWindows
 
@@ -10175,6 +10739,22 @@ static MyStringId DisplayName_BlockGroup_HeavyArmorSlopedCorners
 
 > Heavy Armor Sloped Corners
 
+static MyStringId DisplayName_BlockGroup_Hinges
+
+> Hinges
+
+static MyStringId DisplayName_BlockGroup_HydrogenEngines
+
+> Hydrogen Engines
+
+static MyStringId DisplayName_BlockGroup_HydrogenTanks
+
+> Hydrogen Tanks
+
+static MyStringId DisplayName_BlockGroup_HydrogenThrusters
+
+> Hydrogen Thrusters
+
 static MyStringId DisplayName_BlockGroup_InputOutputGroup
 
 > Inputs/Outputs
@@ -10182,6 +10762,30 @@ static MyStringId DisplayName_BlockGroup_InputOutputGroup
 static MyStringId DisplayName_BlockGroup_InteriorStructureGroup
 
 > Interior Structure
+
+static MyStringId DisplayName_BlockGroup_IonThrusters
+
+> Ion Thrusters
+
+static MyStringId DisplayName_BlockGroup_JumpDrives
+
+> Jump Drives
+
+static MyStringId DisplayName_BlockGroup_LandingGear
+
+> Landing Gear
+
+static MyStringId DisplayName_BlockGroup_LargeDoors
+
+> Large Doors
+
+static MyStringId DisplayName_BlockGroup_LaserAntennas
+
+> Laser Antennas
+
+static MyStringId DisplayName_BlockGroup_LCDBlocks
+
+> LCD Blocks
 
 static MyStringId DisplayName_BlockGroup_LCDCornerGroup
 
@@ -10207,9 +10811,21 @@ static MyStringId DisplayName_BlockGroup_LightingGroup
 
 > Lighting
 
+static MyStringId DisplayName_BlockGroup_Lights
+
+> Lights
+
+static MyStringId DisplayName_BlockGroup_MassBlocks
+
+> Mass Blocks
+
 static MyStringId DisplayName_BlockGroup_MedicalGroup
 
 > Medical Blocks
+
+static MyStringId DisplayName_BlockGroup_MergeBlocks
+
+> Merge Blocks
 
 static MyStringId DisplayName_BlockGroup_MiscGroup
 
@@ -10219,13 +10835,77 @@ static MyStringId DisplayName_BlockGroup_NeonTubes
 
 > Neon Tubes
 
+static MyStringId DisplayName_BlockGroup_OreDetectors
+
+> Ore Detectors
+
+static MyStringId DisplayName_BlockGroup_OxygenFarms
+
+> Oxygen Farms
+
+static MyStringId DisplayName_BlockGroup_OxygenTanks
+
+> Oxygen Tanks
+
+static MyStringId DisplayName_BlockGroup_Parachutes
+
+> Parachutes
+
+static MyStringId DisplayName_BlockGroup_PassengerSeats
+
+> Passenger Seats
+
+static MyStringId DisplayName_BlockGroup_Pistons
+
+> Pistons
+
+static MyStringId DisplayName_BlockGroup_ProgrammableBlocks
+
+> Programmable Blocks
+
+static MyStringId DisplayName_BlockGroup_Projectors
+
+> Projectors
+
+static MyStringId DisplayName_BlockGroup_RadioAntennas
+
+> Radio Antennas
+
+static MyStringId DisplayName_BlockGroup_Reactors
+
+> Reactors
+
+static MyStringId DisplayName_BlockGroup_Refineries
+
+> Refineries
+
+static MyStringId DisplayName_BlockGroup_RemoteControls
+
+> Remote Controls
+
+static MyStringId DisplayName_BlockGroup_RespawnPoints
+
+> Respawn Points
+
+static MyStringId DisplayName_BlockGroup_Rotors
+
+> Rotors
+
 static MyStringId DisplayName_BlockGroup_RoundWindows
 
 > Round Windows
 
+static MyStringId DisplayName_BlockGroup_SafeZones
+
+> Safe Zones
+
 static MyStringId DisplayName_BlockGroup_SeatsGroup
 
 > Seats
+
+static MyStringId DisplayName_BlockGroup_Sensors
+
+> Sensors
 
 static MyStringId DisplayName_BlockGroup_ShipToolGroup
 
@@ -10239,6 +10919,22 @@ static MyStringId DisplayName_BlockGroup_ShutterGroup
 
 > Shutters
 
+static MyStringId DisplayName_BlockGroup_SmallDoors
+
+> Small Doors
+
+static MyStringId DisplayName_BlockGroup_SolarPanels
+
+> Solar Panels
+
+static MyStringId DisplayName_BlockGroup_SoundBlocks
+
+> Sound Blocks
+
+static MyStringId DisplayName_BlockGroup_StaticWeapons
+
+> Static Weapons
+
 static MyStringId DisplayName_BlockGroup_StorageShelves
 
 > Storage Shelves
@@ -10251,17 +10947,45 @@ static MyStringId DisplayName_BlockGroup_TankGroup
 
 > Gas Tanks
 
+static MyStringId DisplayName_BlockGroup_TargetDummies
+
+> Target Dummies
+
+static MyStringId DisplayName_BlockGroup_TimerBlocks
+
+> Timer Blocks
+
 static MyStringId DisplayName_BlockGroup_TurretGroup
 
 > Turreted Weapons
+
+static MyStringId DisplayName_BlockGroup_Turrets
+
+> Turrets
 
 static MyStringId DisplayName_BlockGroup_UpgradeModuleGroup
 
 > Upgrade Modules
 
+static MyStringId DisplayName_BlockGroup_UpgradeModules
+
+> Upgrade Modules
+
+static MyStringId DisplayName_BlockGroup_Warheads
+
+> Warheads
+
+static MyStringId DisplayName_BlockGroup_Welders
+
+> Welders
+
 static MyStringId DisplayName_BlockGroup_WheelStaticGroup
 
 > Static Wheels
+
+static MyStringId DisplayName_BlockGroup_WheelSuspensions
+
+> Wheel Suspensions
 
 static MyStringId DisplayName_BlockGroup_WindowLargeGroup
 
@@ -10282,6 +11006,10 @@ static MyStringId DisplayName_BlockGroup_WindowSmallCornerGroup
 static MyStringId DisplayName_BlockGroup_WindowSmallGroup
 
 > Small Windows
+
+static MyStringId DisplayName_BlockGroup_WindTurbines
+
+> Wind Turbines
 
 static MyStringId DisplayName_BlueprintClass_Ammo
 
@@ -10355,6 +11083,10 @@ static MyStringId DisplayName_BlueprintClass_LargeBlocks
 
 > Large Blocks
 
+static MyStringId DisplayName_BlueprintClass_LargePrototechBlocks
+
+> Large Prototech Blocks
+
 static MyStringId DisplayName_BlueprintClass_OxygenBottles
 
 > Oxygen Bottles
@@ -10363,9 +11095,17 @@ static MyStringId DisplayName_BlueprintClass_PreciousMetals
 
 > Noble Metals
 
+static MyStringId DisplayName_BlueprintClass_PrototechComponents
+
+> Prototech Components
+
 static MyStringId DisplayName_BlueprintClass_SmallBlocks
 
 > Small Blocks
+
+static MyStringId DisplayName_BlueprintClass_SmallPrototechBlocks
+
+> Small Prototech Blocks
 
 static MyStringId DisplayName_BlueprintClass_Solids
 
@@ -10393,15 +11133,23 @@ static MyStringId DisplayName_CargoFilledEntityComponent
 
 static MyStringId DisplayName_Category_AllBlocks
 
-> All Blocks
+> Home
 
 static MyStringId DisplayName_Category_ArmorBlocks
 
 > Armor Blocks
 
+static MyStringId DisplayName_Category_Automation
+
+> Automation
+
 static MyStringId DisplayName_Category_CharacterAnimations
 
 > Emotes
+
+static MyStringId DisplayName_Category_CharacterItems
+
+> Character Items
 
 static MyStringId DisplayName_Category_CharacterTools
 
@@ -10419,9 +11167,69 @@ static MyStringId DisplayName_Category_Consumables
 
 > Consumables
 
+static MyStringId DisplayName_Category_Control
+
+> Control
+
 static MyStringId DisplayName_Category_ConveyorBlocks
 
 > Conv./Cargo Blocks
+
+static MyStringId DisplayName_Category_Decorative
+
+> Decorative
+
+static MyStringId DisplayName_Category_DLC_Automatons
+
+> Automatons
+
+static MyStringId DisplayName_Category_DLC_Contact
+
+> Contact
+
+static MyStringId DisplayName_Category_DLC_DecorativePack
+
+> Decorative Pack 1
+
+static MyStringId DisplayName_Category_DLC_DecorativePack2
+
+> Decorative Pack 2
+
+static MyStringId DisplayName_Category_DLC_DecorativePack3
+
+> Decorative Pack 3
+
+static MyStringId DisplayName_Category_DLC_Frostbite
+
+> Frostbite
+
+static MyStringId DisplayName_Category_DLC_HeavyIndustry
+
+> Heavy Industry
+
+static MyStringId DisplayName_Category_DLC_Signal
+
+> Signal
+
+static MyStringId DisplayName_Category_DLC_SparksOfTheFuture
+
+> Sparks Of The Future
+
+static MyStringId DisplayName_Category_DLC_Warfare1
+
+> Warfare 1
+
+static MyStringId DisplayName_Category_DLC_Warfare2
+
+> Warfare 2
+
+static MyStringId DisplayName_Category_DLC_Wasteland
+
+> Wasteland
+
+static MyStringId DisplayName_Category_DLCBlocks
+
+> DLC Blocks
 
 static MyStringId DisplayName_Category_GeneratedBlocks
 
@@ -10431,13 +11239,33 @@ static MyStringId DisplayName_Category_LargeBlocks
 
 > Large Blocks
 
+static MyStringId DisplayName_Category_Logistics
+
+> Logistics
+
+static MyStringId DisplayName_Category_Mechanical
+
+> Mechanical
+
+static MyStringId DisplayName_Category_Nonarmor
+
+> Non-Armor Blocks
+
 static MyStringId DisplayName_Category_Power
 
-> Power Blocks
+> Power
 
 static MyStringId DisplayName_Category_Production
 
-> Production Blocks
+> Production
+
+static MyStringId DisplayName_Category_Propulsion
+
+> Propulsion
+
+static MyStringId DisplayName_Category_Prototech
+
+> Prototech
 
 static MyStringId DisplayName_Category_ShipGroups
 
@@ -10453,31 +11281,43 @@ static MyStringId DisplayName_Category_ShipThrusters
 
 static MyStringId DisplayName_Category_ShipTools
 
-> Block Tools
+> Tool Blocks
 
 static MyStringId DisplayName_Category_ShipWeapons
 
-> Block Weapons
+> Weapon Blocks
 
 static MyStringId DisplayName_Category_SmallBlocks
 
 > Small Blocks
 
-static MyStringId DisplayName_Category_SparksOfTheFuturePack
+static MyStringId DisplayName_Category_Structure
 
-> Sparks Of The Future Blocks
+> Structure
 
 static MyStringId DisplayName_Category_Symbols
 
 > Symbols
 
+static MyStringId DisplayName_Category_Tools
+
+> Tools
+
+static MyStringId DisplayName_Category_Utility
+
+> Utility
+
 static MyStringId DisplayName_Category_VoxelHands
 
 > Voxel Hands
 
+static MyStringId DisplayName_Category_Weapons
+
+> Weapons
+
 static MyStringId DisplayName_Category_WindowBlocks
 
-> Window Blocks
+> Windows
 
 static MyStringId DisplayName_CloseHelmet
 
@@ -10523,6 +11363,10 @@ static MyStringId DisplayName_DefensiveBasicMission_SavedBeacon
 
 > (Saved Beacon)
 
+static MyStringId DisplayName_DLC_205
+
+> Contact Blocks
+
 static MyStringId DisplayName_DLC_AIUpdateDLC
 
 > Automatons
@@ -10534,6 +11378,10 @@ static MyStringId DisplayName_DLC_Anniversary
 static MyStringId DisplayName_DLC_Automatons
 
 > Automatons
+
+static MyStringId DisplayName_DLC_Contact
+
+> Contact
 
 static MyStringId DisplayName_DLC_DecorativeBlocks
 
@@ -10799,6 +11647,14 @@ static MyStringId DisplayName_EventThrustPercentage
 
 > Thrust %
 
+static MyStringId DisplayName_Faction_Factorum
+
+> {LOCG:DisplayName_Faction_Factorum_Translation}
+
+static MyStringId DisplayName_Faction_Factorum_Translation
+
+> The Factorum
+
 static MyStringId DisplayName_Faction_FirstColonyFaction
 
 > {LOCG:DisplayName_Faction_FirstColonyFaction_Translation}
@@ -10821,7 +11677,15 @@ static MyStringId DisplayName_Faction_SpaceSpiders
 
 static MyStringId DisplayName_Faction_SpaceSpiders_Translation
 
-> Space spiders
+> Space Spiders
+
+static MyStringId DisplayName_Faction_Unknown
+
+> {LOCG:DisplayName_Faction_Unknown_Translation}
+
+static MyStringId DisplayName_Faction_Unknown_Translation
+
+> Unknown
 
 static MyStringId DisplayName_FingerGuns
 
@@ -11163,6 +12027,38 @@ static MyStringId DisplayName_Item_PreciseAutomaticRifleGun_Mag_5rd
 
 > MR-8P Rifle Magazine
 
+static MyStringId DisplayName_Item_PrototechCapacitor
+
+> Prototech Capacitor
+
+static MyStringId DisplayName_Item_PrototechCircuitry
+
+> Prototech Circuitry
+
+static MyStringId DisplayName_Item_PrototechCoolingUnit
+
+> Prototech Cooling Unit
+
+static MyStringId DisplayName_Item_PrototechFrame
+
+> Prototech Frame
+
+static MyStringId DisplayName_Item_PrototechMachinery
+
+> Prototech Machinery
+
+static MyStringId DisplayName_Item_PrototechPanel
+
+> Prototech Panel
+
+static MyStringId DisplayName_Item_PrototechPropulsionUnit
+
+> Prototech Propulsion Unit
+
+static MyStringId DisplayName_Item_PrototechScrap
+
+> Prototech Scrap
+
 static MyStringId DisplayName_Item_RadioCommunicationComponents
 
 > Radio-comm Comp.
@@ -11334,6 +12230,10 @@ static MyStringId DisplayName_Programmable_Block
 static MyStringId DisplayName_Programmable_BlockReskin
 
 > Automaton Programmable Block
+
+static MyStringId DisplayName_Prototech
+
+> Prototech Blocks
 
 static MyStringId DisplayName_RespawnPodSpace
 
@@ -11771,6 +12671,30 @@ static MyStringId EconomyFaction_Description_Builder4
 
 > Number one producer of vehicles for industrial, military, mining and exploration aplications.
 
+static MyStringId EconomyFaction_Description_Military
+
+> With our weaponry, the battle will be over before it even starts. The best weapons money can buy, directly to your hands.
+
+static MyStringId EconomyFaction_Description_Military0
+
+> When it comes to waging war, we're what you want. Guns, ammo, and Medkits all available for purchase.
+
+static MyStringId EconomyFaction_Description_Military1
+
+> Whether it's tearing apart your enemies or putting together your friends, we've got what you need.
+
+static MyStringId EconomyFaction_Description_Military2
+
+> Our Medkits save lives. Our guns save lives too. As long as they're pointed at someone nasty.
+
+static MyStringId EconomyFaction_Description_Military3
+
+> We promise high-class weapons, affordable ammunition, and our guaranteed discretion on all transactions.
+
+static MyStringId EconomyFaction_Description_Military4
+
+> You can't put a price tag on peace of mind. We have rifles, pistols, ammunition, and all other security needs.
+
 static MyStringId EconomyFaction_Description_Miner
 
 > No. 1 supplier of high grade minerals and gases. Everything to fuel your industrial advancements.
@@ -11794,6 +12718,30 @@ static MyStringId EconomyFaction_Description_Miner3
 static MyStringId EconomyFaction_Description_Miner4
 
 > Our industrial equipment and trained personnel bring you the finest quality ores and gases for the best prices.
+
+static MyStringId EconomyFaction_Description_Pirate
+
+> Guns, ammo, ships, components - we sell everything they wouldn't want you to have.
+
+static MyStringId EconomyFaction_Description_Pirate0
+
+> Guns, ammo, and more for sale. You don't ask where we got them from, we won't ask what you'll do with them.
+
+static MyStringId EconomyFaction_Description_Pirate1
+
+> Our goods are unethical. So are our prices. Come for all your weaponry needs.
+
+static MyStringId EconomyFaction_Description_Pirate2
+
+> Some call us criminals. We call ourselves entrepreneurs. Come browse our selection of fine wares.
+
+static MyStringId EconomyFaction_Description_Pirate3
+
+> Our wares fell off the back of a spaceship, in case any authorities ask. But if a customer is asking, all we'll say is that the price can't be beat.
+
+static MyStringId EconomyFaction_Description_Pirate4
+
+> Everyone has a right to afford security. If you can't afford conventional solutions, or they refuse to sell to you, our shop is always open.
 
 static MyStringId EconomyFaction_Description_Trader
 
@@ -11874,6 +12822,10 @@ static MyStringId EnableCrossplay
 static MyStringId EnableDamageEffects
 
 > Enable damage effects
+
+static MyStringId Encounter_Amount
+
+> Encounter amount
 
 static MyStringId EntityRename
 
@@ -12018,6 +12970,18 @@ static MyStringId EventControllerBlock_Threshold_Title
 static MyStringId EventControllerBlock_Threshold_Tooltip
 
 > Threshold
+
+static MyStringId EventControllerBlock_UnknownBlock
+
+> Unknown block
+
+static MyStringId EventControllerBlock_UnknownBlockTooltip
+
+> Block {0} is referenced but not found yet
+
+static MyStringId EventControllerBlock_WaitingForRefBlocks
+
+> ERROR: There are missing referenced blocks. The event won't work until they are resolved or removed.
 
 static MyStringId EventInfo
 
@@ -12279,13 +13243,21 @@ static MyStringId FollowHome_PositionList_Tooltip
 
 > Available home positions.
 
-static MyStringId FollowHome_SetHome_Title
+static MyStringId FollowHome_SetHomePositionGrid_Title
 
-> Set Current Position
+> Set Grid Position
 
-static MyStringId FollowHome_SetHome_Tooltip
+static MyStringId FollowHome_SetHomePositionGrid_Tooltip
 
-> Creates a GPS at the current location and selects it as the home position.
+> Creates a GPS at the current grid location and sets it as the Home position.
+
+static MyStringId FollowHome_SetHomePositionPlayer_Title
+
+> Set Player Position
+
+static MyStringId FollowHome_SetHomePositionPlayer_Tooltip
+
+> Creates a GPS at your current location and sets it as the Home position.
 
 static MyStringId FollowHome_StatusMessage_Wandering
 
@@ -12382,6 +13354,10 @@ static MyStringId GDPR_Text1
 static MyStringId GDPR_Text2
 
 > By clicking Yes you agree to collect personal data according to GDPR. Read more info in our Privacy policy.
+
+static MyStringId GlobalEncounter_GPS_Name
+
+> Unidentified Signal
 
 static MyStringId Gold
 
@@ -13041,7 +14017,7 @@ static MyStringId Hint22Text
 
 static MyStringId Hint23Text
 
-> Did you know? Your suit's power drains faster when residing in cold or warm temperatures.
+> Did you know? Your suit's power drains faster when residing in cold or hot temperatures.
 
 static MyStringId Hint24Text
 
@@ -14193,7 +15169,7 @@ static MyStringId IngameHelp_RefiningOre_Title
 
 static MyStringId IngameHelp_Rifle_Detail1
 
-> A basic weapon to protect yourself; requires small calibre ammunition.
+> A basic weapon to protect yourself; requires MR-20 Rifle Magazine ammunition.
 
 static MyStringId IngameHelp_Rifle_Detail2
 
@@ -14201,7 +15177,7 @@ static MyStringId IngameHelp_Rifle_Detail2
 
 static MyStringId IngameHelp_Rifle_Title
 
-> Good.bot: Rifle
+> Good.bot: MR-20 Rifle
 
 static MyStringId IngameHelp_Stuck_Detail1
 
@@ -15191,6 +16167,42 @@ static MyStringId NewsControl_Help_Previous
 
 > {CONTROL:GUI:ACCEPT} Select
 
+static MyStringId Newsletter_Caption
+
+> Sign up for the Keen Software House Newsletter
+
+static MyStringId Newsletter_Description
+
+> Stay updated with the latest news, updates, and exclusive content from Keen Software House, and enjoy this special in-game reward as a thank you for joining us!
+
+static MyStringId Newsletter_Disclaimer
+
+> If you would like to know more about how we store your data you can read our [https://www.keenswh.com/gdpr/ Privacy Policy]
+
+static MyStringId Newsletter_Email
+
+> Email address
+
+static MyStringId Newsletter_Help
+
+> {CONTROL:GUI:BUTTON_X} Subscribe {CONTROL:GUI:CANCEL} Back {CONTROL:GUI:BUTTON_Y} Privacy Policy
+
+static MyStringId Newsletter_OfferCheckbox
+
+> You may contact me with news and offers related to your products and services
+
+static MyStringId Newsletter_Privacy
+
+> Privacy
+
+static MyStringId Newsletter_PrivacyCheckbox
+
+> I have read and agree to the Keen Software House privacy policy. I understand I can opt out at any time.
+
+static MyStringId Newsletter_Signup
+
+> Sign up for our newsletter and get the Flush Cockpit for free!
+
 static MyStringId NewVersionAvailable
 
 > New version of Space Engineers is available!
@@ -15450,6 +16462,10 @@ static MyStringId NotificationFuelNo
 static MyStringId NotificationGasBottleRefill
 
 > Gas refilled from bottles.
+
+static MyStringId NotificationGoodbotPressToOpenTerminal
+
+> Press {CONTROL:TERMINAL} to open terminal
 
 static MyStringId NotificationGridIsImmune
 
@@ -17603,6 +18619,10 @@ static MyStringId RadialMenuGroupTitle_ArmorLight
 
 > Light Armor
 
+static MyStringId RadialMenuGroupTitle_Automation
+
+> Automation
+
 static MyStringId RadialMenuGroupTitle_BlueprintActions
 
 > Blueprint Actions
@@ -17614,6 +18634,10 @@ static MyStringId RadialMenuGroupTitle_Build
 static MyStringId RadialMenuGroupTitle_CommsHangars
 
 > Comms & Hangars
+
+static MyStringId RadialMenuGroupTitle_Control
+
+> Control
 
 static MyStringId RadialMenuGroupTitle_Creative
 
@@ -17653,7 +18677,7 @@ static MyStringId RadialMenuGroupTitle_GasLogistics
 
 static MyStringId RadialMenuGroupTitle_Hitech
 
-> Hi-tech
+> High-Tech
 
 static MyStringId RadialMenuGroupTitle_LastUsed
 
@@ -17663,13 +18687,41 @@ static MyStringId RadialMenuGroupTitle_LastUsedVoxels
 
 > Recent Voxels
 
+static MyStringId RadialMenuGroupTitle_Logistics1
+
+> Logistics #1
+
+static MyStringId RadialMenuGroupTitle_Logistics2
+
+> Logistics #2
+
+static MyStringId RadialMenuGroupTitle_Mechanical
+
+> Mechanical
+
 static MyStringId RadialMenuGroupTitle_Menu
 
 > Menu
 
+static MyStringId RadialMenuGroupTitle_Power
+
+> Power
+
+static MyStringId RadialMenuGroupTitle_Production
+
+> Production
+
 static MyStringId RadialMenuGroupTitle_ProductionMedical
 
 > Production & Medical
+
+static MyStringId RadialMenuGroupTitle_Propulsion1
+
+> Movement #1
+
+static MyStringId RadialMenuGroupTitle_Propulsion2
+
+> Movement #2
 
 static MyStringId RadialMenuGroupTitle_QuickActions
 
@@ -17679,9 +18731,29 @@ static MyStringId RadialMenuGroupTitle_ShipEssentials
 
 > Ship Essentials
 
+static MyStringId RadialMenuGroupTitle_Structure1
+
+> Structure #1
+
+static MyStringId RadialMenuGroupTitle_Structure2
+
+> Structure #2
+
+static MyStringId RadialMenuGroupTitle_Structure3
+
+> Structure #3
+
 static MyStringId RadialMenuGroupTitle_Symbols
 
-> Symbols
+> Screens & Symbols
+
+static MyStringId RadialMenuGroupTitle_Utility1
+
+> Utility #1
+
+static MyStringId RadialMenuGroupTitle_Utility2
+
+> Utility #2
 
 static MyStringId RadialMenuGroupTitle_View
 
@@ -17727,6 +18799,10 @@ static MyStringId RadialMenuGroupTitle_VoxelTritonPertam
 
 > Triton and Pertam
 
+static MyStringId RadialMenuGroupTitle_Weapons
+
+> Weapons
+
 static MyStringId RadialMenuGroupTitle_WheelsWeapons
 
 > Wheels & Weapons
@@ -17734,6 +18810,14 @@ static MyStringId RadialMenuGroupTitle_WheelsWeapons
 static MyStringId RadialMenuGroupTitle_Windows
 
 > Windows
+
+static MyStringId RadialMenuGroupTitle_Windows1
+
+> Windows #1
+
+static MyStringId RadialMenuGroupTitle_Windows2
+
+> Windows #2
 
 static MyStringId RadialMenuSectionTitle_Modded
 
@@ -18517,7 +19601,7 @@ static MyStringId ScreenDebugAdminMenu_KeepOriginalOwnershipOnPaste
 
 static MyStringId ScreenDebugAdminMenu_KeepOriginalOwnershipOnPasteTip
 
-> When grid is pasted keep original ownership and authorship.
+> Keep original ownership when a grid is pasted.
 
 static MyStringId ScreenDebugAdminMenu_KickPlayer
 
@@ -20883,6 +21967,22 @@ static MyStringId StoreBuy_Error_Caption_SpawnFailed
 
 > Transaction Failed
 
+static MyStringId StoreBuy_Error_Caption_StoreLimitsGridSize
+
+> Transaction Failed
+
+static MyStringId StoreBuy_Error_Caption_StoreLimitsNotOwnedByFaction
+
+> Transaction Failed
+
+static MyStringId StoreBuy_Error_Caption_StoreLimitsPerBlockType
+
+> Transaction Failed
+
+static MyStringId StoreBuy_Error_Caption_StoreLimitsPlayer
+
+> Transaction Failed
+
 static MyStringId StoreBuy_Error_Caption_StoreNotOwnedByFaction
 
 > Transaction Failed
@@ -20898,6 +21998,22 @@ static MyStringId StoreBuy_Error_Caption_WrongInventory
 static MyStringId StoreBuy_Error_Caption_WrongOfferPricePerUnit
 
 > Transaction Failed
+
+static MyStringId StoreBuy_Error_StoreLimitsGridSize
+
+> Maximum grid size limit reached.
+
+static MyStringId StoreBuy_Error_StoreLimitsNotOwnedByFaction
+
+> Player without faction can not buy.
+
+static MyStringId StoreBuy_Error_StoreLimitsPerBlockType
+
+> Maximum blocks of specific type limit reached.
+
+static MyStringId StoreBuy_Error_StoreLimitsPlayer
+
+> Player block limit reached.
 
 static MyStringId StoreBuy_Error_StoreNotOwnedByFaction
 
@@ -21078,6 +22194,1150 @@ static MyStringId StoreSell_Error_Text_NotEnoughMoney
 static MyStringId StoreSell_Error_Text_WrongAmount
 
 > You are trying to sell more than current amount of the store item.
+
+static MyStringId StoryText_Builder_Factorum1
+
+> Discarded File: 2.12.2067 The first stages of the project have been a massive success. Far beyond what we dared hope for. The thruster and battery are working. Next step is testing the jump drive. I anticipate that taking a while. - Also, let's nip this in the bud. "Prototype Technology" is not the final name. I will come up with something much better. It's not like we need something right away. I hear you all snickering. Saying I'm not creative. I am VERY creative. I'll come up with something much better than Prototype Technology - just you watch.
+
+static MyStringId StoryText_Builder_Factorum2
+
+> INTERCEPTED TRANSMISSION: Dear Representative Colfax, I want to address your frustration with The Cooperative's refusal to ban Prototech. As one of the (many) votes against your proposal, I can offer some insight. It's not that we disagree with the points you raised. You were right to say Prototech can't be trusted. And it is poor policy to rely on the unreliable. However, what is the alternative? To refuse to use technology that The Factorum happily employs? You cannot get the air back in the air-lock, so to speak. This technology is out there. To pretend otherwise, like your proposal in The Cooperative would have us do, is the greater risk. If you want to live by ideals, go join the hippies in Astronauts Without Borders. We have a government to run.
+
+static MyStringId StoryText_BuilderStories1
+
+> If I could work with ships all day - and never have to talk with another human being - I think I would finally be happy.
+
+static MyStringId StoryText_BuilderStories10
+
+> I've mastered land. I've mastered the air. I've mastered space itself. Now, if only I could find some water…
+
+static MyStringId StoryText_BuilderStories11
+
+> My grandfather insisted he was a better shipbuilder than me - since when he was my age he didn't have access to Grids. I think he's just jealous.
+
+static MyStringId StoryText_BuilderStories12
+
+> I know The Factorum's the new kid on the block, but I'm hoping to be recognized by R.O.S. Forget Prototech. R.O.S. is loaded.
+
+static MyStringId StoryText_BuilderStories13
+
+> I don't need that Proton-Techno whatever. My ships the best. And I don't care what sort of fancy tech says otherwise.
+
+static MyStringId StoryText_BuilderStories14
+
+> I threw out his first ship. Boo-hoo. I honestly thought it was a pile of rubbish.
+
+static MyStringId StoryText_BuilderStories15
+
+> I'm sick of everything I build needing to have a purpose. Can't a spaceship just exist anymore? Just for the sake of being cool?
+
+static MyStringId StoryText_BuilderStories2
+
+> Reminder: Instead of slow, say the ship is "intended for precise movements." Instead of power-hungry, say it's "built like a workhorse."
+
+static MyStringId StoryText_BuilderStories3
+
+> Some might say anyone can build a ship - and with modular tech, they're right. But man, have I seen some ugly ships in my time.
+
+static MyStringId StoryText_BuilderStories4
+
+> I only work inside, helmet off. That acrid smell of welding - that's what it's all about. I won't have it be filtered out.
+
+static MyStringId StoryText_BuilderStories5
+
+> Boss got mad at a proposed design. He said it was little more than a box with thrusters on it. It can fly, can't it?
+
+static MyStringId StoryText_BuilderStories6
+
+> I swear, no one appreciates aesthetics anymore. Each time someone brings back a heap of metal that used to be one of my creations, I die a little.
+
+static MyStringId StoryText_BuilderStories7
+
+> Forget drills, drives, weapons - forget all of it. What matters to me - and should matter to you - is how fast does your baby soar?
+
+static MyStringId StoryText_BuilderStories8
+
+> The idea that there's machines out there now that make my work obsolete... It's affecting me. I hope this Factorum leaves as quickly as they arrived.
+
+static MyStringId StoryText_BuilderStories9
+
+> I see this as my try out. Build a nice enough ship, maybe that new group will recruit me. I'd love some Prototech.
+
+static MyStringId StoryText_DerelictStories1
+
+> There's no point to the evacuation call. It will be over before they have time to react. Let their last moments be peaceful.
+
+static MyStringId StoryText_DerelictStories10
+
+> I told the pirates where they can find us. Here's where we make our stand.
+
+static MyStringId StoryText_DerelictStories11
+
+> He's not coming back, is he? He said he'd come back for us.
+
+static MyStringId StoryText_DerelictStories12
+
+> Let the ship crash. The people are okay - and they're the ones that matter.
+
+static MyStringId StoryText_DerelictStories13
+
+> I can't die not knowing what destroyed the ship. Well... I can. And I'm going to. But where did I go wrong?
+
+static MyStringId StoryText_DerelictStories14
+
+> My sister was having her first kid. I was supposed to meet him. I'm not supposed to die here.
+
+static MyStringId StoryText_DerelictStories15
+
+> I've been in stickier situations than this. Just trust in the plan - and we'll all get out of this alive.
+
+static MyStringId StoryText_DerelictStories2
+
+> Put it down in the log - they're looking for a fight. Let's show them why that was a bad idea.
+
+static MyStringId StoryText_DerelictStories3
+
+> I told you having a former pirate on the crew was a terrible idea. You need to tell them we are NOT pirate affiliated.
+
+static MyStringId StoryText_DerelictStories4
+
+> I guess it's fitting. Live by the salvage, die by the salvage. Whoever is reading this - congratulations on the payday.
+
+static MyStringId StoryText_DerelictStories5
+
+> I've gotten out of stickier situations than this. Get the crew together, I'm ready to impress them.
+
+static MyStringId StoryText_DerelictStories6
+
+> Just gave up the last way out of here. At least the crew will survive.
+
+static MyStringId StoryText_DerelictStories7
+
+> I grew up on Earth. Dying out here... there's worse ways to go.
+
+static MyStringId StoryText_DerelictStories8
+
+> If you found these remains, thank you. Thank you for finding me. And remembering me, even for this brief moment.
+
+static MyStringId StoryText_DerelictStories9
+
+> I gave him the information two days ago. He should be back by now. He wouldn't have run off. I just need to wait.
+
+static MyStringId StoryText_Military_Factorum1
+
+> Discarded File: 1.2.2054 Abstract: Whereas The Second Space Race has witnessed a collapse of our existing social contract; Whereas The democratization of technology has allowed those who should not have access to the cosmos, access; Whereas We have routinely seen the best interest of humanity - namely their own protection - sidelined so that upstart profiteers can benefit; Whereas A return to the status quo is not only prudent, it is necessary; Statement: To the members of this committee, it is not a question of if we have the means to restore order. We do. It is a question of if we have the stomach for it. I propose a regular forum to discuss this matter - as well as the construction of a factory where we can begin work on our prototype technology. All in favor? Y: 14 All opposed? N: 3 The motion passes.
+
+static MyStringId StoryText_Military_Factorum2
+
+> Discarded File: 21.5.2074 AAR for the incident on May 19th, 2074. The Factorum was approached by myself (Hoskel) and three other representatives of the Sol Cooperative. As leader of the group, I presented myself and expressed interest in learning more about them. As the conversation continued, they grew noticeably more hostile. After a few evasive answers, they ceased to respond to my questions. After several more inquiries, I finally got a response. They threatened not only us personally, but the continued existence of the Sol Cooperative. This Factorum mentioned some unknown asset (Prototech), fired upon us (sending Sandoval to the infirmary), and then disappeared. We can safely assume that the GOI jumped away - but the distance they would have needed to travel to not be detected far exceeds what should be possible. Before preparations even begin, we need to know what these people are capable of. We may be well and truly out of our depth.
+
+static MyStringId StoryText_Military_Factorum3
+
+> INTERCEPTED MESSAGE: Sol Cooperative moves slowly. That is not a problem, that is by design. When we change gradually, that brings stability. But we've got a problem on our hands. Let's say, hypothetically, these "Prototech" blocks turn out to be real. This "Factorum" is not only real, but can somehow produce supertech beyond what we can imagine. Well, we have members of our assembly who are already outspoken critics of Prototech, believing it to be R.O.S. work in disguise. And even if we didn't, we have lengthy procedures that will slow any attempt to improve our arsenals. And even if we didn't, we still have no consistent way of recovering Prototech, meaning planning future upgrades is nearly impossible. So we'll continue under the assumption this threat is a hoax. Otherwise? By the time we adapt, it will be too late for the whole cooperative.
+
+static MyStringId StoryText_Military_Factorum4
+
+> INTERCEPTED MESSAGE: R.O.S. made a huge mistake. I received one of their messages the other day. Seems they've had a massive leak. What is clear is they don't know what's real or not about The Factorum. They're as in the dark as we are. My assessment? This is an opportunity. First we track The Factorum down. Show them we're useful. Then, we get as much Prototech as we can. And then, we avenge. Independent Terran Workers will not be forgotten.
+
+static MyStringId StoryText_Military_Factorum5
+
+> INTERCEPTED MESSAGE: "Experts" claim Prototech is too revolutionary. They blame "The Factorum". They claim R.O.S. is a victim. Of course that's what they're saying. WHO PAYS THE EXPERTS? You think this is bad? They've done worse. Sunset Valley. Triton. I.T.W. I have once again submitted my evidence to the Sol Cooperative and NOTHING has been done. How deep does it go? If this Factorum is real - and not just an R.O.S. front - we should be grateful. They're here to liberate us. The best thing we could do, the best thing for HUMANITY, would be to willingly submit. They'll need all the help they can get fighting the R.O.S. demon. Remember our true enemy.
+
+static MyStringId StoryText_MilitaryStories1
+
+> I sometimes think about who buys our weapons. How many people they've killed. But most of the time, I just think about the money they've spent.
+
+static MyStringId StoryText_MilitaryStories10
+
+> Trust me, I love peace more than anyone else. And with my guns, you can bring peace just about anywhere.
+
+static MyStringId StoryText_MilitaryStories11
+
+> I don't know who this new group thinks they are, but this is our home. Whatever isn't bought, I'm using myself to bring them down.
+
+static MyStringId StoryText_MilitaryStories12
+
+> I started selling weapons in a world I understand. With this Factorum, I'm lost. And potentially, in serious danger.
+
+static MyStringId StoryText_MilitaryStories13
+
+> See, this Factorum group has their goals all misaligned. If I was them, my first goal would be building a rifle with their supertech.
+
+static MyStringId StoryText_MilitaryStories14
+
+> I always wanted a conflict - thought I'd be rich. But now that it's here, I can't help but feel like a monster. This has to be stopped.
+
+static MyStringId StoryText_MilitaryStories15
+
+> I told The Collective - they needed to update their arsenal. Now that The Factorum is here I've got orders coming in, but it's just too late.
+
+static MyStringId StoryText_MilitaryStories2
+
+> We're not what we used to be. Weapon sellers used to be the richest people alive. Now? We're just part of the pack.
+
+static MyStringId StoryText_MilitaryStories3
+
+> Space is dangerous. I sell security. Can't think of something nobler than that.
+
+static MyStringId StoryText_MilitaryStories4
+
+> Did you hear about those spiders? There's freaking monster spider aliens out there. I can't prove it, but trust me, you'll want a gun.
+
+static MyStringId StoryText_MilitaryStories5
+
+> Why do I sell weapons? My cousin got killed by pirates. He was just a miner. I'm making sure it doesn't happen again.
+
+static MyStringId StoryText_MilitaryStories6
+
+> With the weapons I'm selling, I could start my own colony out here. But I don't want a colony. I'm happy here.
+
+static MyStringId StoryText_MilitaryStories7
+
+> One of my team ran off with a bunch of weapons to start a raider group. Since then, sales have been at an all time high. That isn't right.
+
+static MyStringId StoryText_MilitaryStories8
+
+> With what we're selling, I'm hoping to attract the new Factorum group. Maybe they'll buy us out?
+
+static MyStringId StoryText_MilitaryStories9
+
+> On the one hand, people are scared of The Factorum and need weapons. On the other hand, everyone wants Prototech.
+
+static MyStringId StoryText_MinerStories1
+
+> Been so bored lately that I've been recording my drill when I'm working. It might make a nice backing track for a song.
+
+static MyStringId StoryText_MinerStories10
+
+> Saw my buddy get caught in a detonation yesterday. I think I need a new career path.
+
+static MyStringId StoryText_MinerStories11
+
+> Asked the boss if he could hook us up with some Prototech. He said no one knows where the stuff comes from. Yeah right. Bet he just doesn't want to pony it up.
+
+static MyStringId StoryText_MinerStories12
+
+> My favorite ore? Iron. It's practically as common as stone. It's always there when you need it.
+
+static MyStringId StoryText_MinerStories13
+
+> I've always had a soft spot for mining Nickel. Maybe people make Medical Components with it. Don't know if it's likely, but it's what I tell myself.
+
+static MyStringId StoryText_MinerStories14
+
+> Silicon might not be the most common ore. Nor the most expensive. But it powers computers. And they keep everything going.
+
+static MyStringId StoryText_MinerStories15
+
+> Cobalt mining is where it's at. I don't even care what it sells for. It's pretty to look at.
+
+static MyStringId StoryText_MinerStories2
+
+> I was thinking about why I love my job. It's because every day, when you look at an asteroid, you can see, the progress that you've made.
+
+static MyStringId StoryText_MinerStories3
+
+> Family thinks my cousin, the builder, is the impressive one. Hardly. Without me, where would he be?
+
+static MyStringId StoryText_MinerStories4
+
+> One second you feel completely alone in space. Then, you feel trapped inside a cave. It gets to you.
+
+static MyStringId StoryText_MinerStories5
+
+> People try so hard to make money. But it's easy. The rocks are just sitting there. Take them and sell them. Works for me.
+
+static MyStringId StoryText_MinerStories6
+
+> If I find a new mineral, I'll be loaded. See the money isn't in the stuff itself - but to sell the naming rights for the new material. I'd be rich.
+
+static MyStringId StoryText_MinerStories7
+
+> That Prototech stuff I've heard about - it's gotta be made of something out here. I just need to keep looking.
+
+static MyStringId StoryText_MinerStories8
+
+> Corporate miners make more - but they just do what they're told. I have my freedom.
+
+static MyStringId StoryText_MinerStories9
+
+> It's all a scam, isn't it? I mine the rock, someone turns it into a drill, then someone sells me the drill, just so I can mine more rock.
+
+static MyStringId StoryText_Mining_Factorum1
+
+> INTERCEPTED MESSAGE: On Tuesday Morning, at 07:12 Universal Circadian Time (UCT), we received a distress call from a nearby asteroid - part of the cluster colloquially referred to as "The Pebbles". As I was unable to spot anything from the deck, I ordered a ground crew to approach via jetpack. The crew, upon reaching an unnamed asteroid, reported visuals on two "Prototech Frames" as well as a fully operational "Prototech Battery" and "Prototech Gyroscope". Further investigation revealed no leads to pursue. There were no signs of shipwreck, no hint to who relayed the distress call, and perhaps most distressingly, no presence of The Factorum at all. This, unfortunately, only raises more questions.
+
+static MyStringId StoryText_Mining_Factorum2
+
+> INTERCEPTED MESSAGE: I've been wondering about the names. "Prototech." "Factorum." What do you think is going on here? Could Prototech be an acronym? I like to think there's some sort of Dr. Prototech out there - maybe the evil leader of The Factorum? Maybe they named the technology after themself? This is worth investigating. I'm getting giddy thinking about it. --- It is quite clearly "Prototype Technology." Please do not waste my time with another message like this.
+
+static MyStringId StoryText_Pirate_Factorum1
+
+> My task was to approach the target and secure resources for Project Prototech (name pending). I tried several approaches. I tried trading, threatening, even begging. Begging, I think, he thought was the funniest. But then it occurred to me. He had the money, the power, the influence, the status, the capital, the technology, the manpower, the momentum, and the popular support. But I was a faster draw to my gun. And I walked away quite happy. Listen people, if we want our organization to prosper, we need to stop playing by their rules. We can have it all, but only if we embrace what our organization can do. I say we ramp up the activity.
+
+static MyStringId StoryText_Pirate_Factorum2
+
+> NOTICE TO CREW: I love you all, but you don't realize what we've got here. I've given it a few days, chatted with you, hoped you'd realize. Most of you get that Prototech is a game changer. But to you, that means stepping up our amount of raids. Outrunning any lawmen or mercenaries we cross. Think. Bigger. Sol Cooperative can't keep up. And this "Factorum" clearly has other priorities. You're thinking of loot. I'm thinking of Space Stations. Moons. Planets. Prototech is the kind of stuff kingdoms are made from. The kind of stuff that changes maps.
+
+static MyStringId StoryText_Pirate_Factorum3
+
+> He is Cosmic Lawlessness. A New God. He is King. Leaving A New Gift. PROTOTECH. No rhyme. All reason. Monolith. An altar to worship on. The King of Cosmic Law. A New Gift. The Cosmic King of Lawlessness. A New God.
+
+static MyStringId StoryText_Pirate_Factorum4
+
+> Message to the Crew: Much as it pains me at times, this ship is a democracy. Well, we've got something to democratize about. I've heard some of you talking about selling the Prototech scraps from that damaged ship. Don't be morons. What kind of pirates would we be if our prey could outrun us? We adapt, or we die.If we don't craft thrusters of our own, we'll be screwed. Think long term. Selling profits us once. Crafting profits us forever. Now, I'm a fair captain, so I'm going to leave it up to a poll. --- Votes for crafting Prototech Thrusters: 1 Votes for selling Prototech Components: 23 --- Addendum: I quit.
+
+static MyStringId StoryText_PirateStories1
+
+> Raiding isn't all I hoped it would be. Spacesuits are one thing - I prefer shooting flesh.
+
+static MyStringId StoryText_PirateStories10
+
+> The fake IDs should be here in a week. Then, we'll have the money and no trail to what we've done. Pleasure working with you all.
+
+static MyStringId StoryText_PirateStories11
+
+> Just ran into a ship we'd already hit earlier that month. Crew and I couldn't stop laughing. What are the odds? Anyway, put the poor sap out of his misery.
+
+static MyStringId StoryText_PirateStories12
+
+> I hate that new group. The Factory guys. It's bad news. People are carrying more weapons than ever. I was hoping they'd all be distracted. Easier targets.
+
+static MyStringId StoryText_PirateStories13
+
+> Idea: What if we pretend to be that Factorum group? Maybe we can get people to pay us just through reputation.
+
+static MyStringId StoryText_PirateStories14
+
+> There's a new way we're dividing the pot. Crew gets all the credits we find. In exchange, I get any Prototech.
+
+static MyStringId StoryText_PirateStories15
+
+> Let's make something clear - there's easier ways to make money. I'm a raider for the sheer love of the sport.
+
+static MyStringId StoryText_PirateStories2
+
+> I picked up my first gun to fight off raiders. Now look at me. Funny how that happens.
+
+static MyStringId StoryText_PirateStories3
+
+> It's a fine line we walk. Enter space with too many people and we're dead. Too few, there's no one to raid.
+
+static MyStringId StoryText_PirateStories4
+
+> How did I become the leader? Easy. I killed the last one.
+
+static MyStringId StoryText_PirateStories5
+
+> I tried mining. Was no good. I tried building. Back gave out. I tried flying. Destroyed the ship. This is all I got left.
+
+static MyStringId StoryText_PirateStories6
+
+> This is our home. We won't let The Factorum touch it. But to fight them, we're going to need to raid for resources.
+
+static MyStringId StoryText_PirateStories7
+
+> Other raiders come up with excuses. They had no other option, or they started with good intentions. I'm honest - I just like the money.
+
+static MyStringId StoryText_PirateStories8
+
+> I'll hear no more complaints from the crew that we're siphoning some money back to the Cooperative. Why do you think they turn a blind eye?
+
+static MyStringId StoryText_PirateStories9
+
+> There will be no more attempts to raid The Factorum. We can't afford another loss like that.
+
+static MyStringId StoryText_PrototechComponents1
+
+> It's shiny and it nearly cost him his life. No idea why he believed me that this wasn't worth anything. But hey, I'm not complaining.
+
+static MyStringId StoryText_PrototechComponents10
+
+> Nicked this off a pirate. Took it to four different blokes. No one knows what it is. Isn't that neat?
+
+static MyStringId StoryText_PrototechComponents11
+
+> Looking for an evaluation. I know it's good, but how good? Is this nice vacation money? Or is this retirement money?
+
+static MyStringId StoryText_PrototechComponents12
+
+> Guy who I found this on claimed it meant the end of days. Sure, pal. Sure.
+
+static MyStringId StoryText_PrototechComponents13
+
+> I have NO IDEA what you're doing with the kids, but our son had THIS in his backpack. CALL ME.
+
+static MyStringId StoryText_PrototechComponents14
+
+> Was this worth killing them over? Maybe. Looks like it. Sometimes, that's all you have to go on.
+
+static MyStringId StoryText_PrototechComponents15
+
+> I saw how much you're willing to pay for this. So, deal's off. If it's worth that much, I want to know why.
+
+static MyStringId StoryText_PrototechComponents16
+
+> Figure out where this came from. It's valuable, but knowing how it's made - that's the real prize.
+
+static MyStringId StoryText_PrototechComponents17
+
+> Today, it's revolutionary. Tomorrow, it's everywhere. Trust me - wait a few years before you pay for one of these.
+
+static MyStringId StoryText_PrototechComponents18
+
+> Guy offered me the reward we agreed upon - or this thing. I chose this thing. Am I an idiot? Tell me I'm not an idiot - please.
+
+static MyStringId StoryText_PrototechComponents19
+
+> If you have the spray paint, we're set. Just use this as a reference. We're gonna be rich.
+
+static MyStringId StoryText_PrototechComponents2
+
+> What was I thinking? I'm not smart enough to figure out what this thing even does. I should find someone else to pawn it to when I can.
+
+static MyStringId StoryText_PrototechComponents20
+
+> I hid. I was the only survivor. The entire rest of the crew was slaughtered. As I was hiding, I found this. Take it, please. I don't want anything that belongs to them.
+
+static MyStringId StoryText_PrototechComponents21
+
+> Have this sent to my contact in the Cooperative. It would be useful to have her in our debt.
+
+static MyStringId StoryText_PrototechComponents22
+
+> Hey professor - this is to borrow, not to keep. I need to know what this thing I found is. Borrow. Not keep.
+
+static MyStringId StoryText_PrototechComponents23
+
+> Hey - sounds like you're in hot water from your description. Corpses, crashed ships… someone might come looking. I'll take it off your hands.
+
+static MyStringId StoryText_PrototechComponents24
+
+> It cost me everything I had - but it's mine. Now, I just need someone to tell me what it is.
+
+static MyStringId StoryText_PrototechComponents25
+
+> Guy gave me this. Told me the people who built it killed his partner. Asked me to track them down. Not sure where to start.
+
+static MyStringId StoryText_PrototechComponents26
+
+> The money I'd get from this is good - but you matter more. This can be yours if you forgive me.
+
+static MyStringId StoryText_PrototechComponents27
+
+> Worked up here for ten years, barely made ends meet. Found one shipwreck, and with these things I've doubled my net worth. Figures.
+
+static MyStringId StoryText_PrototechComponents28
+
+> Here's the third one that the Collective's found in my jurisdiction. I'm less concerned with what they are, more concerned with where they're coming from.
+
+static MyStringId StoryText_PrototechComponents29
+
+> Here's the thing I found. Tell the client we can make these. And I don't care if we can't. We're screwed either way.
+
+static MyStringId StoryText_PrototechComponents3
+
+> I cannot believe it was today. I have nothing to give her. Maybe this? It's shiny enough.
+
+static MyStringId StoryText_PrototechComponents30
+
+> You're an exceptional individual. Truly. Here is just a taste of what we have to offer. I strongly urge you to reconsider joining.
+
+static MyStringId StoryText_PrototechComponents31
+
+> I understand the boon this would have for your ship. But consider future generations! This belongs in a museum!
+
+static MyStringId StoryText_PrototechComponents32
+
+> Get rid of it! Get rid of it right now! How do you know THEY aren't tracking it? They could be coming to reclaim it right now!
+
+static MyStringId StoryText_PrototechComponents33
+
+> Yeah, the heist was a success. But four of my crew died at the hands of The Factorum to get you these. Hope it was worth it.
+
+static MyStringId StoryText_PrototechComponents34
+
+> I don't care how many you use - we need to know what it's made of. When we can mass produce them, the loss will be worth it.
+
+static MyStringId StoryText_PrototechComponents35
+
+> Hey, you can have this "Prototech" - I've seen how people are acting about it. I want nothing to do with it.
+
+static MyStringId StoryText_PrototechComponents4
+
+> Found this at work. Couldn't junk it, but couldn't tell you why. Just pretty, I guess. Call it a perk of the job.
+
+static MyStringId StoryText_PrototechComponents5
+
+> I'm sending this to you to be deconstructed. Study it until we can make it ourselves. No excuses.
+
+static MyStringId StoryText_PrototechComponents6
+
+> I fought a saberoid last week. That was more interesting. But you can't put it in a museum. Sending you this sample.
+
+static MyStringId StoryText_PrototechComponents7
+
+> Please, get rid of it. Get rid of all of it. Things were fine before.This new group is not needed, nor are they wanted.
+
+static MyStringId StoryText_PrototechComponents8
+
+> I thought that group was fake. But this is from them, right? They're real? The guys? I am FREAKING out right now.
+
+static MyStringId StoryText_PrototechComponents9
+
+> Get this to the Cooperative, ASAP. It's proof. Proof of what I've been warning them about. They're here.
+
+static MyStringId StoryText_Trade_Factorum1
+
+> Discarded File: 9.12.2032 The money isn't there anymore. I know I should be happy for what it means for humanity as a whole, but we're a family business. Now that anyone with a little bit of knowledge can put together a rocketship using scrap metal, what good is an installation service? It's okay, we'll adapt. But not everyone can. Some businesses are just too large. I got invited to a meeting with a bunch of "aggrieved businessmen", talking about a way we can oppose modularity. I declined. I see which way the wind is heading. I'll find something new. There's people out there who are angry. And angry people do things that are stupid. Especially when the angry people are the ones with the power to do something about it.
+
+static MyStringId StoryText_Trade_Factorum2
+
+> Discarded File: 5.20.2074 There is a time table. I understand small scale raiding has been employed for the past four years, but this encounter with The Cooperative was unacceptable and sloppy. Not only did our agents fire upon the Sol Cooperative years before we begin to plan our assault in earnest, they were goaded into mentioning Prototech BY NAME. Prototech is not our greatest weapon. Secrecy is. The offending parties are no longer a concern. I have personally ensured they will not be able to jeopardize our secrets again. And I will take the moment to remind all of you to act as befits your station. Your patience will be rewarded properly. So will your impatience.
+
+static MyStringId StoryText_Trade_Factorum3
+
+> Discarded File: 9.12.2071 Karasi, I heard you were talking to IT yesterday about your messages not getting through to me. They got through just fine. I just didn't think there was a point in responding. Candidly, I hoped that you would let it go. Since that doesn't seem to be happening, I'll take a moment to respond. No, I am not concerned. And you shouldn't be either. As a threat analyst, frankly, I'm embarrassed for you. War against modularity? Right that must be wronged? Secret headquarters in deep space? They call themselves THE FACTORUM for clangsake. These people are lunatics. And any use of our resources spent taking them seriously is a waste of time. I expect better from you.
+
+static MyStringId StoryText_Trade_Factorum4
+
+> INTERCEPTED MESSAGE: You can't make an omelet without breaking a few eggs. And sometimes it is hundreds of eggs. Thousands. In every direction, as far as all can see. Look, I was given a hard job. I was tasked with seeing if I couldn't access recovered Factorum archives. And wouldn't you know it, I succeeded. We've got tons of messages going back decades. Hopefully enough to figure these people out. But... Messages and recordings from our servers - even personal notes - have been sending themselves to seemingly random addresses. Some are even speculating the Factorum server was a honeypot programmed to perform such a task. I apologize for any inconvenience this may have caused you, both professionally and personally. We are working to resolve the issue.
+
+static MyStringId StoryText_Trade_Factorum5
+
+> INTERCEPTED MESSAGE: Corporate has lost its mind. They want all of this by next quarter. Before you say anything - I know. I tried to explain that no one knows how Prototech works besides the Factorum and I was told we need to "apply" ourselves. Here are the products they want developed. Apparently, this was after a three week (!!!) brainstorming retreat. - Prototech Rifles - Prototech AI (What is that?) - Super Prototech (?) - Prototech 2(Are these not weapons?) - Next-Gen Prototech (???????) - Prototech Neuroblasters (?????????????????) I need you to go to the head office to talk to them. If I go, I might punch someone.
+
+static MyStringId StoryText_TraderStories1
+
+> Could we increase our profit margins by sellings guns? Yes. But I won't have something I sold taking a life.
+
+static MyStringId StoryText_TraderStories10
+
+> I wish I could be out there mining - but ever since my bum leg, it isn't an option. At least this keeps the credits coming.
+
+static MyStringId StoryText_TraderStories11
+
+> Any luck reaching out to that Factorum? Everyone needs to buy stuff eventually, right?
+
+static MyStringId StoryText_TraderStories12
+
+> There's no such thing as a price that's "too high". I want Prototech. And you're going to get it for me.
+
+static MyStringId StoryText_TraderStories13
+
+> He told me if I don't make my sales quota, I'll be fired. But no one comes to this sector anymore! I can't work my magic if no one shows up.
+
+static MyStringId StoryText_TraderStories14
+
+> I heard some rumors about an expedition into space. Pushing the frontier. I bet there's money to be made.
+
+static MyStringId StoryText_TraderStories15
+
+> Independent Terran Workers is trying to get out of what they owe me. They said to take it up with R.O.S. Unbelievable.
+
+static MyStringId StoryText_TraderStories2
+
+> You buy low, you sell high. You buy where there's plenty, you sell where there isn't. It's not rocket science. Leave that for the engineers.
+
+static MyStringId StoryText_TraderStories3
+
+> Sell at a loss. We can survive it. Our competition can't. Once they're gone, we make it up on the back-end.
+
+static MyStringId StoryText_TraderStories4
+
+> Had a guy open his helmet because he said he couldn't hear me. We were in space. Now he's trying to sue. I'm going to need a Space Lawyer.
+
+static MyStringId StoryText_TraderStories5
+
+> There was a customer who returned an oxygen tank. They said it worked fine then “suddenly stopped.” It was empty. So help me god.
+
+static MyStringId StoryText_TraderStories6
+
+> Some days I look in the great void of space and think if I wasted it all buying and selling. But, well, the cash helps the feeling go away.
+
+static MyStringId StoryText_TraderStories7
+
+> Credits or spacebucks. Call them ClangKoins for all I care. Just spend them here.
+
+static MyStringId StoryText_TraderStories8
+
+> We might not have the cheapest prices. Or the best goods. Or the best security. But you're already here, aren't you? So buy something.
+
+static MyStringId StoryText_TraderStories9
+
+> My boss gave me this journal. Said I'd be a better employee if I start "reflecting on my business sense." I need to get out of here.
+
+static MyStringId StoryTitle_Builder_Factorum1
+
+> Project Prototype Technology
+
+static MyStringId StoryTitle_Builder_Factorum2
+
+> Sol Cooperative Correspondence
+
+static MyStringId StoryTitle_BuilderStories1
+
+> Inner Peace
+
+static MyStringId StoryTitle_BuilderStories10
+
+> Terrain
+
+static MyStringId StoryTitle_BuilderStories11
+
+> Ease
+
+static MyStringId StoryTitle_BuilderStories12
+
+> Payday
+
+static MyStringId StoryTitle_BuilderStories13
+
+> Ol' Reliable
+
+static MyStringId StoryTitle_BuilderStories14
+
+> Disposal
+
+static MyStringId StoryTitle_BuilderStories15
+
+> Useful
+
+static MyStringId StoryTitle_BuilderStories2
+
+> Salesmanship
+
+static MyStringId StoryTitle_BuilderStories3
+
+> Craftsmanship
+
+static MyStringId StoryTitle_BuilderStories4
+
+> Suit
+
+static MyStringId StoryTitle_BuilderStories5
+
+> Cutting Corners
+
+static MyStringId StoryTitle_BuilderStories6
+
+> Artistry
+
+static MyStringId StoryTitle_BuilderStories7
+
+> Thrusters
+
+static MyStringId StoryTitle_BuilderStories8
+
+> Outcompeted
+
+static MyStringId StoryTitle_BuilderStories9
+
+> Audition
+
+static MyStringId StoryTitle_DerelictStories1
+
+> Distress
+
+static MyStringId StoryTitle_DerelictStories10
+
+> Showdown
+
+static MyStringId StoryTitle_DerelictStories11
+
+> Return
+
+static MyStringId StoryTitle_DerelictStories12
+
+> Destruction
+
+static MyStringId StoryTitle_DerelictStories13
+
+> Unknown
+
+static MyStringId StoryTitle_DerelictStories14
+
+> Life
+
+static MyStringId StoryTitle_DerelictStories15
+
+> Belief
+
+static MyStringId StoryTitle_DerelictStories2
+
+> Fight
+
+static MyStringId StoryTitle_DerelictStories3
+
+> Pirate
+
+static MyStringId StoryTitle_DerelictStories4
+
+> Salvage
+
+static MyStringId StoryTitle_DerelictStories5
+
+> Maneuver
+
+static MyStringId StoryTitle_DerelictStories6
+
+> Evacuation
+
+static MyStringId StoryTitle_DerelictStories7
+
+> Beyond
+
+static MyStringId StoryTitle_DerelictStories8
+
+> Memory
+
+static MyStringId StoryTitle_DerelictStories9
+
+> Backstab
+
+static MyStringId StoryTitle_Military_Factorum1
+
+> Call to Action
+
+static MyStringId StoryTitle_Military_Factorum2
+
+> After Action Report
+
+static MyStringId StoryTitle_Military_Factorum3
+
+> Logistics Report
+
+static MyStringId StoryTitle_Military_Factorum4
+
+> They're Weak
+
+static MyStringId StoryTitle_Military_Factorum5
+
+> A Call to Action
+
+static MyStringId StoryTitle_MilitaryStories1
+
+> Merchandise
+
+static MyStringId StoryTitle_MilitaryStories10
+
+> Pacifism
+
+static MyStringId StoryTitle_MilitaryStories11
+
+> Hostility
+
+static MyStringId StoryTitle_MilitaryStories12
+
+> Dangerous
+
+static MyStringId StoryTitle_MilitaryStories13
+
+> Priorities
+
+static MyStringId StoryTitle_MilitaryStories14
+
+> Cost
+
+static MyStringId StoryTitle_MilitaryStories15
+
+> Security
+
+static MyStringId StoryTitle_MilitaryStories2
+
+> Halcyon
+
+static MyStringId StoryTitle_MilitaryStories3
+
+> Security
+
+static MyStringId StoryTitle_MilitaryStories4
+
+> Aliens
+
+static MyStringId StoryTitle_MilitaryStories5
+
+> Raiders
+
+static MyStringId StoryTitle_MilitaryStories6
+
+> Ambition
+
+static MyStringId StoryTitle_MilitaryStories7
+
+> Regret
+
+static MyStringId StoryTitle_MilitaryStories8
+
+> Merge
+
+static MyStringId StoryTitle_MilitaryStories9
+
+> Mixed-Blessing
+
+static MyStringId StoryTitle_MinerStories1
+
+> Remix
+
+static MyStringId StoryTitle_MinerStories10
+
+> Accident
+
+static MyStringId StoryTitle_MinerStories11
+
+> Company Expenditure
+
+static MyStringId StoryTitle_MinerStories12
+
+> Old Reliable
+
+static MyStringId StoryTitle_MinerStories13
+
+> Healing
+
+static MyStringId StoryTitle_MinerStories14
+
+> Computers
+
+static MyStringId StoryTitle_MinerStories15
+
+> Rich Blue
+
+static MyStringId StoryTitle_MinerStories2
+
+> Pride
+
+static MyStringId StoryTitle_MinerStories3
+
+> Building Blocks
+
+static MyStringId StoryTitle_MinerStories4
+
+> Enclosed
+
+static MyStringId StoryTitle_MinerStories5
+
+> Wealth
+
+static MyStringId StoryTitle_MinerStories6
+
+> Discovery
+
+static MyStringId StoryTitle_MinerStories7
+
+> Ambition
+
+static MyStringId StoryTitle_MinerStories8
+
+> Freelance
+
+static MyStringId StoryTitle_MinerStories9
+
+> Cycles
+
+static MyStringId StoryTitle_Mining_Factorum1
+
+> Incident Report
+
+static MyStringId StoryTitle_Mining_Factorum2
+
+> Prototech: What's in a Name?
+
+static MyStringId StoryTitle_Pirate_Factorum1
+
+> He Had The Money
+
+static MyStringId StoryTitle_Pirate_Factorum2
+
+> Think Bigger
+
+static MyStringId StoryTitle_Pirate_Factorum3
+
+> Insane Ramblings
+
+static MyStringId StoryTitle_Pirate_Factorum4
+
+> Message to the Crew
+
+static MyStringId StoryTitle_PirateStories1
+
+> Personal
+
+static MyStringId StoryTitle_PirateStories10
+
+> Identity
+
+static MyStringId StoryTitle_PirateStories11
+
+> Coincidence
+
+static MyStringId StoryTitle_PirateStories12
+
+> Opportunity
+
+static MyStringId StoryTitle_PirateStories13
+
+> Posing
+
+static MyStringId StoryTitle_PirateStories14
+
+> Spoils
+
+static MyStringId StoryTitle_PirateStories15
+
+> Barbarian
+
+static MyStringId StoryTitle_PirateStories2
+
+> Intentions
+
+static MyStringId StoryTitle_PirateStories3
+
+> Frontier
+
+static MyStringId StoryTitle_PirateStories4
+
+> Meritocracy
+
+static MyStringId StoryTitle_PirateStories5
+
+> Desperate
+
+static MyStringId StoryTitle_PirateStories6
+
+> Defense
+
+static MyStringId StoryTitle_PirateStories7
+
+> Justification
+
+static MyStringId StoryTitle_PirateStories8
+
+> Allocation
+
+static MyStringId StoryTitle_PirateStories9
+
+> Avoid
+
+static MyStringId StoryTitle_PrototechComponents1
+
+> Score
+
+static MyStringId StoryTitle_PrototechComponents10
+
+> Neat
+
+static MyStringId StoryTitle_PrototechComponents11
+
+> Appraised
+
+static MyStringId StoryTitle_PrototechComponents12
+
+> Reckoning
+
+static MyStringId StoryTitle_PrototechComponents13
+
+> Explanation
+
+static MyStringId StoryTitle_PrototechComponents14
+
+> Value
+
+static MyStringId StoryTitle_PrototechComponents15
+
+> No Deal
+
+static MyStringId StoryTitle_PrototechComponents16
+
+> Tracing
+
+static MyStringId StoryTitle_PrototechComponents17
+
+> Change
+
+static MyStringId StoryTitle_PrototechComponents18
+
+> Regret
+
+static MyStringId StoryTitle_PrototechComponents19
+
+> Plan
+
+static MyStringId StoryTitle_PrototechComponents2
+
+> Junk
+
+static MyStringId StoryTitle_PrototechComponents20
+
+> Raze
+
+static MyStringId StoryTitle_PrototechComponents21
+
+> Cooperative
+
+static MyStringId StoryTitle_PrototechComponents22
+
+> Architect
+
+static MyStringId StoryTitle_PrototechComponents23
+
+> Scavenge
+
+static MyStringId StoryTitle_PrototechComponents24
+
+> Purchase
+
+static MyStringId StoryTitle_PrototechComponents25
+
+> Search
+
+static MyStringId StoryTitle_PrototechComponents26
+
+> Regret
+
+static MyStringId StoryTitle_PrototechComponents27
+
+> Luck
+
+static MyStringId StoryTitle_PrototechComponents28
+
+> Origin
+
+static MyStringId StoryTitle_PrototechComponents29
+
+> Client
+
+static MyStringId StoryTitle_PrototechComponents3
+
+> Anniversary
+
+static MyStringId StoryTitle_PrototechComponents30
+
+> Invitation
+
+static MyStringId StoryTitle_PrototechComponents31
+
+> Preservation
+
+static MyStringId StoryTitle_PrototechComponents32
+
+> Paranoia
+
+static MyStringId StoryTitle_PrototechComponents33
+
+> Heist
+
+static MyStringId StoryTitle_PrototechComponents34
+
+> Unraveling
+
+static MyStringId StoryTitle_PrototechComponents35
+
+> Take It
+
+static MyStringId StoryTitle_PrototechComponents4
+
+> Scrapyard
+
+static MyStringId StoryTitle_PrototechComponents5
+
+> Deconstructed
+
+static MyStringId StoryTitle_PrototechComponents6
+
+> Relative
+
+static MyStringId StoryTitle_PrototechComponents7
+
+> Destroy
+
+static MyStringId StoryTitle_PrototechComponents8
+
+> Real
+
+static MyStringId StoryTitle_PrototechComponents9
+
+> Sol
+
+static MyStringId StoryTitle_Trade_Factorum1
+
+> Old Discarded Notes
+
+static MyStringId StoryTitle_Trade_Factorum2
+
+> NOTICE TO FACTORUM
+
+static MyStringId StoryTitle_Trade_Factorum3
+
+> RE: Concern
+
+static MyStringId StoryTitle_Trade_Factorum4
+
+> NOTICE: I AM SORRY
+
+static MyStringId StoryTitle_Trade_Factorum5
+
+> Corporate Brainstorming
+
+static MyStringId StoryTitle_TraderStories1
+
+> Ethics
+
+static MyStringId StoryTitle_TraderStories10
+
+> Career Change
+
+static MyStringId StoryTitle_TraderStories11
+
+> New Business
+
+static MyStringId StoryTitle_TraderStories12
+
+> Price
+
+static MyStringId StoryTitle_TraderStories13
+
+> Quota
+
+static MyStringId StoryTitle_TraderStories14
+
+> Expeditions
+
+static MyStringId StoryTitle_TraderStories15
+
+> Terran Workers
+
+static MyStringId StoryTitle_TraderStories2
+
+> Basics
+
+static MyStringId StoryTitle_TraderStories3
+
+> Ruthless
+
+static MyStringId StoryTitle_TraderStories4
+
+> Helmet
+
+static MyStringId StoryTitle_TraderStories5
+
+> Oxygen Tank
+
+static MyStringId StoryTitle_TraderStories6
+
+> Wanderlust
+
+static MyStringId StoryTitle_TraderStories7
+
+> Terminology
+
+static MyStringId StoryTitle_TraderStories8
+
+> Advantage
+
+static MyStringId StoryTitle_TraderStories9
+
+> Journaling
 
 static MyStringId String1
 
@@ -21262,6 +23522,14 @@ static MyStringId Terminal_BlockAccessDenied
 static MyStringId Terminal_BlockIncomplete
 
 > (incomplete)
+
+static MyStringId Terminal_BlockTransfers
+
+> Block Transfers
+
+static MyStringId Terminal_BlockTransfersTooltip
+
+> Manage incoming block ownership transfers
 
 static MyStringId Terminal_ClaimAuthorship_Button
 
@@ -21993,7 +24261,7 @@ static MyStringId TerminalTab_Info_DestructibleBlocks
 
 static MyStringId TerminalTab_Info_DestructibleBlocks_Tooltip
 
-> Toogles destructible blocks only for this grid. If destructible blocks are disabled in world settings, this is ignored. Only available in scenarios.
+> Toggles destructible blocks only for this grid. If destructible blocks are disabled in world settings, this is ignored. Only available in scenarios.
 
 static MyStringId TerminalTab_Info_EnemyAntennaRange
 
@@ -22019,9 +24287,13 @@ static MyStringId TerminalTab_Info_GridInfoLabel
 
 > Grid info:
 
-static MyStringId TerminalTab_Info_GridMass
+static MyStringId TerminalTab_Info_GridMassDry
 
-> Grid mass:
+> Dry mass:
+
+static MyStringId TerminalTab_Info_GridMassFull
+
+> Total mass:
 
 static MyStringId TerminalTab_Info_Lights
 
@@ -23143,6 +25415,10 @@ static MyStringId ToolTipWorldSettingsEnableWeatherSystem
 
 > Enables automatic weather generation on planets.
 
+static MyStringId ToolTipWorldSettingsEncountersAmount
+
+> Sets the density of procedurally generated encounters.
+
 static MyStringId ToolTipWorldSettingsEnvironment
 
 > Sets the frequency and intensity of meteor showers.
@@ -23873,23 +26149,23 @@ static MyStringId WorldSettings_AsteroidAmountNormal
 
 static MyStringId WorldSettings_AsteroidAmountProceduralHigh
 
-> Infinite: High density
+> High density
 
 static MyStringId WorldSettings_AsteroidAmountProceduralLow
 
-> Infinite: Low density
+> Low density
 
 static MyStringId WorldSettings_AsteroidAmountProceduralLowest
 
-> Infinite: Lowest density
+> Lowest density
 
 static MyStringId WorldSettings_AsteroidAmountProceduralNone
 
-> Infinite: None
+> None
 
 static MyStringId WorldSettings_AsteroidAmountProceduralNormal
 
-> Infinite: Normal density
+> Normal density
 
 static MyStringId WorldSettings_AutoHealing
 
@@ -23978,6 +26254,10 @@ static MyStringId WorldSettings_EnableJetpack
 static MyStringId WorldSettings_EnableLightningDamage
 
 > Enable lightning damage
+
+static MyStringId WorldSettings_EnablePlanetaryEncounters
+
+> Enable planetary encounters
 
 static MyStringId WorldSettings_EnablePlanets
 

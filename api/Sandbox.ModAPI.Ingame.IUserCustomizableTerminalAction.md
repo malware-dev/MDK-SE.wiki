@@ -19,6 +19,10 @@ Describes terminal action that allows capturing custom arguments and setting too
 
 #### Methods
 
+[IMyTerminalBlock GetBlock()](Sandbox.ModAPI.Ingame.IUserCustomizableTerminalAction.GetBlock)
+
+> Gets the block the action is associated with
+
 [void SetCustomIconTitle(string title)](Sandbox.ModAPI.Ingame.IUserCustomizableTerminalAction.SetCustomIconTitle)
 
 > Sets custom title for toolbar icon

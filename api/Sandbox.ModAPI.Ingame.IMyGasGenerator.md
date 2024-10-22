@@ -17,9 +17,6 @@ Describes Gas generator interface (H2/O2 block) (PB scripting interface)
 * [IMyFunctionalBlock](Sandbox.ModAPI.Ingame.IMyFunctionalBlock)  
 * [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)
 
-**Inheritors:**  
-* [IMyOxygenGenerator](Sandbox.ModAPI.Ingame.IMyOxygenGenerator)
-
 **Type Definitions:**  
 * MyObjectBuilder_OxygenGenerator/  
 * MyObjectBuilder_OxygenGenerator/OxygenGeneratorSmall
@@ -29,6 +26,10 @@ Describes Gas generator interface (H2/O2 block) (PB scripting interface)
 [bool AutoRefill { get; set; }](Sandbox.ModAPI.Ingame.IMyGasGenerator.AutoRefill)
 
 > Gets or sets bottles auto refill enabled
+
+[bool IsProducing { get; }](Sandbox.ModAPI.Ingame.IMyGasGenerator.IsProducing)
+
+> Is true when gas generator is currently producing a gas
 
 [bool UseConveyorSystem { get; set; }](Sandbox.ModAPI.Ingame.IMyGasGenerator.UseConveyorSystem)
 

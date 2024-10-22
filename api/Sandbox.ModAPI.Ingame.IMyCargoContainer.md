@@ -27,6 +27,7 @@ Describes cargo container block (PB scripting interface)
 * MyObjectBuilder_CargoContainer/LargeBlockWeaponRack  
 * MyObjectBuilder_CargoContainer/SmallBlockLargeContainer  
 * MyObjectBuilder_CargoContainer/SmallBlockMediumContainer  
+* MyObjectBuilder_CargoContainer/SmallBlockModularContainer  
 * MyObjectBuilder_CargoContainer/SmallBlockSmallContainer  
 * MyObjectBuilder_CargoContainer/SmallBlockWeaponRack
 

@@ -94,7 +94,6 @@ This index contains all types and members available to ingame scripting - with e
 [IMyOffensiveCombatIntercept](Sandbox.ModAPI.Ingame.IMyOffensiveCombatIntercept)  
 [IMyOffensiveCombatStayAtRange](Sandbox.ModAPI.Ingame.IMyOffensiveCombatStayAtRange)  
 [IMyOreDetector](Sandbox.ModAPI.Ingame.IMyOreDetector)  
-[IMyOxygenGenerator](Sandbox.ModAPI.Ingame.IMyOxygenGenerator)  
 [IMyPassage](Sandbox.ModAPI.Ingame.IMyPassage)  
 [IMyPathRecorderBlock](Sandbox.ModAPI.Ingame.IMyPathRecorderBlock)  
 [IMyPathRecorderComponent](Sandbox.ModAPI.Ingame.IMyPathRecorderComponent)  
@@ -147,6 +146,7 @@ This index contains all types and members available to ingame scripting - with e
 [MyLaserAntennaStatus](Sandbox.ModAPI.Ingame.MyLaserAntennaStatus)  
 [MyPlanetElevation](Sandbox.ModAPI.Ingame.MyPlanetElevation)  
 [MyProductionItem](Sandbox.ModAPI.Ingame.MyProductionItem)  
+[MyRotationDirection](Sandbox.ModAPI.Ingame.MyRotationDirection)  
 [MyShipConnectorStatus](Sandbox.ModAPI.Ingame.MyShipConnectorStatus)  
 [MyShipMass](Sandbox.ModAPI.Ingame.MyShipMass)  
 [MyShipVelocities](Sandbox.ModAPI.Ingame.MyShipVelocities)  
@@ -250,9 +250,12 @@ This index contains all types and members available to ingame scripting - with e
 ### VRage.Game.Components
 
 [MyComponentBase](VRage.Game.Components.MyComponentBase)  
-[MyComponentContainer](VRage.Game.Components.MyComponentContainer)  
 [MyResourceSinkComponentBase](VRage.Game.Components.MyResourceSinkComponentBase)  
 [MyResourceSourceComponentBase](VRage.Game.Components.MyResourceSourceComponentBase)
+
+### VRage.Game.Components.Interfaces
+
+[IMyComponentContainer](VRage.Game.Components.Interfaces.IMyComponentContainer)
 
 ### VRage.Game.GUI.TextPanel
 

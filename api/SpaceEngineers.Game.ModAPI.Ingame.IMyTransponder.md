@@ -17,6 +17,10 @@ Describes Transponder block (PB scripting interface)
 * [IMyFunctionalBlock](Sandbox.ModAPI.Ingame.IMyFunctionalBlock)  
 * [IMyTerminalBlock](Sandbox.ModAPI.Ingame.IMyTerminalBlock)
 
+**Type Definitions:**  
+* MyObjectBuilder_TransponderBlock/LargeBlockTransponder  
+* MyObjectBuilder_TransponderBlock/SmallBlockTransponder
+
 #### Properties
 
 [MyTransponderRelationFilter AllowSignalsFrom { get; set; }](SpaceEngineers.Game.ModAPI.Ingame.IMyTransponder.AllowSignalsFrom)

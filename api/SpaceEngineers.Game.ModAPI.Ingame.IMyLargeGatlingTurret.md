@@ -21,7 +21,9 @@ public interface IMyLargeGatlingTurret: IMyLargeConveyorTurretBase, IMyLargeTurr
 **Type Definitions:**  
 * MyObjectBuilder_LargeGatlingTurret/  
 * MyObjectBuilder_LargeGatlingTurret/AutoCannonTurret  
-* MyObjectBuilder_LargeGatlingTurret/SmallGatlingTurret
+* MyObjectBuilder_LargeGatlingTurret/LargeGatlingTurretReskin  
+* MyObjectBuilder_LargeGatlingTurret/SmallGatlingTurret  
+* MyObjectBuilder_LargeGatlingTurret/SmallGatlingTurretReskin
 
 #### Properties
 

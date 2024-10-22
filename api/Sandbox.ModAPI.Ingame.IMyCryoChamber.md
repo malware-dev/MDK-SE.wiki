@@ -26,6 +26,7 @@ Describes cryo chamber block (PB scripting interface)
 * MyObjectBuilder_CryoChamber/LargeBlockHalfBed  
 * MyObjectBuilder_CryoChamber/LargeBlockHalfBedOffset  
 * MyObjectBuilder_CryoChamber/LargeBlockInsetBed  
+* MyObjectBuilder_CryoChamber/SmallBlockBunkBed  
 * MyObjectBuilder_CryoChamber/SmallBlockCryoChamber
 
 #### Properties

@@ -20,6 +20,7 @@ public interface IMyButtonPanel: IMyTerminalBlock, IMyCubeBlock, IMyEntity
 * MyObjectBuilder_ButtonPanel/LargeBlockAccessPanel3  
 * MyObjectBuilder_ButtonPanel/LargeBlockConsoleModuleButtons  
 * MyObjectBuilder_ButtonPanel/LargeBlockInsetButtonPanel  
+* MyObjectBuilder_ButtonPanel/LargeBlockModularBridgeButtonPanel  
 * MyObjectBuilder_ButtonPanel/LargeButtonPanelPedestal  
 * MyObjectBuilder_ButtonPanel/LargeSciFiButtonPanel  
 * MyObjectBuilder_ButtonPanel/LargeSciFiButtonTerminal  

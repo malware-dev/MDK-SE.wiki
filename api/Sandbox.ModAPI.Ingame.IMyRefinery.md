@@ -20,8 +20,10 @@ Describes assembler block (PB scripting interface)
 
 **Type Definitions:**  
 * MyObjectBuilder_Refinery/Blast Furnace  
+* MyObjectBuilder_Refinery/LargePrototechRefinery  
 * MyObjectBuilder_Refinery/LargeRefinery  
-* MyObjectBuilder_Refinery/LargeRefineryIndustrial
+* MyObjectBuilder_Refinery/LargeRefineryIndustrial  
+* MyObjectBuilder_Refinery/SmallPrototechRefinery
 
 #### Properties
 

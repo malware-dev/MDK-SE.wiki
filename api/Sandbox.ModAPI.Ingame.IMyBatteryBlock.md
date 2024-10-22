@@ -21,8 +21,10 @@ Describes battery block (PB scripting interface)
 **Type Definitions:**  
 * MyObjectBuilder_BatteryBlock/LargeBlockBatteryBlock  
 * MyObjectBuilder_BatteryBlock/LargeBlockBatteryBlockWarfare2  
+* MyObjectBuilder_BatteryBlock/LargeBlockPrototechBattery  
 * MyObjectBuilder_BatteryBlock/SmallBlockBatteryBlock  
 * MyObjectBuilder_BatteryBlock/SmallBlockBatteryBlockWarfare2  
+* MyObjectBuilder_BatteryBlock/SmallBlockPrototechBattery  
 * MyObjectBuilder_BatteryBlock/SmallBlockSmallBatteryBlock
 
 #### Properties

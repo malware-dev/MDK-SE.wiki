@@ -68,3 +68,20 @@ Restricts a value to be within a specified range. Reference page contains links 
 * [int](https://docs.microsoft.com/en-us/dotnet/api/System.Int32?view=netframework-4.6) value
 * [int](https://docs.microsoft.com/en-us/dotnet/api/System.Int32?view=netframework-4.6) min
 * [int](https://docs.microsoft.com/en-us/dotnet/api/System.Int32?view=netframework-4.6) max
+### Summary
+
+```csharp
+public static byte Clamp(byte value, byte min, byte max)
+```
+
+Restricts a value to be within a specified range.
+
+### Returns
+
+[byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte?view=netframework-4.6)
+
+### Parameters
+
+* [byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte?view=netframework-4.6) value
+* [byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte?view=netframework-4.6) min
+* [byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte?view=netframework-4.6) max

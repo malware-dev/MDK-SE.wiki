@@ -20,6 +20,7 @@ Describes ship drill block (PB scripting interface)
 
 **Type Definitions:**  
 * MyObjectBuilder_Drill/LargeBlockDrill  
+* MyObjectBuilder_Drill/LargeBlockPrototechDrill  
 * MyObjectBuilder_Drill/SmallBlockDrill
 
 #### Properties

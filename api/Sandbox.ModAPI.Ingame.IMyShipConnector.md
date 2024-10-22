@@ -20,7 +20,10 @@ Describes connector block (PB scripting interface)
 **Type Definitions:**  
 * MyObjectBuilder_ShipConnector/Connector  
 * MyObjectBuilder_ShipConnector/ConnectorMedium  
-* MyObjectBuilder_ShipConnector/ConnectorSmall
+* MyObjectBuilder_ShipConnector/ConnectorSmall  
+* MyObjectBuilder_ShipConnector/LargeBlockInsetConnector  
+* MyObjectBuilder_ShipConnector/SmallBlockInsetConnector  
+* MyObjectBuilder_ShipConnector/SmallBlockInsetConnectorMedium
 
 #### Properties
 

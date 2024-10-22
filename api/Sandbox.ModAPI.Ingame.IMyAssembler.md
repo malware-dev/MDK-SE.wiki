@@ -21,7 +21,8 @@ Describes assembler block (PB scripting interface)
 **Type Definitions:**  
 * MyObjectBuilder_Assembler/BasicAssembler  
 * MyObjectBuilder_Assembler/LargeAssembler  
-* MyObjectBuilder_Assembler/LargeAssemblerIndustrial
+* MyObjectBuilder_Assembler/LargeAssemblerIndustrial  
+* MyObjectBuilder_Assembler/LargePrototechAssembler
 
 #### Properties
 

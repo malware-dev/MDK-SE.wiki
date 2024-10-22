@@ -74,7 +74,6 @@ Basic cube interface
 * [IMyOffensiveCombatBlock](Sandbox.ModAPI.Ingame.IMyOffensiveCombatBlock)  
 * [IMyOreDetector](Sandbox.ModAPI.Ingame.IMyOreDetector)  
 * [IMyOxygenFarm](SpaceEngineers.Game.ModAPI.Ingame.IMyOxygenFarm)  
-* [IMyOxygenGenerator](Sandbox.ModAPI.Ingame.IMyOxygenGenerator)  
 * [IMyParachute](SpaceEngineers.Game.ModAPI.Ingame.IMyParachute)  
 * [IMyPassage](Sandbox.ModAPI.Ingame.IMyPassage)  
 * [IMyPathRecorderBlock](Sandbox.ModAPI.Ingame.IMyPathRecorderBlock)  

@@ -23,6 +23,7 @@ Describes block, that has at least 1 text surface (PB scripting interface)
 * MyObjectBuilder_Cockpit/DBSmallBlockFighterCockpit  
 * MyObjectBuilder_Cockpit/LargeBlockBathroom  
 * MyObjectBuilder_Cockpit/LargeBlockBathroomOpen  
+* MyObjectBuilder_Cockpit/LargeBlockCaptainDesk  
 * MyObjectBuilder_Cockpit/LargeBlockCockpit  
 * MyObjectBuilder_Cockpit/LargeBlockCockpitIndustrial  
 * MyObjectBuilder_Cockpit/LargeBlockCockpitSeat  
@@ -34,6 +35,7 @@ Describes block, that has at least 1 text surface (PB scripting interface)
 * MyObjectBuilder_Cockpit/LargeBlockDeskCorner  
 * MyObjectBuilder_Cockpit/LargeBlockDeskCornerInv  
 * MyObjectBuilder_Cockpit/LargeBlockInsetPlantCouch  
+* MyObjectBuilder_Cockpit/LargeBlockModularBridgeCockpit  
 * MyObjectBuilder_Cockpit/LargeBlockStandingCockpit  
 * MyObjectBuilder_Cockpit/LargeBlockToilet  
 * MyObjectBuilder_Cockpit/OpenCockpitLarge  
@@ -46,6 +48,7 @@ Describes block, that has at least 1 text surface (PB scripting interface)
 * MyObjectBuilder_Cockpit/SmallBlockCapCockpit  
 * MyObjectBuilder_Cockpit/SmallBlockCockpit  
 * MyObjectBuilder_Cockpit/SmallBlockCockpitIndustrial  
+* MyObjectBuilder_Cockpit/SmallBlockFlushCockpit  
 * MyObjectBuilder_Cockpit/SmallBlockStandingCockpit  
 * MyObjectBuilder_Cockpit/SpeederCockpit  
 * MyObjectBuilder_Cockpit/SpeederCockpitCompact  
@@ -55,6 +58,7 @@ Describes block, that has at least 1 text surface (PB scripting interface)
 * MyObjectBuilder_CryoChamber/LargeBlockHalfBed  
 * MyObjectBuilder_CryoChamber/LargeBlockHalfBedOffset  
 * MyObjectBuilder_CryoChamber/LargeBlockInsetBed  
+* MyObjectBuilder_CryoChamber/SmallBlockBunkBed  
 * MyObjectBuilder_CryoChamber/SmallBlockCryoChamber  
 * MyObjectBuilder_MyProgrammableBlock/LargeProgrammableBlock  
 * MyObjectBuilder_MyProgrammableBlock/LargeProgrammableBlockReskin  

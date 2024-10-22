@@ -30,6 +30,7 @@ Use these interfaces when you wish to access specific block types.
 [IMyEventControllerBlock](Sandbox.ModAPI.Ingame.IMyEventControllerBlock)  
 [IMyExtendedPistonBase](Sandbox.ModAPI.Ingame.IMyExtendedPistonBase)  
 [IMyFlightMovementBlock](Sandbox.ModAPI.Ingame.IMyFlightMovementBlock)  
+[IMyGasGenerator](Sandbox.ModAPI.Ingame.IMyGasGenerator)  
 [IMyGasTank](Sandbox.ModAPI.Ingame.IMyGasTank)  
 [IMyGravityGenerator](SpaceEngineers.Game.ModAPI.Ingame.IMyGravityGenerator)  
 [IMyGravityGeneratorSphere](SpaceEngineers.Game.ModAPI.Ingame.IMyGravityGeneratorSphere)  
@@ -90,7 +91,6 @@ Use these interfaces when you wish to access blocks by a specific function or ca
 [IMyCockpit](Sandbox.ModAPI.Ingame.IMyCockpit)  
 [IMyDoor](Sandbox.ModAPI.Ingame.IMyDoor)  
 [IMyFunctionalBlock](Sandbox.ModAPI.Ingame.IMyFunctionalBlock)  
-[IMyGasGenerator](Sandbox.ModAPI.Ingame.IMyGasGenerator)  
 [IMyGravityGeneratorBase](SpaceEngineers.Game.ModAPI.Ingame.IMyGravityGeneratorBase)  
 [IMyLargeConveyorTurretBase](SpaceEngineers.Game.ModAPI.Ingame.IMyLargeConveyorTurretBase)  
 [IMyLargeTurretBase](Sandbox.ModAPI.Ingame.IMyLargeTurretBase)  
@@ -144,7 +144,6 @@ Types related to the grid program and grid terminal system
 Gain access to advanced block components
 
 [MyComponentBase](VRage.Game.Components.MyComponentBase)  
-[MyComponentContainer](VRage.Game.Components.MyComponentContainer)  
 [MyResourceSinkComponent](Sandbox.Game.EntityComponents.MyResourceSinkComponent)  
 [MyResourceSinkComponentBase](VRage.Game.Components.MyResourceSinkComponentBase)  
 [MyResourceSourceComponent](Sandbox.Game.EntityComponents.MyResourceSourceComponent)  
@@ -311,6 +310,7 @@ Currently ungrouped types
 [IMyBasicMissionFollowHome](Sandbox.ModAPI.Ingame.IMyBasicMissionFollowHome)  
 [IMyBasicMissionFollowPlayer](Sandbox.ModAPI.Ingame.IMyBasicMissionFollowPlayer)  
 [IMyChatBroadcastControllerComponent](Sandbox.ModAPI.Ingame.IMyChatBroadcastControllerComponent)  
+[IMyComponentContainer](VRage.Game.Components.Interfaces.IMyComponentContainer)  
 [IMyConveyor](Sandbox.ModAPI.Ingame.IMyConveyor)  
 [IMyConveyorTube](Sandbox.ModAPI.Ingame.IMyConveyorTube)  
 [IMyEntity](VRage.Game.ModAPI.Ingame.IMyEntity)  
@@ -358,6 +358,7 @@ Currently ungrouped types
 [MyProductionItem](Sandbox.ModAPI.Ingame.MyProductionItem)  
 [MyRelationsBetweenPlayerAndBlock](VRage.Game.MyRelationsBetweenPlayerAndBlock)  
 [MyRelationsBetweenPlayerAndBlockExtensions](VRage.Game.MyRelationsBetweenPlayerAndBlockExtensions)  
+[MyRotationDirection](Sandbox.ModAPI.Ingame.MyRotationDirection)  
 [MySerializableSprite](VRage.Game.GUI.TextPanel.MySerializableSprite)  
 [MySerializableSpriteCollection](VRage.Game.GUI.TextPanel.MySerializableSpriteCollection)  
 [MyShipConnectorStatus](Sandbox.ModAPI.Ingame.MyShipConnectorStatus)  
@@ -399,10 +400,4 @@ Currently ungrouped types
 [TextAlignment](VRage.Game.GUI.TextPanel.TextAlignment)  
 [TextPanelAccessFlag](VRage.Game.GUI.TextPanel.TextPanelAccessFlag)  
 [VentStatus](SpaceEngineers.Game.ModAPI.Ingame.VentStatus)
-
-### Obsolete
-
-These types should no longer be used and may be removed in the future. If you're using one of these types, you should replace them as soon as possible.
-
-[IMyOxygenGenerator](Sandbox.ModAPI.Ingame.IMyOxygenGenerator)
 

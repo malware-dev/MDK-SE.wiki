@@ -33,9 +33,9 @@ Describes inventory interface (PB scripting interface)
 
 > Returns number of occupied inventory slots.
 
-[MyFixedPoint MaxVolume { get; set; }](VRage.Game.ModAPI.Ingame.IMyInventory.MaxVolume)
+[MyFixedPoint MaxVolume { get; }](VRage.Game.ModAPI.Ingame.IMyInventory.MaxVolume)
 
-> Gets or sets maximum volume of items this inventory can contain in m^3.
+> Sets maximum volume of items this inventory can contain in m^3.
 
 [IMyEntity Owner { get; }](VRage.Game.ModAPI.Ingame.IMyInventory.Owner)
 
