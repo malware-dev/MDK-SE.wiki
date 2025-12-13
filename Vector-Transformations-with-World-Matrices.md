@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 # Table of Contents
 * [At a Glance](#At-a-Glance)
 * [Intro](#Intro)

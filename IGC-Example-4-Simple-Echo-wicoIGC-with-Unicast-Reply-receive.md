@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 # Example 4 Add Unicast reply and receive
 
 The beginning part of the code is exactly the same as in Example 3 (and that's one of the points of using the class).

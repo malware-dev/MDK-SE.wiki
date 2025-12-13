@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This API documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://malforge.github.io/spaceengineers/pbapi](https://malforge.github.io/spaceengineers/pbapi)**
+
 ← [Namespace Index](Namespace-Index)
 
 This index contains all types and members available to ingame scripting - with exception to the .NET types, because including those would have made the listing far too big. There will be links to Microsoft's own documentation for those types where appropriate.

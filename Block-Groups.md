@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 A block group (`IMyBlockGroup`) is a subset of the [Grid Terminal System](https://github.com/malware-dev/MDK-SE/wiki/The-Grid-Terminal-System) representing the groups created in a ship's terminal. They are retrieved either by calling `GridTerminalSystem.GetBlockGroups` or `GridTerminalSystem.GetBlockGroupWithName`.
 
 These are the properties and methods available to you from a block group:

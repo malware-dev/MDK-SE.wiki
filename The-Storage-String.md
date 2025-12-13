@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 Sometimes you need to store information that must survive reloading or shutting down the game, or during recompilation of your script. The grid program currently provides only one way to do this: The `Storage` property. This property resides in your script's base class `MyGridProgram` and as such can be accessed by any method or property in your script - but not directly by any subclass (see [the bottom of this page](https://github.com/malware-dev/MDK-SE/wiki/The-Grid-Terminal-System#the-grid-terminal-system-and-subclasses) - "The Grid Terminal System and Subclasses" - for a way to get around that problem).
 
 The Storage string is persisted [when the Save method is called by the game](The-Anatomy-of-a-Script#the-save-method).

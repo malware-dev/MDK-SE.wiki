@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 It is very common to write a set of utility methods and/or classes that you reuse with multiple scripts. MDK needs access to the actual source code in order to build the final script, so you can't use ordinary class libraries for this. However, Visual Studio has another project type that works just perfect for this: The Shared Project.
 
 To create a shared project, right click on your solution node and select **Add** then **New Project**.

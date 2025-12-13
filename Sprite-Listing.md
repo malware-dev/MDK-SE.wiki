@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://malforge.github.io/spaceengineers/pbapi](https://malforge.github.io/spaceengineers/pbapi)**
+
 All images are copyright &copy; Keen Software House.
 - - -
 See [Whiplash' nice little tool](https://gitlab.com/whiplash141/spritebuilder) for visually designing sprites and generating the code to display them.

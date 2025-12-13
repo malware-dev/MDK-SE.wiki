@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 If you need a block's orientation for whatever reason, an easy way to tell is by looking at its rotation hints cube while holding the block, see it top-right in this screenshot:
 
 ![Rotation hints cube image](https://i.imgur.com/vRbN55c.png)

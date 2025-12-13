@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 # Prerequisites
 * https://github.com/malware-dev/MDK-SE/wiki/The-Anatomy-of-a-Script
 * https://github.com/malware-dev/MDK-SE/wiki/Your-First-Script

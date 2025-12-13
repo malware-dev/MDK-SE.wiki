@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 The Grid Terminal System is where you will be able to access your ship's devices. It provides access to all blocks on the same grid the programmable block is on, as well as any grids connected via rotors, pistons or connectors (_not_ landing gears) - as long as the blocks have the same ownership as the running programmable block.
 
 You access it via the property `GridTerminalSystem`, which belongs to the script's base class, `MyGridProgram`. This means that it will be available to all methods and properties in your script - but it is _not_ directly available in any subclasses. More on this later.

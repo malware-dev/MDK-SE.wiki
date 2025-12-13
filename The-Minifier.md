@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 The purpose of the minifier is to rename and compact your code in a way that allows you to fit _more_ code into the limited space allowed by the game. Rest assured that this is perfectly fine, as the reason for the script limit is due to network transfer, not code performance or anything like that. _What_ you write is more important than _how much_ you write.
 
 The minifier is split into two separate functions. The first and simplest one is a method to remove types you are not using in your code. Simply enable the "Type Trimming" checkbox in the new MDK script wizard or in the script options dialog.

@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 When you want to test your script, you will need to deploy it to Space Engineers. This process will combine all your [utility and extension classes](https://github.com/malware-dev/MDK-SE/wiki/Utility-Class-or-Extension-Class) together and create one complete script ready for Space Engineers to use.
 
 There are a couple of ways to deploy your script, depending on your requirements. Usually you'll want to deploy just one single script project. In fact, most of you will probably _have_ just a single script project in your solution. To deploy a single project, you right-click the project in question in the **Solution Explorer**, then select **Deploy MDK Script**.

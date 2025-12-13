@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 One of the more frequently asked questions for beginners, is how to get a hold of the programmable block or the grid _containing_ the programmable block that is running the current scripts. This is quite simple. The base class of the scripts, `MyGridProgram`, has a special property for this called `Me`.
 
 ```csharp

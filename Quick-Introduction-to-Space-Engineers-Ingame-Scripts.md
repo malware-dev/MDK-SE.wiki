@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 
 This is a simplistic attempt to explain the various parts of an ingame script and how it works. It is by no means a complete explanation. To get further help, I recommend connecting to [Keen's official Discord](https://discord.gg/keenswh) and asking in the **#programmable-block** channel. There's usually plenty of people there to help you. I will be assuming that you're familiar with the game itself, and how to _use_ scripts, and how to load a script into a programmable block via the workshop button.
 

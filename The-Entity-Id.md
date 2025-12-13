@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 The entity ID is a value which uniquely identifies individual grids and blocks. You can access it through the item's `EntityId` property. This value is guaranteed to remain the same during the entire lifetime of the item in question, even if you reload your world.
 
 ### Know when an entity is recreated

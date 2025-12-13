@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 ### Utility classes (normal classes)
 
 Now you have created your project, you can either write your script in the Program.cs file as you're used to, or you can utilize the extra little tricks MDK has in store for you. You can use separate .cs files for your classes, making for a project that's a lot easier to manage.

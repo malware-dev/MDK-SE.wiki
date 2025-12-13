@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 # Example 2: Toggling a light using IGC
 
 This code will toggle a light; just like “[Your First Script](https://github.com/Wicorel/WicoSpaceEngineers/tree/master/MDK%20IGC%20Example%202)” example 

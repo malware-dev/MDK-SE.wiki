@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 The `Runtime` is another property which exists on your script's base class `MyGridProgram`, alongside [Storage](https://github.com/malware-dev/MDK-SE/wiki/The-Storage-String), [Me](https://github.com/malware-dev/MDK-SE/wiki/The-Running-Programmable-Block) and [Echo](https://github.com/malware-dev/MDK-SE/wiki/Debugging-Your-Scripts). This property contains information about the running environment of your script. Specifically these members:
 
 * `TimeSinceLastRun`  

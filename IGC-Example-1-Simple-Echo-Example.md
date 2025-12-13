@@ -1,3 +1,9 @@
+> ## ⚠ **DEPRECATION NOTICE** ⚠
+>
+> **This documentation is out of date and no longer maintained.**
+>
+> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+
 # Example 1 Echo
 You should already be familiar with basic scripts in SE.  (https://github.com/malware-dev/MDK-SE/wiki/Your-First-Script) 
 
