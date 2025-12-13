@@ -2,7 +2,7 @@
 >
 > **This documentation is out of date and no longer maintained.**
 >
-> Please visit the new documentation at: **[https://spaceengineers.wiki.gg/wiki/Scripting](https://spaceengineers.wiki.gg/wiki/Scripting)**
+> Please visit the new MDK²: [https://github.com/malforge/mdk2](https://github.com/malforge/mdk2)
 
 ### Step 1
 First of all, obviously, you need to make sure you have installed Visual Studio 2022. This will work with all editions, but the Community edition is completely free. You can find instructions on how to install that here.  
